@@ -576,8 +576,8 @@ async function init() {
             .tx-trade-body { flex-wrap: wrap; }
             .tx-trade-col { flex: 1 1 45%; min-width: 140px; }
             .tx-swap { align-self: flex-start; padding-top: 28px; }
-            .tx-waiver-body { flex-direction: column; gap: 10px; }
-            .tx-waiver-col { flex: unset; }
+            .tx-waiver-body { gap: 8px; }
+            .tx-waiver-col { flex: 1; min-width: 0; }
         }
         @media (max-width: 400px) {
             .tx-trade-body { flex-direction: column; }

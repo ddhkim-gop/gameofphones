@@ -620,27 +620,47 @@ async function openPopover(element, player) {
 
         <div class="pc-section" id="espn-stats-rank-placeholder"></div>
 
-        <div class="pc-section" id="espn-stats">
-            <div class="pc-section-title">Career Stats</div>
-            <div style="color:#5a6070;font-size:12px;">Loading...</div>
-        </div>
-
-        <div class="pc-section" id="espn-news">
-            <div class="pc-section-title">Latest News</div>
-            <div style="color:#5a6070;font-size:12px;">Loading...</div>
+        <div class="pc-section" id="espn-stats-section">
+            <div style="display:flex;gap:6px;margin-bottom:10px;">
+                <button id="pc-tab-stats" onclick="switchPcTab('stats')" style="background:#252830;border:1px solid #3d4350;color:#f0f1f3;font-size:11px;font-weight:700;padding:4px 12px;border-radius:6px;cursor:pointer;font-family:inherit;">Career Stats</button>
+                <button id="pc-tab-gamelogs" onclick="switchPcTab('gamelogs')" style="background:none;border:1px solid #2d3139;color:#5a6070;font-size:11px;font-weight:700;padding:4px 12px;border-radius:6px;cursor:pointer;font-family:inherit;">Game Logs</button>
+            </div>
+            <div id="espn-stats"><div style="color:#5a6070;font-size:12px;">Loading...</div></div>
+            <div id="espn-gamelogs" style="display:none;">
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+                    <div style="font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#5a6070;font-weight:700;">Season</div>
+                    <select id="pc-gamelog-year" onchange="loadGameLog()" style="background:#252830;border:1px solid #2d3139;border-radius:6px;color:#f0f1f3;font-size:12px;padding:3px 8px;cursor:pointer;">
+                        <option value="2025">2025</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                    </select>
+                </div>
+                <div id="pc-gamelog-body"><div style="color:#5a6070;font-size:12px;">Select a season above.</div></div>
+            </div>
         </div>
 
         <div class="pc-section">
             <div class="pc-section-title">Transaction History</div>
             ${txHistoryHtml}
         </div>
+
+        <div class="pc-section" id="espn-news">
+            <div class="pc-section-title">Latest News</div>
+            <div style="color:#5a6070;font-size:12px;">Loading...</div>
+        </div>
     `;
 
     popover.style.display = "flex";
     positionPopover(popover, element);
 
+    // Store pos on popover immediately (espnId stored after lookup below)
+    popover.dataset.pos = pos;
+    popover.dataset.espnId = player.espn_id || "";
+
     // Kick off global NFL news fetch immediately (cached after first call)
     const espnId = player.espn_id || await lookupEspnId(player.name, player.team);
+    if (espnId) popover.dataset.espnId = espnId;
 
     if (!player.espn_id && espnId) {
         const img = popover.querySelector(".pc-headshot");
@@ -716,9 +736,62 @@ async function openPopover(element, player) {
 
     } catch (e) {
         console.error("Player card fetch error:", e);
-        document.getElementById("espn-stats").innerHTML = `<div class="pc-section-title">Career Stats</div><div style="color:#5a6070;font-size:12px;">Failed to load</div>`;
+        document.getElementById("espn-stats").innerHTML = `<div style="color:#5a6070;font-size:12px;">Failed to load</div>`;
         document.getElementById("espn-news").innerHTML = `<div class="pc-section-title">Latest News</div><div style="color:#5a6070;font-size:12px;">Failed to load</div>`;
     }
+}
+
+function switchPcTab(tab) {
+    const statsEl = document.getElementById("espn-stats");
+    const logsEl  = document.getElementById("espn-gamelogs");
+    const btnS    = document.getElementById("pc-tab-stats");
+    const btnG    = document.getElementById("pc-tab-gamelogs");
+    if (!statsEl || !logsEl) return;
+    const isStats = tab === "stats";
+    statsEl.style.display  = isStats ? "" : "none";
+    logsEl.style.display   = isStats ? "none" : "";
+    if (btnS) { btnS.style.background = isStats ? "#252830" : "none"; btnS.style.color = isStats ? "#f0f1f3" : "#5a6070"; btnS.style.borderColor = isStats ? "#3d4350" : "#2d3139"; }
+    if (btnG) { btnG.style.background = isStats ? "none" : "#252830"; btnG.style.color = isStats ? "#5a6070" : "#f0f1f3"; btnG.style.borderColor = isStats ? "#2d3139" : "#3d4350"; }
+    if (!isStats) loadGameLog();
+}
+
+async function loadGameLog() {
+    const body  = document.getElementById("pc-gamelog-body");
+    const yearSel = document.getElementById("pc-gamelog-year");
+    const pop   = document.getElementById("player-popover");
+    if (!body || !yearSel || !pop) return;
+    const espnId = pop.dataset.espnId;
+    const pos    = pop.dataset.pos || "";
+    const year   = yearSel.value;
+    if (!espnId) { body.innerHTML = `<div style="color:#5a6070;font-size:12px;">No ESPN ID for this player.</div>`; return; }
+    body.innerHTML = `<div style="color:#5a6070;font-size:12px;">Loading...</div>`;
+    try {
+        const data = await fetch(`https://site.api.espn.com/apis/common/v3/sports/football/nfl/athletes/${espnId}/gamelog?season=${year}`).then(r => r.json()).catch(() => ({}));
+        const catPriority = { QB:"Passing", RB:"Rushing", WR:"Receiving", TE:"Receiving", K:"Scoring" };
+        const categories = data.categories || [];
+        const cat = categories.find(c => c.displayName === catPriority[pos]) || categories[0];
+        if (!cat || !cat.events?.length) {
+            body.innerHTML = `<div style="color:#5a6070;font-size:12px;">No game log available for ${year}.</div>`; return;
+        }
+        const keyStats = { QB:[0,2,4,6,7,10], RB:[0,1,2,4], WR:[0,1,2,3,4], TE:[0,1,2,3,4], K:[0,1,2] };
+        const indices = keyStats[pos] || [0,1,2,3];
+        const labels = indices.map(i => cat.labels?.[i]).filter(Boolean);
+        const events = data.events?.items || {};
+        const rows = cat.events.map(ev => {
+            const evData = events[ev.eventId] || {};
+            const opp = evData.opponent?.abbreviation || "vs?";
+            const result = evData.home !== undefined ? (evData.home ? "vs" : "@") : "";
+            const score = evData.score || "";
+            const vals = indices.map(i => ev.stats?.[i] ?? "—").join("</td><td>");
+            const pts = ev.stats?.find ? "" : "";
+            return `<tr><td style="white-space:nowrap;">${evData.weekText || ev.eventId || ""}</td><td style="white-space:nowrap;color:#8b9099;">${result} ${opp}</td><td>${vals}</td></tr>`;
+        }).join("");
+        body.innerHTML = `<div style="overflow-x:auto;"><table class="pc-stats-table"><thead><tr><th style="text-align:left;">Wk</th><th style="text-align:left;">Opp</th>${labels.map(l=>`<th>${l}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>`;
+    } catch(e) {
+        body.innerHTML = `<div style="color:#5a6070;font-size:12px;">Failed to load game log.</div>`;
+    }
+    const pop2 = document.getElementById("player-popover");
+    if (pop2) positionPopover(pop2, null);
 }
 
 init();
