@@ -5335,7 +5335,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 38
             },
             {
@@ -7246,8 +7246,8 @@ window.__STATIC_DATA__ = {
                 "height": "72",
                 "weight": "230",
                 "years_exp": 1,
-                "status": "Inactive",
-                "injury_status": "IR",
+                "status": "Active",
+                "injury_status": null,
                 "search_rank": 690
             },
             {
@@ -7470,8 +7470,8 @@ window.__STATIC_DATA__ = {
                 "height": "73",
                 "weight": "226",
                 "years_exp": 7,
-                "status": "Active",
-                "injury_status": "Out",
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 17
             },
             {
@@ -7732,8 +7732,8 @@ window.__STATIC_DATA__ = {
                 "height": "75",
                 "weight": "210",
                 "years_exp": 3,
-                "status": "Inactive",
-                "injury_status": "IR",
+                "status": "Active",
+                "injury_status": "Questionable",
                 "search_rank": 503
             },
             {
@@ -8737,7 +8737,7 @@ window.__STATIC_DATA__ = {
                 "weight": "238",
                 "years_exp": 11,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 355
             },
             {
@@ -10611,7 +10611,7 @@ window.__STATIC_DATA__ = {
                 "weight": "247",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 597
             },
             {
