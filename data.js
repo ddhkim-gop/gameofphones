@@ -5287,7 +5287,7 @@ window.__STATIC_DATA__ = {
                 "weight": "216",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 497
             },
             {
@@ -5885,7 +5885,7 @@ window.__STATIC_DATA__ = {
                 "weight": "240",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 688
             },
             {
@@ -6195,7 +6195,7 @@ window.__STATIC_DATA__ = {
                 "weight": "226",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 161
             },
             {
@@ -6809,7 +6809,7 @@ window.__STATIC_DATA__ = {
                 "weight": "170",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Doubtful",
+                "injury_status": "Out",
                 "search_rank": 508
             },
             {
@@ -6873,7 +6873,7 @@ window.__STATIC_DATA__ = {
                 "weight": "231",
                 "years_exp": 12,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 60
             },
             {
@@ -7679,7 +7679,7 @@ window.__STATIC_DATA__ = {
                 "weight": "253",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 104
             },
             {
@@ -7733,7 +7733,7 @@ window.__STATIC_DATA__ = {
                 "weight": "210",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 503
             },
             {
@@ -8571,7 +8571,7 @@ window.__STATIC_DATA__ = {
                 "weight": "241",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 482
             },
             {
@@ -8817,7 +8817,7 @@ window.__STATIC_DATA__ = {
                 "weight": "237",
                 "years_exp": 10,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 633
             },
             {
@@ -9121,7 +9121,7 @@ window.__STATIC_DATA__ = {
                 "weight": "219",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 87
             },
             {
@@ -9201,7 +9201,7 @@ window.__STATIC_DATA__ = {
                 "weight": "192",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 177
             },
             {
@@ -9233,7 +9233,7 @@ window.__STATIC_DATA__ = {
                 "weight": "240",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 412
             }
         ]
@@ -9247,7 +9247,7 @@ window.__STATIC_DATA__ = {
                 "espn_id": null,
                 "name": "Jaleel McLaughlin",
                 "position": "RB",
-                "team": "CLE",
+                "team": null,
                 "age": 26,
                 "birth_date": "2000-09-13",
                 "college": "Youngstown State",
@@ -9335,7 +9335,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 201
             },
             {
@@ -9901,7 +9901,7 @@ window.__STATIC_DATA__ = {
                 "weight": "230",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 466
             },
             {
@@ -10037,7 +10037,7 @@ window.__STATIC_DATA__ = {
                 "espn_id": 4241479,
                 "name": "Tua Tagovailoa",
                 "position": "QB",
-                "team": "ATL",
+                "team": null,
                 "age": 28,
                 "birth_date": "1998-03-02",
                 "college": "Alabama",
@@ -10985,7 +10985,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 36
             },
             {
@@ -12744,7 +12744,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": "LV"
+                "team": null
             }
         ],
         "faab": 0,
@@ -13916,7 +13916,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": "LV"
+                "team": null
             }
         ],
         "dropped": [],
@@ -14179,7 +14179,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": "LV"
+                "team": null
             }
         ],
         "faab": 0,
@@ -14306,7 +14306,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": "LV"
+                "team": null
             }
         ],
         "dropped": [],
@@ -14419,7 +14419,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": "LV"
+                "team": null
             }
         ],
         "faab": 0,
@@ -14490,7 +14490,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": "LV"
+                "team": null
             }
         ],
         "dropped": [
@@ -15855,7 +15855,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Marquez Valdes-Scantling",
                 "position": "WR",
-                "team": "PIT"
+                "team": null
             }
         ],
         "faab": 0,
@@ -15876,7 +15876,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Marquez Valdes-Scantling",
                 "position": "WR",
-                "team": "PIT"
+                "team": null
             }
         ],
         "dropped": [
@@ -20018,7 +20018,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Marquez Valdes-Scantling",
                 "position": "WR",
-                "team": "PIT"
+                "team": null
             }
         ],
         "faab": 0,
