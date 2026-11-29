@@ -4,6 +4,48 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2127153876956799460",
+      "player": "Omarion Hampton",
+      "meta": "RB \u00b7 LAC",
+      "date": "2026-11-29",
+      "author": "NFL",
+      "text": "Omarion Hampton runs it in for 6\ufe0f\u20e3\n\nNEvsLAC on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 319,
+      "secs": 14,
+      "game_id": "401873093",
+      "game_time": "Q1 3:23",
+      "play_key": "401873093:401873093717",
+      "played_at": "2026-11-29T21:31:44Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127153735994634240/img/pZbyCCNfYwdSZhSk.jpg",
+      "published": "2026-11-29T21:32:59Z",
+      "video": "https://video.twimg.com/amplify_video/2127153735994634240/vid/avc1/1920x1080/rEMKCvTzSwFlVATB.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://x.com/NFL/status/2127145164917686412",
+      "player": "Devaughn Vele",
+      "meta": "WR \u00b7 NO",
+      "date": "2026-11-29",
+      "author": "NFL",
+      "text": "Late strike from Shough to Vele for a Saints TD\n\nNOvsCIN on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 204,
+      "secs": 11,
+      "game_id": "401873087",
+      "game_time": "Q4 0:45",
+      "play_key": "401873087:4018730873955",
+      "played_at": "2026-11-29T20:57:22Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127145045065441280/img/P47bC4-q3xP1aV20.jpg",
+      "published": "2026-11-29T20:58:22Z",
+      "video": "https://video.twimg.com/amplify_video/2127145045065441280/vid/avc1/1920x1080/jMy9_KfRfO-UtsX0.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.youtube.com/shorts/ppFMNr7F3Ik",
       "player": "Brian Robinson Jr.",
       "meta": "RB \u00b7 ATL",
@@ -23,6 +65,25 @@
       "author_name": "Atlanta Falcons",
       "avatar": "",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50635174/kirk-cousins-connects-tj-hockenson-vikings-td",
+      "player": "Kyler Murray",
+      "meta": "QB \u00b7 MIN",
+      "date": "2026-11-29",
+      "author": "ESPN",
+      "text": "Live on FOX: Kirk Cousins connects with T.J. Hockenson for a Vikings TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873084",
+      "game_id": "401873084",
+      "game_time": "Q1 4:47",
+      "play_key": "401873084:401873084628",
+      "played_at": "2026-11-29T18:23:01Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.jpg",
+      "published": "2026-11-29T18:49:15Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50611502/crucial-rashee-rice-catch-third-overturned-review",
@@ -532,19 +593,19 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50569951/justin-jefferson-visibly-upset-fumbling-third-quarter",
-      "player": "Kyler Murray",
-      "meta": "QB \u00b7 MIN",
-      "date": "2026-11-23",
+      "url": "https://www.espn.com/video/clip/_/id/50636530/tyler-shough-misses-mark-saints-turn-downs",
+      "player": "Patrick Mahomes",
+      "meta": "QB \u00b7 KC",
+      "date": "2026-11-29",
       "author": "ESPN",
-      "text": "Justin Jefferson visibly upset after fumbling in third quarter",
+      "text": "Tyler Shough misses the mark as Saints turn it over on downs",
       "verified": true,
       "faves": 0,
       "secs": 0,
-      "espn_game": "401873077",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1122/6a9ad9671fa54108b400d741c3a8aa431417/6a9ad9671fa54108b400d741c3a8aa431417.jpg",
-      "published": "2026-11-23T04:33:24Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1123/6a9ad967-1fa5-4108-b400-d741c3a8aa43/6a9ad967-1fa5-4108-b400-d741c3a8aa43.mp4"
+      "espn_game": "401873087",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6.jpg",
+      "published": "2026-11-29T20:26:15Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6.mp4"
     }
   ]
 }
