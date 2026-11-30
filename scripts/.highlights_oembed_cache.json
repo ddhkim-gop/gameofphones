@@ -3545,7 +3545,7 @@
   "author": "ESPN",
   "author_url": "https://www.espn.com",
   "date": "2026-11-29",
-  "text": "Live on FOX: Kirk Cousins connects with T.J. Hockenson for a Vikings TD",
+  "text": "Kirk Cousins connects with T.J. Hockenson for a Vikings TD",
   "url": "https://www.espn.com/video/clip/_/id/50635174/kirk-cousins-connects-tj-hockenson-vikings-td"
  },
  "https://www.espn.com/video/clip/_/id/50635267/chris-rodriguez-jr-powers-2nd-td-game": {
@@ -3590,11 +3590,32 @@
   "text": "Jonathan Taylor breaks several tackles for his 2nd TD of the game",
   "url": "https://www.espn.com/video/clip/_/id/50635812/jonathan-taylor-breaks-several-tackles-2nd-td-game"
  },
+ "https://www.espn.com/video/clip/_/id/50635920/trevor-lawrence-fakes-handoff-runs-jags-td": {
+  "author": "ESPN",
+  "author_url": "https://www.espn.com",
+  "date": "2026-11-29",
+  "text": "Trevor Lawrence fakes the handoff and runs in for a Jags TD",
+  "url": "https://www.espn.com/video/clip/_/id/50635920/trevor-lawrence-fakes-handoff-runs-jags-td"
+ },
+ "https://www.espn.com/video/clip/_/id/50636049/ravens-pull-trick-play-big-gain-justice-hill": {
+  "author": "ESPN",
+  "author_url": "https://www.espn.com",
+  "date": "2026-11-29",
+  "text": "Ravens pull off a trick play for a big gain by Justice Hill",
+  "url": "https://www.espn.com/video/clip/_/id/50636049/ravens-pull-trick-play-big-gain-justice-hill"
+ },
+ "https://www.espn.com/video/clip/_/id/50636206/zay-flowers-burns-defender-double-move-75-yard-td": {
+  "author": "ESPN",
+  "author_url": "https://www.espn.com",
+  "date": "2026-11-29",
+  "text": "Zay Flowers burns defender with double move for 75-yard TD",
+  "url": "https://www.espn.com/video/clip/_/id/50636206/zay-flowers-burns-defender-double-move-75-yard-td"
+ },
  "https://www.espn.com/video/clip/_/id/50636319/michael-penix-jr-keeps-a-falcons-touchdown": {
   "author": "ESPN",
   "author_url": "https://www.espn.com",
   "date": "2026-11-29",
-  "text": "Live on FOX: Michael Penix Jr. keeps it himself for a Falcons touchdown",
+  "text": "Michael Penix Jr. keeps it himself for a Falcons touchdown",
   "url": "https://www.espn.com/video/clip/_/id/50636319/michael-penix-jr-keeps-a-falcons-touchdown"
  },
  "https://www.espn.com/video/clip/_/id/50636530/tyler-shough-misses-mark-saints-turn-downs": {
@@ -3615,7 +3636,7 @@
   "author": "ESPN",
   "author_url": "https://www.espn.com",
   "date": "2026-11-29",
-  "text": "Live on FOX: Aaron Jones Sr. punches it in for a Vikings TD",
+  "text": "Aaron Jones Sr. punches it in for a Vikings TD",
   "url": "https://www.espn.com/video/clip/_/id/50636672/aaron-jones-sr-punches-a-vikings-td"
  },
  "https://www.espn.com/video/clip/_/id/50636776/ball-deflected-colbie-young-hands-bengals-td": {
@@ -3632,12 +3653,26 @@
   "text": "Michael Penix Jr. turns the ball over after throwing a backward pass",
   "url": "https://www.espn.com/video/clip/_/id/50636979/michael-penix-jr-turns-ball-throwing-backward-pass"
  },
+ "https://www.espn.com/video/clip/_/id/50637015/texans-flea-flicker-pays-stroud-finds-harrison-td": {
+  "author": "ESPN",
+  "author_url": "https://www.espn.com",
+  "date": "2026-11-29",
+  "text": "Texans' flea flicker pays off as Stroud finds Harrison for a TD.  Texans' flea flicker pays off as Stroud finds Harrison for a TD",
+  "url": "https://www.espn.com/video/clip/_/id/50637015/texans-flea-flicker-pays-stroud-finds-harrison-td"
+ },
  "https://www.espn.com/video/clip/_/id/50637112/cam-ward-finds-elic-ayomanor-cut-jags-lead": {
   "author": "ESPN",
   "author_url": "https://www.espn.com",
   "date": "2026-11-29",
   "text": "Cam Ward finds Elic Ayomanor to cut into the Jags lead. Cam Ward finds Elic Ayomanor to cut into the Jags lead ",
   "url": "https://www.espn.com/video/clip/_/id/50637112/cam-ward-finds-elic-ayomanor-cut-jags-lead"
+ },
+ "https://www.espn.com/video/clip/_/id/50637352/greg-dulcich-rises-defender-dolphins-td": {
+  "author": "ESPN",
+  "author_url": "https://www.espn.com",
+  "date": "2026-11-29",
+  "text": "Greg Dulcich rises above his defender for Dolphins TD. Greg Dulcich rises above his defender for Dolphins TD ",
+  "url": "https://www.espn.com/video/clip/_/id/50637352/greg-dulcich-rises-defender-dolphins-td"
  },
  "https://www.espn.com/video/clip/_/id/50637585/omarion-hampton-gets-chargers-board-4-yard-td": {
   "author": "ESPN",
@@ -25011,7 +25046,7 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-11-30",
-  "faves": 385,
+  "faves": 432,
   "secs": 14,
   "text": "KC Concepcion is tough to tackle \ud83d\ude2e\u200d\ud83d\udca8\n\nLVvsCLE on NBC/Peacock\nStream on @NFLPlus",
   "url": "https://x.com/NFL/status/2127225632677593595"
@@ -25020,7 +25055,7 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-11-30",
-  "faves": 355,
+  "faves": 386,
   "secs": 17,
   "text": "What a catch by Jerry Jeudy!\n\nLVvsCLE on NBC/Peacock\nStream on @NFLPlus",
   "url": "https://x.com/NFL/status/2127232604097429984"
@@ -25029,7 +25064,7 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-11-30",
-  "faves": 444,
+  "faves": 486,
   "secs": 7,
   "text": "Jerry Jeudy follows up with another big catch but this time in the end zone \ud83d\ude0c\n\nLVvsCLE on NBC/Peacock\nStream on @NFLPlus",
   "url": "https://x.com/NFL/status/2127233289241190828"
@@ -25038,10 +25073,28 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-11-30",
-  "faves": 1627,
+  "faves": 2263,
   "secs": 16,
   "text": "Fernando Mendoza connects with Michael Mayer in the end zone!\n\nLVvsCLE on NBC/Peacock\nStream on @NFLPlus",
   "url": "https://x.com/NFL/status/2127238146635300909"
+ },
+ "https://x.com/NFL/status/2127249662088552934": {
+  "author": "NFL",
+  "author_url": "https://x.com/NFL",
+  "date": "2026-11-30",
+  "faves": 573,
+  "secs": 17,
+  "text": "Ashton Jeanty with room to run \ud83c\udfc3\n\nLVvsCLE on NBC/Peacock\nStream on @NFLPlus",
+  "url": "https://x.com/NFL/status/2127249662088552934"
+ },
+ "https://x.com/NFL/status/2127256971908964771": {
+  "author": "NFL",
+  "author_url": "https://x.com/NFL",
+  "date": "2026-11-30",
+  "faves": 1098,
+  "secs": 12,
+  "text": "Fernando Mendoza gets his first win as an NFL starter \ud83d\ude24",
+  "url": "https://x.com/NFL/status/2127256971908964771"
  },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "author": "NFL Touchdown Videos",
@@ -26491,7 +26544,7 @@
   "author": "NFLonFOX",
   "author_url": "https://x.com/NFLonFOX",
   "date": "2026-11-27",
-  "faves": 1414,
+  "faves": 1415,
   "secs": 165,
   "text": "\u201cNobody wins when the family feuds.\u201d\n\n@TomBrady on Aaron Rodgers",
   "url": "https://x.com/NFLonFOX/status/2126111147547935021"
@@ -26581,7 +26634,7 @@
   "author": "NFLonFOX",
   "author_url": "https://x.com/NFLonFOX",
   "date": "2026-11-29",
-  "faves": 570,
+  "faves": 619,
   "secs": 13,
   "text": "JAXON SMITH-NJIGBA LONG-BALL TOUCHDOWN\n\n\ud83d\udcfa: FOX/FOX One",
   "url": "https://x.com/NFLonFOX/status/2127170502280040612"
@@ -26590,7 +26643,7 @@
   "author": "NFLonFOX",
   "author_url": "https://x.com/NFLonFOX",
   "date": "2026-11-29",
-  "faves": 709,
+  "faves": 823,
   "secs": 11,
   "text": "Ernest Jones giving Mike Evans a taste of his own medicine",
   "url": "https://x.com/NFLonFOX/status/2127185864531022133"
@@ -26599,7 +26652,7 @@
   "author": "NFLonFOX",
   "author_url": "https://x.com/NFLonFOX",
   "date": "2026-11-29",
-  "faves": 398,
+  "faves": 412,
   "secs": 10,
   "text": "Mac Jones finds CMC and the @49ers have tied it up!\n\n\ud83d\udcfa: FOX/FOX One",
   "url": "https://x.com/NFLonFOX/status/2127190685593870635"
