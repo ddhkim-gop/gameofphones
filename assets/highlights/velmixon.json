@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50638457/jaxon-smith-njigba-hauls-56-yard-td-pass-seahawks",
+      "player": "Drew Lock",
+      "meta": "QB \u00b7 SEA",
+      "date": "2026-11-29",
+      "author": "ESPN",
+      "text": "Live on FOX: Jaxon Smith-Njigba hauls in 56-yard TD pass for Seahawks",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873091",
+      "game_id": "401873091",
+      "game_time": "Q2 4:22",
+      "play_key": "401873091:4018730911673",
+      "played_at": "2026-11-29T22:35:11Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/a19627b5764649c9b19ed7c90049e6dc1068/a19627b5764649c9b19ed7c90049e6dc1068.jpg",
+      "published": "2026-11-29T22:44:55Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/a19627b5-7646-49c9-b19e-d7c90049e6dc/a19627b5-7646-49c9-b19e-d7c90049e6dc.mp4"
+    },
+    {
       "url": "https://x.com/NFL/status/2127153399145939361",
       "player": "Ladd McConkey",
       "meta": "WR \u00b7 LAC",
