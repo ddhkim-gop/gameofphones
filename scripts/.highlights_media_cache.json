@@ -5003,7 +5003,7 @@
   "game_time": "Q1 3:23",
   "play_key": "401873093:401873093717",
   "played_at": "2026-11-29T21:31:44Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/42576931-ce1c-4061-aa93-70a1ec790d15/42576931-ce1c-4061-aa93-70a1ec790d15.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/42576931ce1c4061aa9370a1ec790d151159/42576931ce1c4061aa9370a1ec790d151159.jpg",
   "published": "2026-11-29T21:39:58Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/42576931-ce1c-4061-aa93-70a1ec790d15/42576931-ce1c-4061-aa93-70a1ec790d15.mp4"
  },
@@ -5013,7 +5013,7 @@
   "game_time": "Q2 12:30",
   "play_key": "401873093:4018730931258",
   "played_at": "2026-11-29T21:54:53Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/32c3a5f8-944e-4791-b1a0-79208197db85/32c3a5f8-944e-4791-b1a0-79208197db85.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/32c3a5f8944e4791b1a079208197db851163/32c3a5f8944e4791b1a079208197db851163.jpg",
   "published": "2026-11-29T21:57:39Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/32c3a5f8-944e-4791-b1a0-79208197db85/32c3a5f8-944e-4791-b1a0-79208197db85.mp4"
  },
@@ -5033,9 +5033,19 @@
   "game_time": "Q2 12:30",
   "play_key": "401873093:4018730931258",
   "played_at": "2026-11-29T21:54:53Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/07c9a7fd-15a0-4688-8adc-633c9f14b4d3/07c9a7fd-15a0-4688-8adc-633c9f14b4d3.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/07c9a7fd15a046888adc633c9f14b4d31164/07c9a7fd15a046888adc633c9f14b4d31164.jpg",
   "published": "2026-11-29T22:04:25Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/07c9a7fd-15a0-4688-8adc-633c9f14b4d3/07c9a7fd-15a0-4688-8adc-633c9f14b4d3.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50637954/jacory-croskey-merritt-finds-end-zone-commanders": {
+  "espn_game": "401873092",
+  "game_id": "401873092",
+  "game_time": "Q2 10:25",
+  "play_key": "401873092:4018730921019",
+  "played_at": "2026-11-29T22:01:53Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/cae7130d-f69b-4f99-8245-661430b6c1de/cae7130d-f69b-4f99-8245-661430b6c1de.jpg",
+  "published": "2026-11-29T22:16:26Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/cae7130d-f69b-4f99-8245-661430b6c1de/cae7130d-f69b-4f99-8245-661430b6c1de.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50638024/cooper-kupp-tumbles-end-zone-catching-pass-sam-darnold": {
   "espn_game": "401873091",
@@ -5063,7 +5073,7 @@
   "game_time": "Q2 1:46",
   "play_key": "401873093:4018730931921",
   "played_at": "2026-11-29T22:23:45Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/a1df52fc-3668-4c94-b1cd-5110e9226052/a1df52fc-3668-4c94-b1cd-5110e9226052.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/a1df52fc36684c94b1cd5110e92260521169/a1df52fc36684c94b1cd5110e92260521169.jpg",
   "published": "2026-11-29T22:33:00Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/a1df52fc-3668-4c94-b1cd-5110e9226052/a1df52fc-3668-4c94-b1cd-5110e9226052.mp4"
  },
@@ -5083,7 +5093,7 @@
   "game_time": "Q3 12:28",
   "play_key": "401873093:4018730932427",
   "played_at": "2026-11-29T22:54:02Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/94415ed3-7fa9-498c-a668-2837a41a18cb/94415ed3-7fa9-498c-a668-2837a41a18cb.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/94415ed37fa9498ca6682837a41a18cb1171/94415ed37fa9498ca6682837a41a18cb1171.jpg",
   "published": "2026-11-29T23:09:33Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/94415ed3-7fa9-498c-a668-2837a41a18cb/94415ed3-7fa9-498c-a668-2837a41a18cb.mp4"
  },
