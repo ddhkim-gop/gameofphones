@@ -4,25 +4,23 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
-      "url": "https://x.com/49ers/status/2127190982546608175",
-      "player": "Christian McCaffrey & Mac Jones",
-      "meta": "RB \u00b7 SF",
+      "url": "https://www.espn.com/video/clip/_/id/50639591/mccaffrey-hauls-td-pull-49ers-level-seahawks",
+      "player": "Mac Jones",
+      "meta": "QB \u00b7 SF",
       "date": "2026-11-30",
-      "author": "49ers",
-      "text": "10 + 23 = Touchdown \u2b50\n\n \ud83d\udcfa: FOX",
+      "author": "ESPN",
+      "text": "Live on FOX: McCaffrey hauls in a TD to pull 49ers level with Seahawks",
       "verified": true,
-      "faves": 557,
-      "secs": 16,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873091",
       "game_id": "401873091",
       "game_time": "Q4 11:59",
       "play_key": "401873091:4018730913325",
       "played_at": "2026-11-29T23:56:11Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127190086936887296/img/dQpInU7TAFaotUa7.jpg",
-      "published": "2026-11-30T00:00:26Z",
-      "video": "https://video.twimg.com/amplify_video/2127190086936887296/vid/avc1/1920x1080/jdRZXFA8lhnhnjIE.mp4",
-      "author_name": "San Francisco 49ers",
-      "avatar": "https://pbs.twimg.com/profile_images/2125705999868915712/lzOL6tm1_normal.jpg",
-      "author_verified": true
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/f2a71b10-720f-4199-bd1a-58d4b0ca0aac/f2a71b10-720f-4199-bd1a-58d4b0ca0aac.jpg",
+      "published": "2026-11-30T00:13:26Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/f2a71b10-720f-4199-bd1a-58d4b0ca0aac/f2a71b10-720f-4199-bd1a-58d4b0ca0aac.mp4"
     },
     {
       "url": "https://x.com/49ers/status/2127185865487372666",
@@ -42,7 +40,7 @@
       "published": "2026-11-29T23:40:06Z",
       "video": "https://video.twimg.com/amplify_video/2127185276405723136/vid/avc1/1920x1080/PWu2L2vwpbaetupk.mp4",
       "author_name": "San Francisco 49ers",
-      "avatar": "https://pbs.twimg.com/profile_images/2125705999868915712/lzOL6tm1_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -63,7 +61,7 @@
       "published": "2026-11-29T23:35:27Z",
       "video": "https://video.twimg.com/amplify_video/2127184312730898432/vid/avc1/1920x1080/U9yIbV80-BVP351P.mp4",
       "author_name": "San Francisco 49ers",
-      "avatar": "https://pbs.twimg.com/profile_images/2125705999868915712/lzOL6tm1_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -84,7 +82,7 @@
       "published": "2026-11-29T23:23:12Z",
       "video": "https://video.twimg.com/amplify_video/2127181468866945024/vid/avc1/1920x1080/RVZEEuWW1pO_4Amb.mp4",
       "author_name": "New England Patriots",
-      "avatar": "https://pbs.twimg.com/profile_images/2110415676393340928/jGZjXu_R_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -105,7 +103,7 @@
       "published": "2026-11-29T22:56:02Z",
       "video": "https://video.twimg.com/amplify_video/2127174723595583488/vid/avc1/1920x1080/Sb1DYr0kzeUFqKat.mp4",
       "author_name": "New England Patriots",
-      "avatar": "https://pbs.twimg.com/profile_images/2110415676393340928/jGZjXu_R_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -126,7 +124,7 @@
       "published": "2026-11-29T21:56:47Z",
       "video": "https://video.twimg.com/amplify_video/2127159814640062465/vid/avc1/1920x1080/YVgOqWNg3W395yMe.mp4",
       "author_name": "New England Patriots",
-      "avatar": "https://pbs.twimg.com/profile_images/2110415676393340928/jGZjXu_R_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -322,7 +320,7 @@
       "published": "2026-11-23T03:54:50Z",
       "video": "https://video.twimg.com/amplify_video/2124712710499938304/vid/avc1/1920x1080/MFdshRHbL5s4h4uy.mp4",
       "author_name": "San Francisco 49ers",
-      "avatar": "https://pbs.twimg.com/profile_images/2125705999868915712/lzOL6tm1_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
