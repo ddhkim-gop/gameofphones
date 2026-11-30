@@ -20525,6 +20525,15 @@
   "published": "2026-11-29T23:47:19Z",
   "video": "https://video.twimg.com/amplify_video/2127187365869314048/vid/avc1/1080x1440/PnTQJrzBGcdmaH9R.mp4"
  },
+ "https://x.com/NFL/status/2127225632677593595": {
+  "game_id": "401873086",
+  "game_time": "Q2 8:49",
+  "play_key": "401873086:4018730861311",
+  "played_at": "2026-11-30T02:16:30Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127225431011291136/img/yUaLHW10oiMOfYpg.jpg",
+  "published": "2026-11-30T02:18:07Z",
+  "video": "https://video.twimg.com/amplify_video/2127225431011291136/vid/avc1/1920x1080/eCX45UUtSxTUa0d2.mp4"
+ },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2098241229179981824/vid/avc1/1920x1080/Z9YA4l2bMWqkTm7Y.mp4?tag=29"
@@ -21375,6 +21384,33 @@
   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2127116431732899841/pu/img/D9TPK_S0IFbi-ygQ.jpg",
   "published": "2026-11-29T19:05:38Z",
   "video": "https://video.twimg.com/ext_tw_video/2127116431732899841/pu/vid/avc1/1280x720/ZRKKbILVjoRjZzF6.mp4?tag=12"
+ },
+ "https://x.com/NFLonFOX/status/2127170502280040612": {
+  "game_id": "401873091",
+  "game_time": "Q2 4:22",
+  "play_key": "401873091:4018730911673",
+  "played_at": "2026-11-29T22:35:11Z",
+  "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2127170467366629378/pu/img/yLk0whQv0z_auX7O.jpg",
+  "published": "2026-11-29T22:39:03Z",
+  "video": "https://video.twimg.com/ext_tw_video/2127170467366629378/pu/vid/avc1/1280x720/U1tdX4wEbRmAdt_Y.mp4?tag=12"
+ },
+ "https://x.com/NFLonFOX/status/2127185864531022133": {
+  "game_id": "401873091",
+  "game_time": "Q3 1:05",
+  "play_key": "401873091:4018730912861",
+  "played_at": "2026-11-29T23:34:05Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127185707546611712/img/cWrqOOJiooyDToVI.jpg",
+  "published": "2026-11-29T23:40:05Z",
+  "video": "https://video.twimg.com/amplify_video/2127185707546611712/vid/avc1/1080x1920/djsPC5GBQ-E9hHjQ.mp4"
+ },
+ "https://x.com/NFLonFOX/status/2127190685593870635": {
+  "game_id": "401873091",
+  "game_time": "Q4 11:59",
+  "play_key": "401873091:4018730913325",
+  "played_at": "2026-11-29T23:56:11Z",
+  "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2127190653377413120/pu/img/BZBXE0qv8qPLxdyE.jpg",
+  "published": "2026-11-29T23:59:15Z",
+  "video": "https://video.twimg.com/ext_tw_video/2127190653377413120/pu/vid/avc1/1280x720/W3l-ozPHi1MveW8t.mp4?tag=12"
  },
  "https://x.com/Panthers/status/2111884278594191399": {
   "game_id": "401872998",
