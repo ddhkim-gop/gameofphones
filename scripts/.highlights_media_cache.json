@@ -4885,6 +4885,32 @@
   "published": "2026-11-29T19:28:52Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/385d5cb7-f936-4c4d-8a43-9d06c4eddec5/385d5cb7-f936-4c4d-8a43-9d06c4eddec5.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50635920/trevor-lawrence-fakes-handoff-runs-jags-td": {
+  "espn_game": "401873090",
+  "game_id": "401873090",
+  "game_time": "Q2 1:56",
+  "play_key": "401873090:4018730902078",
+  "played_at": "2026-11-29T19:22:43Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/b8e3e96e-8867-435c-ac35-cb6c6ccba266/b8e3e96e-8867-435c-ac35-cb6c6ccba266.jpg",
+  "published": "2026-11-29T19:34:00Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/b8e3e96e-8867-435c-ac35-cb6c6ccba266/b8e3e96e-8867-435c-ac35-cb6c6ccba266.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50636049/ravens-pull-trick-play-big-gain-justice-hill": {
+  "espn_game": "401873085",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/c0677a5e-2011-482a-8348-fb6743f0b25c/c0677a5e-2011-482a-8348-fb6743f0b25c.jpg",
+  "published": "2026-11-29T19:48:39Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/c0677a5e-2011-482a-8348-fb6743f0b25c/c0677a5e-2011-482a-8348-fb6743f0b25c.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50636206/zay-flowers-burns-defender-double-move-75-yard-td": {
+  "espn_game": "401873085",
+  "game_id": "401873085",
+  "game_time": "Q3 14:44",
+  "play_key": "401873085:4018730852337",
+  "played_at": "2026-11-29T19:46:16Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/9e5ecb29-641f-405c-aebc-9be8450fb6a0/9e5ecb29-641f-405c-aebc-9be8450fb6a0.jpg",
+  "published": "2026-11-29T20:01:54Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/9e5ecb29-641f-405c-aebc-9be8450fb6a0/9e5ecb29-641f-405c-aebc-9be8450fb6a0.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50636319/michael-penix-jr-keeps-a-falcons-touchdown": {
   "espn_game": "401873084",
   "game_id": "401873084",
@@ -4932,10 +4958,24 @@
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/d7cc4f53-4f1f-4993-9fe7-4b967c46b830/d7cc4f53-4f1f-4993-9fe7-4b967c46b830.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50636979/michael-penix-jr-turns-ball-throwing-backward-pass": {
-  "espn_game": "401873085",
+  "espn_game": "401873084",
+  "game_id": "401873084",
+  "game_time": "Q4 3:59",
+  "play_key": "401873084:4018730843816",
+  "played_at": "2026-11-29T20:46:20Z",
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/7d5a9bc8-9fdd-40d1-8414-ddcc5ff32307/7d5a9bc8-9fdd-40d1-8414-ddcc5ff32307.jpg",
   "published": "2026-11-29T20:54:37Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/7d5a9bc8-9fdd-40d1-8414-ddcc5ff32307/7d5a9bc8-9fdd-40d1-8414-ddcc5ff32307.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50637015/texans-flea-flicker-pays-stroud-finds-harrison-td": {
+  "espn_game": "401873085",
+  "game_id": "401873085",
+  "game_time": "Q4 3:00",
+  "play_key": "401873085:4018730853831",
+  "played_at": "2026-11-29T20:46:40Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/263c6f86-f9f2-496b-a090-a0988e83cc41/263c6f86-f9f2-496b-a090-a0988e83cc41.jpg",
+  "published": "2026-11-29T20:58:31Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/263c6f86-f9f2-496b-a090-a0988e83cc41/263c6f86-f9f2-496b-a090-a0988e83cc41.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50637112/cam-ward-finds-elic-ayomanor-cut-jags-lead": {
   "espn_game": "401873090",
@@ -4946,6 +4986,16 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/dbd6fb73-f97c-4abf-9ffb-ab597e5dbfa2/dbd6fb73-f97c-4abf-9ffb-ab597e5dbfa2.jpg",
   "published": "2026-11-29T21:09:57Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/dbd6fb73-f97c-4abf-9ffb-ab597e5dbfa2/dbd6fb73-f97c-4abf-9ffb-ab597e5dbfa2.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50637352/greg-dulcich-rises-defender-dolphins-td": {
+  "espn_game": "401873089",
+  "game_id": "401873089",
+  "game_time": "Q4 1:45",
+  "play_key": "401873089:4018730894454",
+  "played_at": "2026-11-29T21:16:44Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/03c55f653f4f43a892164245ce7cf971991/03c55f653f4f43a892164245ce7cf971991.jpg",
+  "published": "2026-11-29T21:27:26Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/03c55f65-3f4f-43a8-9216-4245ce7cf971/03c55f65-3f4f-43a8-9216-4245ce7cf971.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50637585/omarion-hampton-gets-chargers-board-4-yard-td": {
   "espn_game": "401873093",
@@ -20574,6 +20624,16 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127238024216100864/img/Va0U4UUXTCR8JYsA.jpg",
   "published": "2026-11-30T03:07:50Z",
   "video": "https://video.twimg.com/amplify_video/2127238024216100864/vid/avc1/1920x1080/E0WSXjcbXl0iyBb2.mp4"
+ },
+ "https://x.com/NFL/status/2127249662088552934": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127249491879505920/img/vn1XmRY6mTdBAEL9.jpg",
+  "published": "2026-11-30T03:53:36Z",
+  "video": "https://video.twimg.com/amplify_video/2127249491879505920/vid/avc1/1920x1080/gSfKZ1H7sIBe2ZCP.mp4"
+ },
+ "https://x.com/NFL/status/2127256971908964771": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127256824584056832/img/LdUc_Yk-9Y4SfL0e.jpg",
+  "published": "2026-11-30T04:22:39Z",
+  "video": "https://video.twimg.com/amplify_video/2127256824584056832/vid/avc1/1920x1080/yhTxSaqaUbHVf_DP.mp4"
  },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
