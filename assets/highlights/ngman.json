@@ -1,6 +1,6 @@
 {
   "team": "ngman",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -258,27 +258,6 @@
       "video": "https://video.twimg.com/amplify_video/2125078968881807360/vid/avc1/1920x1080/sM4HDHEDFivIfnQz.mp4",
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.youtube.com/shorts/YRGgp73wPrU",
-      "player": "Jack Bech",
-      "meta": "WR \u00b7 LV",
-      "date": "2026-11-23",
-      "author": "Raiders",
-      "text": "JACK-POT! \ud83c\udff4\u200d\u2620\ufe0f",
-      "verified": true,
-      "faves": 361,
-      "secs": 19,
-      "game_id": "401873075",
-      "game_time": "Q4 4:29",
-      "play_key": "401873075:4018730754074",
-      "played_at": "2026-11-23T00:20:02Z",
-      "poster": "https://i.ytimg.com/vi/YRGgp73wPrU/hqdefault.jpg",
-      "published": "2026-11-23T00:43:40Z",
-      "youtube": "YRGgp73wPrU",
-      "author_name": "Las Vegas Raiders",
-      "avatar": "https://pbs.twimg.com/profile_images/1846312316486537220/UXydCG21_normal.jpg",
       "author_verified": true
     },
     {

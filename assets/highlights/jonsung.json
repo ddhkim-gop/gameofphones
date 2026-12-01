@@ -1,6 +1,6 @@
 {
   "team": "jonsung",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -404,69 +404,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1126/87ea7994-ab94-4c4d-919e-38dcdf0224e7/87ea7994-ab94-4c4d-919e-38dcdf0224e7.mp4"
     },
     {
-      "url": "https://www.youtube.com/shorts/J0cAnqHv2U4",
-      "player": "Kirk Cousins",
-      "meta": "QB \u00b7 MIN",
-      "date": "2026-11-23",
-      "author": "Vikings",
-      "text": "Kirk Cousins runs out for warmups in Mexico City",
-      "verified": false,
-      "faves": 48,
-      "secs": 16,
-      "poster": "https://i.ytimg.com/vi/J0cAnqHv2U4/hqdefault.jpg",
-      "published": "2026-11-23T00:20:03Z",
-      "youtube": "J0cAnqHv2U4",
-      "played_at": "2026-11-23T02:34:33Z",
-      "game_time": "Q2 1:59",
-      "play_key": "401873077:4018730771735",
-      "game_id": "401873077",
-      "author_name": "Minnesota Vikings",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/49ers/status/2124692886306374114",
-      "player": "Mike Evans",
-      "meta": "WR \u00b7 SF",
-      "date": "2026-11-23",
-      "author": "49ers",
-      "text": "Nobody does it like Mike \ud83d\ude2e\u200d\ud83d\udca8\n\n\ud83d\udcfa NBC",
-      "verified": true,
-      "faves": 2051,
-      "secs": 13,
-      "game_id": "401873077",
-      "game_time": "Q2 2:09",
-      "play_key": "401873077:4018730771660",
-      "played_at": "2026-11-23T02:31:08Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2124692351926853632/img/A-rDT9MiuDObtcsX.jpg",
-      "published": "2026-11-23T02:33:53Z",
-      "video": "https://video.twimg.com/amplify_video/2124692351926853632/vid/avc1/1920x1080/8Of61Uem8sQX6Kkc.mp4",
-      "author_name": "San Francisco 49ers",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/NFL/status/2124676959418581134",
-      "player": "George Kittle",
-      "meta": "TE \u00b7 SF",
-      "date": "2026-11-23",
-      "author": "NFL",
-      "text": "George Kittle scores the first TD of the game in Mexico \ud83d\udde3\ufe0f\n\nMINvsSF on NBC/Peacock\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 1624,
-      "secs": 9,
-      "game_id": "401873077",
-      "game_time": "Q1 11:16",
-      "play_key": "401873077:401873077208",
-      "played_at": "2026-11-23T01:29:08Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2124676752677167104/img/D1-5P7eN10b-qEKt.jpg",
-      "published": "2026-11-23T01:30:36Z",
-      "video": "https://video.twimg.com/amplify_video/2124676752677167104/vid/avc1/1920x1080/XymcHDFk1Fl7D2rH.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50616923/falcons-play-familiar-face-kirk-cousins",
       "player": "Kirk Cousins",
       "meta": "QB \u00b7 MIN",
@@ -495,21 +432,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1126/4874dde9-cf58-4cd5-b30b-6a10111da4eb/4874dde9-cf58-4cd5-b30b-6a10111da4eb.jpg",
       "published": "2026-11-26T04:31:04Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1126/4874dde9-cf58-4cd5-b30b-6a10111da4eb/4874dde9-cf58-4cd5-b30b-6a10111da4eb.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50569951/justin-jefferson-visibly-upset-fumbling-third-quarter",
-      "player": "Justin Jefferson",
-      "meta": "WR \u00b7 MIN",
-      "date": "2026-11-23",
-      "author": "ESPN",
-      "text": "Justin Jefferson visibly upset after fumbling in third quarter",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873077",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1122/6a9ad9671fa54108b400d741c3a8aa431417/6a9ad9671fa54108b400d741c3a8aa431417.jpg",
-      "published": "2026-11-23T04:33:24Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1123/6a9ad967-1fa5-4108-b400-d741c3a8aa43/6a9ad967-1fa5-4108-b400-d741c3a8aa43.mp4"
     }
   ]
 }
