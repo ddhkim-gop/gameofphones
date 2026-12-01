@@ -1,6 +1,6 @@
 {
   "team": "NoSkilzPak",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -187,48 +187,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1124/6d24cb4d-5a59-4d73-a6fc-7f95f11ca5cb/6d24cb4d-5a59-4d73-a6fc-7f95f11ca5cb.mp4"
     },
     {
-      "url": "https://x.com/49ers/status/2124692886306374114",
-      "player": "Brock Purdy",
-      "meta": "QB \u00b7 SF",
-      "date": "2026-11-23",
-      "author": "49ers",
-      "text": "Nobody does it like Mike \ud83d\ude2e\u200d\ud83d\udca8\n\n\ud83d\udcfa NBC",
-      "verified": true,
-      "faves": 2051,
-      "secs": 13,
-      "game_id": "401873077",
-      "game_time": "Q2 2:09",
-      "play_key": "401873077:4018730771660",
-      "played_at": "2026-11-23T02:31:08Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2124692351926853632/img/A-rDT9MiuDObtcsX.jpg",
-      "published": "2026-11-23T02:33:53Z",
-      "video": "https://video.twimg.com/amplify_video/2124692351926853632/vid/avc1/1920x1080/8Of61Uem8sQX6Kkc.mp4",
-      "author_name": "San Francisco 49ers",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/NFL/status/2124676959418581134",
-      "player": "Brock Purdy",
-      "meta": "QB \u00b7 SF",
-      "date": "2026-11-23",
-      "author": "NFL",
-      "text": "George Kittle scores the first TD of the game in Mexico \ud83d\udde3\ufe0f\n\nMINvsSF on NBC/Peacock\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 1624,
-      "secs": 9,
-      "game_id": "401873077",
-      "game_time": "Q1 11:16",
-      "play_key": "401873077:401873077208",
-      "played_at": "2026-11-23T01:29:08Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2124676752677167104/img/D1-5P7eN10b-qEKt.jpg",
-      "published": "2026-11-23T01:30:36Z",
-      "video": "https://video.twimg.com/amplify_video/2124676752677167104/vid/avc1/1920x1080/XymcHDFk1Fl7D2rH.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://x.com/NFL/status/2125789791119655387",
       "player": "Konata Mumpfield",
       "meta": "WR \u00b7 LAR",
@@ -259,23 +217,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1124/95b0dce3-392f-4cc0-ad7a-5024c25aaa30/95b0dce3-392f-4cc0-ad7a-5024c25aaa30.jpg",
       "published": "2026-11-24T02:40:00Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1124/95b0dce3-392f-4cc0-ad7a-5024c25aaa30/95b0dce3-392f-4cc0-ad7a-5024c25aaa30.mp4"
-    },
-    {
-      "url": "https://x.com/NFL/status/2124711273325892065",
-      "player": "Brock Purdy",
-      "meta": "QB \u00b7 SF",
-      "date": "2026-11-23",
-      "author": "NFL",
-      "text": "How did Purdy make this throw?\n\nMINvsSF on NBC/Peacock\nStream on @NFLPlus",
-      "verified": false,
-      "faves": 1752,
-      "secs": 12,
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2124711145596760064/img/-MgE0le67tCxVVov.jpg",
-      "published": "2026-11-23T03:46:57Z",
-      "video": "https://video.twimg.com/amplify_video/2124711145596760064/vid/avc1/1920x1080/VTPsLFsHra1jjqqI.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
     }
   ]
 }

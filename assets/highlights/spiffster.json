@@ -1,6 +1,6 @@
 {
   "team": "spiffster",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -270,25 +270,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1123/6d24cb4d5a594d73a6fc7f95f11ca5cb1391/6d24cb4d5a594d73a6fc7f95f11ca5cb1391.jpg",
       "published": "2026-11-24T04:07:25Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1124/6d24cb4d-5a59-4d73-a6fc-7f95f11ca5cb/6d24cb4d-5a59-4d73-a6fc-7f95f11ca5cb.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50568617/aaron-jones-sr-bulldozes-end-zone-vikings-td",
-      "player": "Aaron Jones Sr.",
-      "meta": "RB \u00b7 MIN",
-      "date": "2026-11-23",
-      "author": "ESPN",
-      "text": "Aaron Jones Sr. bulldozes into the end zone for a Vikings TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873077",
-      "game_id": "401873077",
-      "game_time": "Q1 1:13",
-      "play_key": "401873077:401873077850",
-      "played_at": "2026-11-23T01:55:28Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1122/0d6c3ded853e4654a496f7a3e4163ab71278/0d6c3ded853e4654a496f7a3e4163ab71278.jpg",
-      "published": "2026-11-23T02:04:39Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1123/0d6c3ded-853e-4654-a496-f7a3e4163ab7/0d6c3ded-853e-4654-a496-f7a3e4163ab7.mp4"
     },
     {
       "url": "https://www.youtube.com/shorts/F88SNN-cm4c",
