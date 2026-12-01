@@ -5933,7 +5933,7 @@ window.__STATIC_DATA__ = {
                 "weight": "223",
                 "years_exp": 9,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 291
             },
             {
@@ -7089,15 +7089,15 @@ window.__STATIC_DATA__ = {
                 "espn_id": null,
                 "name": "Dameon Pierce",
                 "position": "RB",
-                "team": null,
+                "team": "CHI",
                 "age": 26,
                 "birth_date": "2000-02-19",
                 "college": "Florida",
                 "height": "70",
                 "weight": "218",
                 "years_exp": 4,
-                "status": "Inactive",
-                "injury_status": "Questionable",
+                "status": "Active",
+                "injury_status": null,
                 "search_rank": 627
             },
             {
@@ -7359,7 +7359,7 @@ window.__STATIC_DATA__ = {
                 "weight": "192",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 615
             },
             {
@@ -9161,7 +9161,7 @@ window.__STATIC_DATA__ = {
                 "espn_id": 3917792,
                 "name": "Daniel Jones",
                 "position": "QB",
-                "team": null,
+                "team": "ATL",
                 "age": 29,
                 "birth_date": "1997-05-27",
                 "college": "Duke",
@@ -9247,7 +9247,7 @@ window.__STATIC_DATA__ = {
                 "espn_id": null,
                 "name": "Jaleel McLaughlin",
                 "position": "RB",
-                "team": null,
+                "team": "LAC",
                 "age": 26,
                 "birth_date": "2000-09-13",
                 "college": "Youngstown State",
@@ -10307,7 +10307,7 @@ window.__STATIC_DATA__ = {
                 "weight": "165",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 674
             },
             {
@@ -11145,7 +11145,7 @@ window.__STATIC_DATA__ = {
                 "weight": "207",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 13
             },
             {
@@ -12744,7 +12744,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": null
+                "team": "MIN"
             }
         ],
         "faab": 0,
@@ -13916,7 +13916,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": null
+                "team": "MIN"
             }
         ],
         "dropped": [],
@@ -14179,7 +14179,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": null
+                "team": "MIN"
             }
         ],
         "faab": 0,
@@ -14306,7 +14306,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": null
+                "team": "MIN"
             }
         ],
         "dropped": [],
@@ -14412,14 +14412,14 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Dameon Pierce",
                 "position": "RB",
-                "team": null
+                "team": "CHI"
             }
         ],
         "dropped": [
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": null
+                "team": "MIN"
             }
         ],
         "faab": 0,
@@ -14490,7 +14490,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Cody White",
                 "position": "WR",
-                "team": null
+                "team": "MIN"
             }
         ],
         "dropped": [
@@ -16740,7 +16740,7 @@ window.__STATIC_DATA__ = {
                 {
                     "name": "Daniel Jones",
                     "position": "QB",
-                    "team": null
+                    "team": "ATL"
                 },
                 {
                     "name": "2028 Round 1",
@@ -20644,7 +20644,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Dameon Pierce",
                 "position": "RB",
-                "team": null
+                "team": "CHI"
             }
         ],
         "faab": 0,
@@ -21397,7 +21397,7 @@ window.__STATIC_DATA__ = {
                 {
                     "name": "Daniel Jones",
                     "position": "QB",
-                    "team": null
+                    "team": "ATL"
                 },
                 {
                     "name": "2026 Round 3",
