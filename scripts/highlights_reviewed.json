@@ -574,17 +574,6 @@
   "https://www.espn.com/video/clip/_/id/50567232/jonah-coleman-punches-third-td-game-denver": "Jonah Coleman - Jonah Coleman punches in his third TD of the game for Denver (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50566408/jj-mccarthy-picks-malik-nabers-giants-td": "J.J. McCarthy & Malik Nabers & Jameis Winston - J.J. McCarthy picks out Malik Nabers for a Giants TD (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50569951/justin-jefferson-visibly-upset-fumbling-third-quarter": "Justin Jefferson & Carson Wentz & Kyler Murray - Justin Jefferson visibly upset after fumbling in third quarter (auto: ESPN)",
-  "https://x.com/NFL/status/2125051785492783528": "Samaje Perine - Samaje Perine with a big catch and run to move the chains!\n\nCINvsWAS on ESPN\nStream on @NFLPlus (auto: X)",
-  "https://x.com/Bengals/status/2125052856654860663": "Joe Burrow & Tee Higgins - That 9️⃣ to 5️⃣ connection.\n\n#CINatWAS on ESPN (auto: X)",
-  "https://x.com/NFL/status/2125052896542908551": "Joe Burrow & Tee Higgins - Joe Burrow ➡️ Tee Higgins for the TD!\n\nCINvsWAS on ESPN\nStream on @NFLPlus (auto: X)",
-  "https://x.com/NFL/status/2125056548615663881": "Jacory Croskey-Merritt - Jacory Croskey-Merritt runs it in to get the Commanders on the board!\n\nCINvsWAS on ESPN\nStream on @NFLPlus (auto: X)",
-  "https://x.com/Bengals/status/2125065874910413222": "Colbie Young & Joe Burrow - First TD for the rook.\n\n#CINatWAS on ESPN (auto: X)",
-  "https://x.com/NFL/status/2125066112937390521": "Colbie Young & Joe Burrow - Another TD for Joe Burrow and @Bengals take the lead!\n\nCINvsWAS on ESPN\nStream on @NFLPlus (auto: X)",
-  "https://x.com/NFL/status/2125067180597452818": "Colbie Young & Joe Burrow & Tee Higgins - Tee Higgins and Ja'Marr Chase made sure to show some love to Colbie Young after his first career TD 🫶\n\nCINvsWA (auto: X)",
-  "https://www.youtube.com/shorts/hhkDV-vQn30": "Colbie Young & Joe Burrow - Colbie Young adds 6. (auto: YouTube)",
-  "https://x.com/NFL/status/2125079171684855841": "Joe Burrow & Mike Gesicki - Joe Burrow floats it to Mike Gesicki 🎯\n\nCINvsWAS on ESPN\nStream on @NFLPlus (auto: X)",
-  "https://x.com/Bengals/status/2125080821371433025": "Evan McPherson - EVAN. MCPHERSON.\n\n#CINatWAS on ESPN (auto: X)",
-  "https://x.com/NFL/status/2125080844289142892": "Evan McPherson - Evan McPherson makes the clutch FG and it's a one point game!\n\nCINvsWAS on ESPN\nStream on @NFLPlus (auto: X)",
   "https://x.com/NFL/status/2125771707042402326": "Kyren Williams - Kyren Williams registers the first TD of the game 🔥\n\nGBvsLAR on Netflix (auto: X)",
   "https://www.espn.com/video/clip/_/id/50600829/vicious-hit-christian-watson-gets-kamren-kinchens-ejected": "Christian Watson & Jordan Love - Vicious hit on Christian Watson gets Kamren Kinchens ejected (auto: ESPN)",
   "https://x.com/packers/status/2125773865523523952": "Christian Watson & Jordan Love - CHRISTIAN. WATSON.\n\n📺: Netflix (auto: X)",
@@ -786,7 +775,13 @@
   "https://x.com/NFL/status/2127601914175160573": "Chuba Hubbard - Three straight games with multiple rushing TDs for Chuba Hubbard!\n\nCARvsTB on ESPN Stream on @NFLPlus (auto: X)",
   "https://x.com/NFL/status/2127604579777044725": "Bryce Young & Jalen Coker - What a throw by Bryce Young and what a catch by Jalen Coker\n\nCARvsTB on ESPN Stream on @NFLPlus (auto: X)",
   "https://x.com/NFL/status/2127607394532536524": "Bucky Irving - Bucky Irving's 2nd TD of the night!\n\nCARvsTB on ESPN Stream on @NFLPlus (auto: X)",
-  "https://x.com/NFL/status/2127609120413094246": "Chuba Hubbard - Not many RBs playing better than Chuba Hubbard lately ‼️\n\nCARvsTB on ESPN Stream on @NFLPlus (auto: X)"
+  "https://x.com/NFL/status/2127609120413094246": "Chuba Hubbard - Not many RBs playing better than Chuba Hubbard lately ‼️\n\nCARvsTB on ESPN Stream on @NFLPlus (auto: X)",
+  "https://www.espn.com/video/clip/_/id/50650380/chuba-hubbard-rushes-3-scores-panthers-take-bucs": "Chuba Hubbard - Chuba Hubbard rushes for 3 scores as Panthers take down Bucs (auto: ESPN)",
+  "https://www.espn.com/video/clip/_/id/50650165/bucky-irving-2nd-rushing-td-pulls-bucs-closer": "Bucky Irving - Bucky Irving's 2nd rushing TD pulls the Bucs closer (auto: ESPN)",
+  "https://www.espn.com/video/clip/_/id/50650280/chuba-hubbard-crosses-goal-line-3rd-td": "Chuba Hubbard & Bryce Young - Chuba Hubbard crosses the goal line for his 3rd TD (auto: ESPN)",
+  "https://x.com/Buccaneers/status/2127607144035827735": "Bucky Irving - ANOTHER ONE FOR BUCKY!!! 😤 (auto: X)",
+  "https://www.youtube.com/shorts/TVZej39Kgdw": "Bryce Young & Jalen Coker - Jalen Coker gets 🆙 for the touchdown in Tampa! #carolinapanthers #CARvsTB #nfl (auto: YouTube)",
+  "https://www.youtube.com/shorts/9yKIEEH83wg": "Bucky Irving - ANOTHER ONE FOR BUCKY!!! 📈📺: #CARvsTB on ESPN #buckyirving #touchdown #buccaneers #nfl #tampabay (auto: YouTube)"
  },
  "reject": {
   "https://www.espn.com/video/clip/_/id/50047823/mike-evans-carted-rib-injury": "negative play (auto): Mike Evans carted off with a rib injury (auto: ESPN)",

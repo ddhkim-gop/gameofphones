@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50650280/chuba-hubbard-crosses-goal-line-3rd-td",
+      "player": "Bryce Young",
+      "meta": "QB \u00b7 CAR",
+      "date": "2026-12-01",
+      "author": "ESPN",
+      "text": "Chuba Hubbard crosses the goal line for his 3rd TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873094",
+      "game_id": "401873094",
+      "game_time": "Q4 12:38",
+      "play_key": "401873094:4018730943464",
+      "played_at": "2026-12-01T03:43:36Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/ef7cb752-6f1a-47de-b064-44b730708549/ef7cb752-6f1a-47de-b064-44b730708549.jpg",
+      "published": "2026-12-01T03:53:45Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/ef7cb752-6f1a-47de-b064-44b730708549/ef7cb752-6f1a-47de-b064-44b730708549.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50650101/jalen-coker-makes-amazing-td-grab-pad-panthers-lead",
       "player": "Bryce Young",
       "meta": "QB \u00b7 CAR",
@@ -303,27 +322,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1126/d3b0632e-7c1d-43b6-8740-f0835b3dd1a8/d3b0632e-7c1d-43b6-8740-f0835b3dd1a8.mp4"
     },
     {
-      "url": "https://x.com/NFL/status/2125051785492783528",
-      "player": "Samaje Perine",
-      "meta": "RB \u00b7 CIN",
-      "date": "2026-11-24",
-      "author": "NFL",
-      "text": "Samaje Perine with a big catch and run to move the chains!\n\nCINvsWAS on ESPN\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 729,
-      "secs": 14,
-      "game_id": "401873078",
-      "game_time": "Q2 3:02",
-      "play_key": "401873078:4018730781524",
-      "played_at": "2026-11-24T02:18:48Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125051642659950592/img/3mK2VyV5uuVhTRKL.jpg",
-      "published": "2026-11-24T02:20:01Z",
-      "video": "https://video.twimg.com/amplify_video/2125051642659950592/vid/avc1/1920x1080/9jdYwwdTP1wh2lBb.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50641720/mendoza-gets-first-win-raiders-beat-browns-road",
       "player": "Fernando Mendoza",
       "meta": "QB \u00b7 LV",
@@ -352,6 +350,23 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6.jpg",
       "published": "2026-11-29T20:26:15Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6/839579ec-5c9c-47d5-8978-0e1b8d1e2cf6.mp4"
+    },
+    {
+      "url": "https://x.com/NFL/status/2125051785492783528",
+      "player": "Samaje Perine",
+      "meta": "RB \u00b7 CIN",
+      "date": "2026-11-24",
+      "author": "NFL",
+      "text": "Samaje Perine with a big catch and run to move the chains!\n\nCINvsWAS on ESPN\nStream on @NFLPlus",
+      "verified": false,
+      "faves": 729,
+      "secs": 14,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125051642659950592/img/3mK2VyV5uuVhTRKL.jpg",
+      "published": "2026-11-24T02:20:01Z",
+      "video": "https://video.twimg.com/amplify_video/2125051642659950592/vid/avc1/1920x1080/9jdYwwdTP1wh2lBb.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
     }
   ]
 }
