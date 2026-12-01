@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50649803/emeka-egbuka-hauls-strike-baker-mayfield-bucs-td",
+      "player": "Emeka Egbuka & Baker Mayfield",
+      "meta": "WR \u00b7 TB",
+      "date": "2026-12-01",
+      "author": "ESPN",
+      "text": "Emeka Egbuka hauls in the strike from Baker Mayfield for a Bucs TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873094",
+      "game_id": "401873094",
+      "game_time": "Q2 0:20",
+      "play_key": "401873094:4018730942114",
+      "played_at": "2026-12-01T02:39:45Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/93df5b83529144d09a5582083ee9854c1322/93df5b83529144d09a5582083ee9854c1322.jpg",
+      "published": "2026-12-01T02:46:56Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/93df5b83-5291-44d0-9a55-82083ee9854c/93df5b83-5291-44d0-9a55-82083ee9854c.mp4"
+    },
+    {
       "url": "https://x.com/NFL/status/2127145164917686412",
       "player": "Tyler Shough",
       "meta": "QB \u00b7 NO",
