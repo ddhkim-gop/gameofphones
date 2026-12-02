@@ -1,6 +1,6 @@
 {
   "team": "ganathan",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -259,25 +259,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1126/8ace7e2f-5bb7-4036-be43-d3436fe9f016/8ace7e2f-5bb7-4036-be43-d3436fe9f016.jpg",
       "published": "2026-11-26T02:22:24Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1126/8ace7e2f-5bb7-4036-be43-d3436fe9f016/8ace7e2f-5bb7-4036-be43-d3436fe9f016.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50578630/joe-burrow-heaves-beauty-tee-higgins-bengals-td",
-      "player": "Tee Higgins",
-      "meta": "WR \u00b7 CIN",
-      "date": "2026-11-24",
-      "author": "ESPN",
-      "text": "Joe Burrow heaves a beauty to Tee Higgins for a Bengals TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873078",
-      "game_id": "401873078",
-      "game_time": "Q2 1:55",
-      "play_key": "401873078:4018730781583",
-      "played_at": "2026-11-24T02:22:59Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1123/3e3f3ce0ed8d42c9bbef4c860c6f1afa1305/3e3f3ce0ed8d42c9bbef4c860c6f1afa1305.jpg",
-      "published": "2026-11-24T02:30:58Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1124/3e3f3ce0-ed8d-42c9-bbef-4c860c6f1afa/3e3f3ce0-ed8d-42c9-bbef-4c860c6f1afa.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2127181734265639362",
