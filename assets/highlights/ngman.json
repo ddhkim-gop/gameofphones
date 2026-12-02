@@ -1,8 +1,29 @@
 {
   "team": "ngman",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/NFL/status/2127161901427929192",
+      "player": "Cooper Kupp",
+      "meta": "WR \u00b7 SEA",
+      "date": "2026-11-29",
+      "author": "NFL",
+      "text": "Cooper Kupp sneaks into the end zone to give the Seahawks a second quarter lead\n\nSEAvsSF on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 856,
+      "secs": 9,
+      "game_id": "401873091",
+      "game_time": "Q2 13:11",
+      "play_key": "401873091:401873091955",
+      "played_at": "2026-11-29T22:03:55Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127161787087032320/img/vwWZScChEJBAayke.jpg",
+      "published": "2026-11-29T22:04:52Z",
+      "video": "https://video.twimg.com/amplify_video/2127161787087032320/vid/avc1/1920x1080/psllTUBEM5ZEB3Qy.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50637112/cam-ward-finds-elic-ayomanor-cut-jags-lead",
       "player": "Cam Ward",

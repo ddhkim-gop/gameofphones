@@ -5209,7 +5209,7 @@
   "game_time": "Q3 3:54",
   "play_key": "401873094:4018730942901",
   "played_at": "2026-12-01T03:22:18Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/e45d4bca-89d3-4b08-905f-8a41e198d559/e45d4bca-89d3-4b08-905f-8a41e198d559.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/e45d4bca89d34b08905f8a41e198d5591414/e45d4bca89d34b08905f8a41e198d5591414.jpg",
   "published": "2026-12-01T03:30:51Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/e45d4bca-89d3-4b08-905f-8a41e198d559/e45d4bca-89d3-4b08-905f-8a41e198d559.mp4"
  },
@@ -5219,7 +5219,7 @@
   "game_time": "Q3 0:01",
   "play_key": "401873094:4018730943236",
   "played_at": "2026-12-01T03:33:40Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/cf770ab0-396f-47d1-9ffe-020e227eb995/cf770ab0-396f-47d1-9ffe-020e227eb995.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/cf770ab0396f47d19ffe020e227eb9951415/cf770ab0396f47d19ffe020e227eb9951415.jpg",
   "published": "2026-12-01T03:40:41Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/cf770ab0-396f-47d1-9ffe-020e227eb995/cf770ab0-396f-47d1-9ffe-020e227eb995.mp4"
  },
@@ -5229,7 +5229,7 @@
   "game_time": "Q4 12:38",
   "play_key": "401873094:4018730943464",
   "played_at": "2026-12-01T03:43:36Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/ef7cb752-6f1a-47de-b064-44b730708549/ef7cb752-6f1a-47de-b064-44b730708549.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ef7cb7526f1a47deb06444b7307085491417/ef7cb7526f1a47deb06444b7307085491417.jpg",
   "published": "2026-12-01T03:53:45Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/ef7cb752-6f1a-47de-b064-44b730708549/ef7cb752-6f1a-47de-b064-44b730708549.mp4"
  },
@@ -5242,6 +5242,12 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e.jpg",
   "published": "2026-12-01T04:10:49Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50650455/bryce-young-brags-chuba-hubbard-wild-performance-mnf": {
+  "espn_game": "401873094",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_232747827_3770324/ss_20261130_232747827_3770324.jpg",
+  "published": "2026-12-01T04:27:46Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1130/ss_20261130_232747827_3770324/ss_20261130_232747827_3770324.mp4"
  },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
@@ -7076,6 +7082,11 @@
   "published": "2026-11-18T23:26:42Z",
   "youtube": "ENlELPC-bzI"
  },
+ "https://www.youtube.com/shorts/EOCm-qiSgjA": {
+  "poster": "https://i.ytimg.com/vi/EOCm-qiSgjA/hqdefault.jpg",
+  "published": "2026-12-01T20:00:02Z",
+  "youtube": "EOCm-qiSgjA"
+ },
  "https://www.youtube.com/shorts/EUjHZIUrOJI": {
   "game_id": "401873062",
   "game_time": "Q1 7:41",
@@ -7905,6 +7916,11 @@
   "published": "2026-11-15T22:00:20Z",
   "youtube": "L-IXNyFKbbk"
  },
+ "https://www.youtube.com/shorts/L0Jhl6a_7kg": {
+  "poster": "https://i.ytimg.com/vi/L0Jhl6a_7kg/hqdefault.jpg",
+  "published": "2026-12-01T19:56:57Z",
+  "youtube": "L0Jhl6a_7kg"
+ },
  "https://www.youtube.com/shorts/L1vN-3TiNyY": {
   "game_id": "401873031",
   "game_time": "Q2 13:20",
@@ -7952,6 +7968,11 @@
   "poster": "https://i.ytimg.com/vi/LZMepVjGHq4/hqdefault.jpg",
   "published": "2026-09-27T20:23:00Z",
   "youtube": "LZMepVjGHq4"
+ },
+ "https://www.youtube.com/shorts/L_5Xp3Xw-iQ": {
+  "poster": "https://i.ytimg.com/vi/L_5Xp3Xw-iQ/hqdefault.jpg",
+  "published": "2026-12-01T21:29:51Z",
+  "youtube": "L_5Xp3Xw-iQ"
  },
  "https://www.youtube.com/shorts/LbYRXIhoGtM": {
   "game_id": "401873030",
@@ -8460,6 +8481,11 @@
   "poster": "https://i.ytimg.com/vi/QTC-gd2bYM4/hqdefault.jpg",
   "published": "2026-09-30T00:15:28Z",
   "youtube": "QTC-gd2bYM4"
+ },
+ "https://www.youtube.com/shorts/QVceyLAibT0": {
+  "poster": "https://i.ytimg.com/vi/QVceyLAibT0/hqdefault.jpg",
+  "published": "2026-12-01T18:30:17Z",
+  "youtube": "QVceyLAibT0"
  },
  "https://www.youtube.com/shorts/QW32umpZe6Y": {
   "poster": "https://i.ytimg.com/vi/QW32umpZe6Y/hqdefault.jpg",
@@ -8972,6 +8998,11 @@
   "published": "2026-11-20T20:00:32Z",
   "youtube": "UOhtQhyAYyU"
  },
+ "https://www.youtube.com/shorts/USAm9T5TcQY": {
+  "poster": "https://i.ytimg.com/vi/USAm9T5TcQY/hqdefault.jpg",
+  "published": "2026-12-01T16:00:10Z",
+  "youtube": "USAm9T5TcQY"
+ },
  "https://www.youtube.com/shorts/UT-099rFZO0": {
   "poster": "https://i.ytimg.com/vi/UT-099rFZO0/hqdefault.jpg",
   "published": "2026-10-25T22:57:02Z",
@@ -9410,6 +9441,11 @@
   "poster": "https://i.ytimg.com/vi/YvD0FSgJ6xc/hqdefault.jpg",
   "published": "2026-11-09T00:52:25Z",
   "youtube": "YvD0FSgJ6xc"
+ },
+ "https://www.youtube.com/shorts/YwTdUGi6fqI": {
+  "poster": "https://i.ytimg.com/vi/YwTdUGi6fqI/hqdefault.jpg",
+  "published": "2026-12-01T20:38:27Z",
+  "youtube": "YwTdUGi6fqI"
  },
  "https://www.youtube.com/shorts/Z0Px4t7f6bE": {
   "poster": "https://i.ytimg.com/vi/Z0Px4t7f6bE/hqdefault.jpg",
@@ -11008,6 +11044,11 @@
   "published": "2026-11-16T21:17:38Z",
   "youtube": "lbMmXi_cc-A"
  },
+ "https://www.youtube.com/shorts/lc2FLF2TpUo": {
+  "poster": "https://i.ytimg.com/vi/lc2FLF2TpUo/hqdefault.jpg",
+  "published": "2026-12-01T20:57:53Z",
+  "youtube": "lc2FLF2TpUo"
+ },
  "https://www.youtube.com/shorts/lc3qrNZFXnM": {
   "poster": "https://i.ytimg.com/vi/lc3qrNZFXnM/hqdefault.jpg",
   "published": "2026-10-08T23:17:07Z",
@@ -12353,6 +12394,11 @@
   "poster": "https://i.ytimg.com/vi/wySvKmdpLxA/hqdefault.jpg",
   "published": "2026-11-30T00:17:23Z",
   "youtube": "wySvKmdpLxA"
+ },
+ "https://www.youtube.com/shorts/x0UY-mUxYZ8": {
+  "poster": "https://i.ytimg.com/vi/x0UY-mUxYZ8/hqdefault.jpg",
+  "published": "2026-12-01T23:08:25Z",
+  "youtube": "x0UY-mUxYZ8"
  },
  "https://www.youtube.com/shorts/x1ItWarANSM": {
   "poster": "https://i.ytimg.com/vi/x1ItWarANSM/hqdefault.jpg",
@@ -20734,6 +20780,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127159551405572096/img/mArlT-hD4-eg203n.jpg",
   "published": "2026-11-29T21:56:18Z",
   "video": "https://video.twimg.com/amplify_video/2127159551405572096/vid/avc1/1920x1080/f2hDqfGjW0RvGDAa.mp4"
+ },
+ "https://x.com/NFL/status/2127161901427929192": {
+  "game_id": "401873091",
+  "game_time": "Q2 13:11",
+  "play_key": "401873091:401873091955",
+  "played_at": "2026-11-29T22:03:55Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127161787087032320/img/vwWZScChEJBAayke.jpg",
+  "published": "2026-11-29T22:04:52Z",
+  "video": "https://video.twimg.com/amplify_video/2127161787087032320/vid/avc1/1920x1080/psllTUBEM5ZEB3Qy.mp4"
  },
  "https://x.com/NFL/status/2127164218000728405": {
   "game_id": "401873092",
