@@ -5287,7 +5287,7 @@ window.__STATIC_DATA__ = {
                 "weight": "216",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 497
             },
             {
@@ -5367,7 +5367,7 @@ window.__STATIC_DATA__ = {
                 "weight": "195",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Doubtful",
                 "search_rank": 156
             },
             {
@@ -5383,7 +5383,7 @@ window.__STATIC_DATA__ = {
                 "weight": "230",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 523
             },
             {
@@ -5543,7 +5543,7 @@ window.__STATIC_DATA__ = {
                 "weight": "236",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 33
             },
             {
@@ -5575,7 +5575,7 @@ window.__STATIC_DATA__ = {
                 "weight": "245",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 103
             },
             {
@@ -5885,7 +5885,7 @@ window.__STATIC_DATA__ = {
                 "weight": "240",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 688
             },
             {
@@ -5932,8 +5932,8 @@ window.__STATIC_DATA__ = {
                 "height": "75",
                 "weight": "223",
                 "years_exp": 9,
-                "status": "Active",
-                "injury_status": "Out",
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 291
             },
             {
@@ -5974,7 +5974,7 @@ window.__STATIC_DATA__ = {
                 "name": "Aaron Jones Sr.",
                 "position": "RB",
                 "team": "MIN",
-                "age": 31,
+                "age": 32,
                 "birth_date": "1994-12-02",
                 "college": "UTEP",
                 "height": "70",
@@ -6013,7 +6013,7 @@ window.__STATIC_DATA__ = {
                 "weight": "256",
                 "years_exp": 8,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 94
             },
             {
@@ -6061,7 +6061,7 @@ window.__STATIC_DATA__ = {
                 "weight": "212",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Sus",
+                "injury_status": null,
                 "search_rank": 68
             },
             {
@@ -6195,7 +6195,7 @@ window.__STATIC_DATA__ = {
                 "weight": "226",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 161
             },
             {
@@ -6371,7 +6371,7 @@ window.__STATIC_DATA__ = {
                 "weight": "233",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 287
             },
             {
@@ -6403,7 +6403,7 @@ window.__STATIC_DATA__ = {
                 "weight": "198",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 488
             },
             {
@@ -6579,7 +6579,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 56
             },
             {
@@ -6729,7 +6729,7 @@ window.__STATIC_DATA__ = {
                 "weight": "225",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 385
             },
             {
@@ -6809,7 +6809,7 @@ window.__STATIC_DATA__ = {
                 "weight": "170",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 508
             },
             {
@@ -6843,22 +6843,6 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 210
-            },
-            {
-                "player_id": "2020",
-                "espn_id": 17427,
-                "name": "Cairo Santos",
-                "position": "K",
-                "team": "CHI",
-                "age": 35,
-                "birth_date": "1991-11-12",
-                "college": "Tulane",
-                "height": "68",
-                "weight": "173",
-                "years_exp": 12,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 190
             },
             {
                 "player_id": "2216",
@@ -6923,6 +6907,22 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": "Questionable",
                 "search_rank": 164
+            },
+            {
+                "player_id": "4195",
+                "espn_id": 3050478,
+                "name": "Jake Elliott",
+                "position": "K",
+                "team": "PHI",
+                "age": 31,
+                "birth_date": "1995-01-21",
+                "college": "Memphis",
+                "height": "69",
+                "weight": "167",
+                "years_exp": 9,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 214
             },
             {
                 "player_id": "4217",
@@ -7025,7 +7025,7 @@ window.__STATIC_DATA__ = {
                 "espn_id": 3886598,
                 "name": "Jauan Jennings",
                 "position": "WR",
-                "team": "MIN",
+                "team": null,
                 "age": 29,
                 "birth_date": "1997-07-10",
                 "college": "Tennessee",
@@ -7161,7 +7161,7 @@ window.__STATIC_DATA__ = {
                 "weight": "211",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 19
             },
             {
@@ -7279,7 +7279,7 @@ window.__STATIC_DATA__ = {
                 "weight": "195",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 686
             },
             {
@@ -7455,7 +7455,7 @@ window.__STATIC_DATA__ = {
                 "weight": "223",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 20
             },
             {
@@ -7679,7 +7679,7 @@ window.__STATIC_DATA__ = {
                 "weight": "253",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 104
             },
             {
@@ -7877,7 +7877,7 @@ window.__STATIC_DATA__ = {
                 "weight": "209",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 44
             },
             {
@@ -7902,7 +7902,7 @@ window.__STATIC_DATA__ = {
                 "name": "Ashton Jeanty",
                 "position": "RB",
                 "team": "LV",
-                "age": 22,
+                "age": 23,
                 "birth_date": "2003-12-02",
                 "college": "Boise State",
                 "height": "68",
@@ -7989,7 +7989,7 @@ window.__STATIC_DATA__ = {
                 "weight": "231",
                 "years_exp": 11,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 468
             },
             {
@@ -8053,7 +8053,7 @@ window.__STATIC_DATA__ = {
                 "weight": "184",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 508
             },
             {
@@ -8165,7 +8165,7 @@ window.__STATIC_DATA__ = {
                 "weight": "203",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 164
             },
             {
@@ -8197,7 +8197,7 @@ window.__STATIC_DATA__ = {
                 "weight": "191",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 148
             },
             {
@@ -8459,7 +8459,7 @@ window.__STATIC_DATA__ = {
                 "weight": "228",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 362
             },
             {
@@ -8507,7 +8507,7 @@ window.__STATIC_DATA__ = {
                 "weight": "180",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 185
             },
             {
@@ -8523,7 +8523,7 @@ window.__STATIC_DATA__ = {
                 "weight": "232",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 647
             },
             {
@@ -8571,7 +8571,7 @@ window.__STATIC_DATA__ = {
                 "weight": "241",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 482
             },
             {
@@ -8721,7 +8721,7 @@ window.__STATIC_DATA__ = {
                 "weight": "179",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 99
             },
             {
@@ -8746,7 +8746,7 @@ window.__STATIC_DATA__ = {
                 "name": "Germie Bernard",
                 "position": "WR",
                 "team": "PIT",
-                "age": 22,
+                "age": 23,
                 "birth_date": "2003-12-02",
                 "college": "Alabama",
                 "height": "73",
@@ -8817,7 +8817,7 @@ window.__STATIC_DATA__ = {
                 "weight": "237",
                 "years_exp": 10,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 633
             },
             {
@@ -9120,8 +9120,8 @@ window.__STATIC_DATA__ = {
                 "height": "77",
                 "weight": "219",
                 "years_exp": 1,
-                "status": "Active",
-                "injury_status": "Questionable",
+                "status": "Inactive",
+                "injury_status": "Out",
                 "search_rank": 88
             },
             {
@@ -9137,7 +9137,7 @@ window.__STATIC_DATA__ = {
                 "weight": "250",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 97
             },
             {
@@ -9185,7 +9185,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Doubtful",
                 "search_rank": 141
             },
             {
@@ -9200,8 +9200,8 @@ window.__STATIC_DATA__ = {
                 "height": "68",
                 "weight": "192",
                 "years_exp": 2,
-                "status": "Active",
-                "injury_status": "Out",
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 177
             },
             {
@@ -9351,7 +9351,7 @@ window.__STATIC_DATA__ = {
                 "weight": "208",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 242
             },
             {
@@ -9431,7 +9431,7 @@ window.__STATIC_DATA__ = {
                 "weight": "205",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 515
             },
             {
@@ -9495,7 +9495,7 @@ window.__STATIC_DATA__ = {
                 "weight": "253",
                 "years_exp": 10,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 652
             },
             {
@@ -9901,7 +9901,7 @@ window.__STATIC_DATA__ = {
                 "weight": "230",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 466
             },
             {
@@ -10028,8 +10028,8 @@ window.__STATIC_DATA__ = {
                 "height": "76",
                 "weight": "228",
                 "years_exp": 7,
-                "status": "Active",
-                "injury_status": null,
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 691
             },
             {
@@ -10157,7 +10157,7 @@ window.__STATIC_DATA__ = {
                 "weight": "204",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 68
             },
             {
@@ -10467,7 +10467,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 153
             },
             {
@@ -10517,6 +10517,22 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 645
+            },
+            {
+                "player_id": "4039",
+                "espn_id": 2977187,
+                "name": "Cooper Kupp",
+                "position": "WR",
+                "team": "SEA",
+                "age": 33,
+                "birth_date": "1993-06-15",
+                "college": "Eastern Washington",
+                "height": "73",
+                "weight": "205",
+                "years_exp": 9,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 196
             },
             {
                 "player_id": "4066",
@@ -10599,22 +10615,6 @@ window.__STATIC_DATA__ = {
                 "search_rank": 46
             },
             {
-                "player_id": "7694",
-                "espn_id": null,
-                "name": "Tommy Tremble",
-                "position": "TE",
-                "team": "CAR",
-                "age": 26,
-                "birth_date": "2000-06-02",
-                "college": "Notre Dame",
-                "height": "76",
-                "weight": "247",
-                "years_exp": 5,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 597
-            },
-            {
                 "player_id": "8167",
                 "espn_id": null,
                 "name": "Christian Watson",
@@ -10627,7 +10627,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 64
             },
             {
@@ -10668,7 +10668,7 @@ window.__STATIC_DATA__ = {
                 "name": "Aaron Rodgers",
                 "position": "QB",
                 "team": null,
-                "age": 42,
+                "age": 43,
                 "birth_date": "1983-12-02",
                 "college": "California",
                 "height": "74",
@@ -10691,7 +10691,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 101
             }
         ]
@@ -10825,7 +10825,7 @@ window.__STATIC_DATA__ = {
                 "weight": "196",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 999
             },
             {
@@ -10845,6 +10845,22 @@ window.__STATIC_DATA__ = {
                 "search_rank": 212
             },
             {
+                "player_id": "13322",
+                "espn_id": null,
+                "name": "Sam Roush",
+                "position": "TE",
+                "team": "CHI",
+                "age": 23,
+                "birth_date": "2003-09-06",
+                "college": "Stanford",
+                "height": "77",
+                "weight": "267",
+                "years_exp": 0,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 630
+            },
+            {
                 "player_id": "13402",
                 "espn_id": null,
                 "name": "Skyler Bell",
@@ -10857,7 +10873,7 @@ window.__STATIC_DATA__ = {
                 "weight": "192",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": null,
                 "search_rank": 392
             },
             {
@@ -10985,7 +11001,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Out",
+                "injury_status": "Questionable",
                 "search_rank": 36
             },
             {
@@ -11115,22 +11131,6 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 58
-            },
-            {
-                "player_id": "8122",
-                "espn_id": null,
-                "name": "Zonovan Knight",
-                "position": "RB",
-                "team": "ARI",
-                "age": 25,
-                "birth_date": "2001-04-11",
-                "college": "NC State",
-                "height": "71",
-                "weight": "210",
-                "years_exp": 4,
-                "status": "Active",
-                "injury_status": "Out",
-                "search_rank": 669
             },
             {
                 "player_id": "8150",
@@ -11638,6 +11638,90 @@ window.__STATIC_DATA__ = {
   "transactions": [
     {
         "season": "2026",
+        "week": 13,
+        "created": "Dec 2, 2026 • 1:32 AM PT",
+        "transaction_id": "1433786820931354624",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "jonsung"
+        ],
+        "added": [
+            {
+                "name": "Jake Elliott",
+                "position": "K",
+                "team": "PHI"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Cairo Santos",
+                "position": "K",
+                "team": "CHI"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
+    {
+        "season": "2026",
+        "week": 12,
+        "created": "Dec 1, 2026 • 10:00 PM PT",
+        "transaction_id": "1433733450254270464",
+        "type": "waiver",
+        "status": "complete",
+        "teams": [
+            "ganathan"
+        ],
+        "added": [
+            {
+                "name": "Sam Roush",
+                "position": "TE",
+                "team": "CHI"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Zonovan Knight",
+                "position": "RB",
+                "team": "ARI"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+        "season": "2026",
+        "week": 12,
+        "created": "Dec 1, 2026 • 8:40 AM PT",
+        "transaction_id": "1433532180969037824",
+        "type": "waiver",
+        "status": "complete",
+        "teams": [
+            "ngman"
+        ],
+        "added": [
+            {
+                "name": "Cooper Kupp",
+                "position": "WR",
+                "team": "SEA"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Tommy Tremble",
+                "position": "TE",
+                "team": "CAR"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+        "season": "2026",
         "week": 12,
         "created": "Nov 27, 2026 • 12:38 PM PT",
         "transaction_id": "1432142492047773696",
@@ -11716,7 +11800,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Jauan Jennings",
                 "position": "WR",
-                "team": "MIN"
+                "team": null
             }
         ],
         "dropped": [
@@ -11857,7 +11941,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Jauan Jennings",
                 "position": "WR",
-                "team": "MIN"
+                "team": null
             }
         ],
         "faab": 0,
@@ -12656,7 +12740,7 @@ window.__STATIC_DATA__ = {
                 {
                     "name": "Jauan Jennings",
                     "position": "WR",
-                    "team": "MIN"
+                    "team": null
                 },
                 {
                     "name": "2027 Round 3",
@@ -14731,7 +14815,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "AJ Dillon",
                 "position": "RB",
-                "team": "CAR"
+                "team": null
             }
         ],
         "faab": 0,
@@ -15292,7 +15376,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "AJ Dillon",
                 "position": "RB",
-                "team": "CAR"
+                "team": null
             }
         ],
         "dropped": [
@@ -15433,7 +15517,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "AJ Dillon",
                 "position": "RB",
-                "team": "CAR"
+                "team": null
             }
         ],
         "faab": 0,
@@ -15476,7 +15560,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "AJ Dillon",
                 "position": "RB",
-                "team": "CAR"
+                "team": null
             }
         ],
         "dropped": [
