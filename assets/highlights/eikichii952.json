@@ -1,6 +1,6 @@
 {
   "team": "eikichii952",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -120,6 +120,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.jpg",
       "published": "2026-11-29T18:49:15Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50669302/falcons-pumping-breaks-daniel-jones-excitement",
+      "player": "Daniel Jones",
+      "meta": "QB \u00b7 ATL",
+      "date": "2026-12-03",
+      "author": "ESPN",
+      "text": "Falcons pumping breaks on Daniel Jones excitement. Marc Raimondi details Kevin Stefanski reiterating that Daniel Jones is on the practice squad.",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873098",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Falcons_Daniel_Jones_IA/dm_261202_Falcons_Daniel_Jones_IA.jpg",
+      "published": "2026-12-03T00:44:26Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1202/dm_261202_Falcons_Daniel_Jones_IA/dm_261202_Falcons_Daniel_Jones_IA.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50636530/tyler-shough-misses-mark-saints-turn-downs",

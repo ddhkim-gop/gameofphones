@@ -1,6 +1,6 @@
 {
   "team": "NoSkilzPak",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -224,6 +224,23 @@
       "video": "https://video.twimg.com/amplify_video/2127583092525391872/vid/avc1/1920x1080/xU891AEKmRELyNg-.mp4",
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://www.youtube.com/shorts/E-tawy-lNSY",
+      "player": "Tyler Allgeier",
+      "meta": "RB \u00b7 ARI",
+      "date": "2026-11-29",
+      "author": "AZCardinals",
+      "text": "new fear unlocked: trying to tackle Tyler Allgeier #nfl #azcardinals #touchdown \ud83d\udcfa Fox",
+      "verified": false,
+      "faves": 42,
+      "secs": 6,
+      "poster": "https://i.ytimg.com/vi/E-tawy-lNSY/hqdefault.jpg",
+      "published": "2026-11-29T22:24:18Z",
+      "youtube": "E-tawy-lNSY",
+      "author_name": "Arizona Cardinals",
+      "avatar": "",
       "author_verified": true
     },
     {
