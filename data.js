@@ -5190,25 +5190,9 @@ window.__STATIC_DATA__ = {
                 "height": "72",
                 "weight": "216",
                 "years_exp": 2,
-                "status": "Inactive",
-                "injury_status": "IR",
-                "search_rank": 88
-            },
-            {
-                "player_id": "11630",
-                "espn_id": null,
-                "name": "Roman Wilson",
-                "position": "WR",
-                "team": "PIT",
-                "age": 25,
-                "birth_date": "2001-06-19",
-                "college": "Michigan",
-                "height": "72",
-                "weight": "192",
-                "years_exp": 2,
                 "status": "Active",
                 "injury_status": null,
-                "search_rank": 688
+                "search_rank": 88
             },
             {
                 "player_id": "11646",
@@ -5367,7 +5351,7 @@ window.__STATIC_DATA__ = {
                 "weight": "195",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Doubtful",
+                "injury_status": "Out",
                 "search_rank": 156
             },
             {
@@ -5657,6 +5641,22 @@ window.__STATIC_DATA__ = {
                 "status": "Inactive",
                 "injury_status": "IR",
                 "search_rank": 80
+            },
+            {
+                "player_id": "9506",
+                "espn_id": null,
+                "name": "Sean Tucker",
+                "position": "RB",
+                "team": "TB",
+                "age": 25,
+                "birth_date": "2001-10-25",
+                "college": "Syracuse",
+                "height": "70",
+                "weight": "205",
+                "years_exp": 3,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 155
             }
         ]
     },
@@ -5837,7 +5837,7 @@ window.__STATIC_DATA__ = {
                 "weight": "183",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 655
             },
             {
@@ -6013,7 +6013,7 @@ window.__STATIC_DATA__ = {
                 "weight": "256",
                 "years_exp": 8,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Doubtful",
                 "search_rank": 94
             },
             {
@@ -6045,7 +6045,7 @@ window.__STATIC_DATA__ = {
                 "weight": "200",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 77
             },
             {
@@ -6371,7 +6371,7 @@ window.__STATIC_DATA__ = {
                 "weight": "233",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Doubtful",
                 "search_rank": 287
             },
             {
@@ -6701,6 +6701,22 @@ window.__STATIC_DATA__ = {
                 "search_rank": 503
             },
             {
+                "player_id": "11562",
+                "espn_id": null,
+                "name": "Spencer Rattler",
+                "position": "QB",
+                "team": "NO",
+                "age": 26,
+                "birth_date": "2000-09-28",
+                "college": "South Carolina",
+                "height": "72",
+                "weight": "211",
+                "years_exp": 2,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 686
+            },
+            {
                 "player_id": "1166",
                 "espn_id": 14880,
                 "name": "Kirk Cousins",
@@ -6729,7 +6745,7 @@ window.__STATIC_DATA__ = {
                 "weight": "225",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 385
             },
             {
@@ -6857,24 +6873,8 @@ window.__STATIC_DATA__ = {
                 "weight": "231",
                 "years_exp": 12,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 60
-            },
-            {
-                "player_id": "3155",
-                "espn_id": 3051889,
-                "name": "Laquon Treadwell",
-                "position": "WR",
-                "team": "IND",
-                "age": 31,
-                "birth_date": "1995-06-14",
-                "college": "Ole Miss",
-                "height": "74",
-                "weight": "215",
-                "years_exp": 10,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 674
             },
             {
                 "player_id": "3198",
@@ -7278,8 +7278,8 @@ window.__STATIC_DATA__ = {
                 "height": "72",
                 "weight": "195",
                 "years_exp": 1,
-                "status": "Active",
-                "injury_status": "Questionable",
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 686
             },
             {
@@ -7487,7 +7487,7 @@ window.__STATIC_DATA__ = {
                 "weight": "230",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 42
             },
             {
@@ -7550,8 +7550,8 @@ window.__STATIC_DATA__ = {
                 "height": "69",
                 "weight": "200",
                 "years_exp": 5,
-                "status": "Active",
-                "injury_status": "Questionable",
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 86
             },
             {
@@ -7845,7 +7845,7 @@ window.__STATIC_DATA__ = {
                 "weight": "200",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 27
             },
             {
@@ -7941,7 +7941,7 @@ window.__STATIC_DATA__ = {
                 "weight": "192",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 61
             },
             {
@@ -8005,7 +8005,7 @@ window.__STATIC_DATA__ = {
                 "weight": "195",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 160
             },
             {
@@ -8251,7 +8251,7 @@ window.__STATIC_DATA__ = {
                 "weight": "226",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 22
             },
             {
@@ -8507,7 +8507,7 @@ window.__STATIC_DATA__ = {
                 "weight": "180",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 185
             },
             {
@@ -8737,7 +8737,7 @@ window.__STATIC_DATA__ = {
                 "weight": "238",
                 "years_exp": 11,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 355
             },
             {
@@ -8800,8 +8800,8 @@ window.__STATIC_DATA__ = {
                 "height": "75",
                 "weight": "218",
                 "years_exp": 2,
-                "status": "Active",
-                "injury_status": null,
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 527
             },
             {
@@ -8913,7 +8913,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 73
             },
             {
@@ -9009,7 +9009,7 @@ window.__STATIC_DATA__ = {
                 "weight": "196",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 175
             },
             {
@@ -9041,7 +9041,7 @@ window.__STATIC_DATA__ = {
                 "weight": "200",
                 "years_exp": 9,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 632
             },
             {
@@ -9166,7 +9166,7 @@ window.__STATIC_DATA__ = {
                 "birth_date": "1997-05-27",
                 "college": "Duke",
                 "height": "77",
-                "weight": "230",
+                "weight": "220",
                 "years_exp": 7,
                 "status": "Active",
                 "injury_status": null,
@@ -9495,7 +9495,7 @@ window.__STATIC_DATA__ = {
                 "weight": "253",
                 "years_exp": 10,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 652
             },
             {
@@ -9933,7 +9933,7 @@ window.__STATIC_DATA__ = {
                 "weight": "190",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 111
             },
             {
@@ -10125,7 +10125,7 @@ window.__STATIC_DATA__ = {
                 "weight": "245",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 230
             },
             {
@@ -10729,7 +10729,7 @@ window.__STATIC_DATA__ = {
                 "weight": "209",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 686
             },
             {
@@ -10761,7 +10761,7 @@ window.__STATIC_DATA__ = {
                 "weight": "191",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 118
             },
             {
@@ -10793,7 +10793,7 @@ window.__STATIC_DATA__ = {
                 "weight": "241",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 63
             },
             {
@@ -10809,7 +10809,7 @@ window.__STATIC_DATA__ = {
                 "weight": "210",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 179
             },
             {
@@ -11081,7 +11081,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 403
             },
             {
@@ -11145,7 +11145,7 @@ window.__STATIC_DATA__ = {
                 "weight": "207",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 13
             },
             {
@@ -11636,6 +11636,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 13,
+        "created": "Dec 2, 2026 • 2:24 PM PT",
+        "transaction_id": "1433981312527503360",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "ddhk"
+        ],
+        "added": [
+            {
+                "name": "Sean Tucker",
+                "position": "RB",
+                "team": "TB"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Roman Wilson",
+                "position": "WR",
+                "team": "PIT"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
+    {
+        "season": "2026",
+        "week": 13,
+        "created": "Dec 2, 2026 • 8:05 AM PT",
+        "transaction_id": "1433885949313433600",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "jonsung"
+        ],
+        "added": [
+            {
+                "name": "Spencer Rattler",
+                "position": "QB",
+                "team": "NO"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Laquon Treadwell",
+                "position": "WR",
+                "team": "IND"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 13,
@@ -13866,7 +13922,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Jaydon Blue",
                 "position": "RB",
-                "team": "PHI"
+                "team": null
             }
         ],
         "faab": 0,
@@ -14044,7 +14100,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Jaydon Blue",
                 "position": "RB",
-                "team": "PHI"
+                "team": null
             }
         ],
         "dropped": [
@@ -14815,7 +14871,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "AJ Dillon",
                 "position": "RB",
-                "team": null
+                "team": "PHI"
             }
         ],
         "faab": 0,
@@ -15376,7 +15432,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "AJ Dillon",
                 "position": "RB",
-                "team": null
+                "team": "PHI"
             }
         ],
         "dropped": [
@@ -15517,7 +15573,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "AJ Dillon",
                 "position": "RB",
-                "team": null
+                "team": "PHI"
             }
         ],
         "faab": 0,
@@ -15560,7 +15616,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "AJ Dillon",
                 "position": "RB",
-                "team": null
+                "team": "PHI"
             }
         ],
         "dropped": [
@@ -15939,7 +15995,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Marquez Valdes-Scantling",
                 "position": "WR",
-                "team": null
+                "team": "DAL"
             }
         ],
         "faab": 0,
@@ -15960,7 +16016,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Marquez Valdes-Scantling",
                 "position": "WR",
-                "team": null
+                "team": "DAL"
             }
         ],
         "dropped": [
@@ -16139,7 +16195,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Jaydon Blue",
                 "position": "RB",
-                "team": "PHI"
+                "team": null
             }
         ],
         "faab": 0,
@@ -20102,7 +20158,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Marquez Valdes-Scantling",
                 "position": "WR",
-                "team": null
+                "team": "DAL"
             }
         ],
         "faab": 0,
