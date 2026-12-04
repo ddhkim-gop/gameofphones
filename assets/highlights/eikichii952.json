@@ -1,6 +1,6 @@
 {
   "team": "eikichii952",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -23,25 +23,23 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/93df5b83-5291-44d0-9a55-82083ee9854c/93df5b83-5291-44d0-9a55-82083ee9854c.mp4"
     },
     {
-      "url": "https://x.com/NFL/status/2127145164917686412",
+      "url": "https://www.espn.com/video/clip/_/id/50637101/tyler-shough-finds-devaughn-vele-late-saints-td",
       "player": "Tyler Shough",
       "meta": "QB \u00b7 NO",
       "date": "2026-11-29",
-      "author": "NFL",
-      "text": "Late strike from Shough to Vele for a Saints TD\n\nNOvsCIN on CBS/Paramount+\nStream on @NFLPlus",
+      "author": "ESPN",
+      "text": "Tyler Shough finds Devaughn Vele for a late Saints TD",
       "verified": true,
-      "faves": 204,
-      "secs": 11,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873087",
       "game_id": "401873087",
       "game_time": "Q4 0:45",
       "play_key": "401873087:4018730873955",
       "played_at": "2026-11-29T20:57:22Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127145045065441280/img/P47bC4-q3xP1aV20.jpg",
-      "published": "2026-11-29T20:58:22Z",
-      "video": "https://video.twimg.com/amplify_video/2127145045065441280/vid/avc1/1920x1080/jMy9_KfRfO-UtsX0.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/4940617a-7778-4b08-81cb-96f1a77e7849/4940617a-7778-4b08-81cb-96f1a77e7849.jpg",
+      "published": "2026-11-29T21:07:39Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/4940617a-7778-4b08-81cb-96f1a77e7849/4940617a-7778-4b08-81cb-96f1a77e7849.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2127142435377803585",
@@ -104,8 +102,8 @@
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50635174/kirk-cousins-connects-tj-hockenson-vikings-td",
-      "player": "T.J. Hockenson & Carson Wentz",
-      "meta": "QB \u00b7 MIN",
+      "player": "T.J. Hockenson",
+      "meta": "TE \u00b7 MIN",
       "date": "2026-11-29",
       "author": "ESPN",
       "text": "Kirk Cousins connects with T.J. Hockenson for a Vikings TD",
