@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Chiefs/status/2128693438606610793",
+      "player": "Xavier Worthy",
+      "meta": "WR \u00b7 KC",
+      "date": "2026-12-04",
+      "author": "Chiefs",
+      "text": "Xavier Worthy sends off the 3rd quarter with a 38-yard reception\u203c\ufe0f",
+      "verified": true,
+      "faves": 512,
+      "secs": 27,
+      "game_id": "401873096",
+      "game_time": "Q3 0:19",
+      "play_key": "401873096:4018730963209",
+      "played_at": "2026-12-04T03:28:46Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128693167645933568/img/A8ekhOY1mLmXQPTa.jpg",
+      "published": "2026-12-04T03:30:39Z",
+      "video": "https://video.twimg.com/amplify_video/2128693167645933568/vid/avc1/1920x1080/ALELHR2DzUlx2XwG.mp4",
+      "author_name": "Kansas City Chiefs",
+      "avatar": "https://pbs.twimg.com/profile_images/2007106813859184640/FWg8XWsT_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2127607394532536524",
       "player": "Bucky Irving",
       "meta": "RB \u00b7 TB",
