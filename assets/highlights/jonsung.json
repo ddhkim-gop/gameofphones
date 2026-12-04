@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/NdFjY9Q3o-o",
+      "player": "Kenneth Walker III",
+      "meta": "RB \u00b7 KC",
+      "date": "2026-12-04",
+      "author": "KansasCityChiefs",
+      "text": "KEN WALKER TD \u203c\ufe0f",
+      "verified": true,
+      "faves": 350,
+      "secs": 13,
+      "game_id": "401873096",
+      "game_time": "Q4 10:55",
+      "play_key": "401873096:4018730963451",
+      "played_at": "2026-12-04T03:37:26Z",
+      "poster": "https://i.ytimg.com/vi/NdFjY9Q3o-o/hqdefault.jpg",
+      "published": "2026-12-04T03:56:38Z",
+      "youtube": "NdFjY9Q3o-o",
+      "author_name": "Kansas City Chiefs",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50649803/emeka-egbuka-hauls-strike-baker-mayfield-bucs-td",
       "player": "Jalon Daniels",
       "meta": "QB \u00b7 TB",

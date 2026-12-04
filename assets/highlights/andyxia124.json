@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Chiefs/status/2128696529322139856",
+      "player": "Travis Kelce",
+      "meta": "TE \u00b7 KC",
+      "date": "2026-12-04",
+      "author": "Chiefs",
+      "text": "KELCE PLUS 2\u203c\ufe0f",
+      "verified": true,
+      "faves": 2858,
+      "secs": 34,
+      "game_id": "401873096",
+      "game_time": "Q4 12:14",
+      "play_key": "401873096:4018730963401",
+      "played_at": "2026-12-04T03:36:12Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128695611138465792/img/BxbFMfXdBBfKaQUn.jpg",
+      "published": "2026-12-04T03:42:56Z",
+      "video": "https://video.twimg.com/amplify_video/2128695611138465792/vid/avc1/1920x1080/fTeXRb_VZXYIiToX.mp4",
+      "author_name": "Kansas City Chiefs",
+      "avatar": "https://pbs.twimg.com/profile_images/2007106813859184640/FWg8XWsT_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50637793/josh-johnson-throws-second-int-game",
       "player": "Josh Johnson",
       "meta": "QB \u00b7 ARI",
