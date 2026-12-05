@@ -5825,22 +5825,6 @@ window.__STATIC_DATA__ = {
                 "search_rank": 572
             },
             {
-                "player_id": "13075",
-                "espn_id": null,
-                "name": "Myles Price",
-                "position": "WR",
-                "team": "MIN",
-                "age": 24,
-                "birth_date": "2001-12-16",
-                "college": "Indiana",
-                "height": "69",
-                "weight": "183",
-                "years_exp": 1,
-                "status": "Active",
-                "injury_status": "Questionable",
-                "search_rank": 655
-            },
-            {
                 "player_id": "13338",
                 "espn_id": null,
                 "name": "Kevin Coleman Jr.",
@@ -5855,6 +5839,22 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 523
+            },
+            {
+                "player_id": "1339",
+                "espn_id": 15835,
+                "name": "Zach Ertz",
+                "position": "TE",
+                "team": "PHI",
+                "age": 36,
+                "birth_date": "1990-11-10",
+                "college": "Stanford",
+                "height": "77",
+                "weight": "250",
+                "years_exp": 13,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 646
             },
             {
                 "player_id": "13420",
@@ -11716,6 +11716,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 13,
+        "created": "Dec 5, 2026 • 9:10 AM PT",
+        "transaction_id": "1434989404690087936",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "spiffster"
+        ],
+        "added": [
+            {
+                "name": "Zach Ertz",
+                "position": "TE",
+                "team": "PHI"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Myles Price",
+                "position": "WR",
+                "team": "MIN"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 13,
