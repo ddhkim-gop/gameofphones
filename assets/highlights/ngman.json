@@ -1,6 +1,6 @@
 {
   "team": "ngman",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -105,44 +105,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/e1b8df91-289b-47ca-9b92-20b5c2d1fae4/e1b8df91-289b-47ca-9b92-20b5c2d1fae4.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50608653/chiefs-take-lead-emmett-johnson-td",
-      "player": "Emmett Johnson",
-      "meta": "RB \u00b7 KC",
-      "date": "2026-11-27",
-      "author": "ESPN",
-      "text": "Chiefs take the lead with Emmett Johnson TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873082",
-      "game_id": "401873082",
-      "game_time": "Q3 11:28",
-      "play_key": "401873082:4018730822144",
-      "played_at": "2026-11-27T03:10:58Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/bab6828d90444774ba33d82ac7a0b1351384/bab6828d90444774ba33d82ac7a0b1351384.jpg",
-      "published": "2026-11-27T03:21:06Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/bab6828d-9044-4774-ba33-d82ac7a0b135/bab6828d-9044-4774-ba33-d82ac7a0b135.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50607562/airborne-dak-prescott-reaches-pylon-contact-wild-td",
-      "player": "Dak Prescott",
-      "meta": "QB \u00b7 DAL",
-      "date": "2026-11-27",
-      "author": "ESPN",
-      "text": "Airborne Dak Prescott reaches for the pylon through contact for wild TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873080",
-      "game_id": "401873080",
-      "game_time": "Q4 10:11",
-      "play_key": "401873080:4018730803546",
-      "played_at": "2026-11-27T00:38:17Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/6292659daa4e41a18d3baee387f9314b1199/6292659daa4e41a18d3baee387f9314b1199.jpg",
-      "published": "2026-11-27T00:48:39Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/6292659d-aa4e-41a1-8d3b-aee387f9314b/6292659d-aa4e-41a1-8d3b-aee387f9314b.mp4"
-    },
-    {
       "url": "https://x.com/NFL/status/2128697012493357388",
       "player": "Blake Corum",
       "meta": "RB \u00b7 LAR",
@@ -160,51 +122,19 @@
       "author_verified": true
     },
     {
-      "url": "https://x.com/NFL/status/2126399985923105207",
-      "player": "Bo Nix",
-      "meta": "QB \u00b7 DEN",
-      "date": "2026-11-27",
-      "author": "NFL",
-      "text": "Pregame reps with Bo Nix \ud83d\udc4f\n\nDENvsPIT \u2013 3pm ET on Prime Video\nStream on @NFLPlus",
-      "verified": false,
-      "faves": 429,
-      "secs": 11,
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126398341579968512/img/lGzujUM1gGeB8PX2.jpg",
-      "published": "2026-11-27T19:37:17Z",
-      "video": "https://video.twimg.com/amplify_video/2126398341579968512/vid/avc1/1080x1920/KsYAgOOY1y7JNpGC.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50614091/broncos-mock-aaron-rodgers-celebration-safety",
-      "player": "Aaron Rodgers",
-      "meta": "QB \u00b7 FA",
-      "date": "2026-11-27",
+      "url": "https://www.espn.com/video/clip/_/id/50681349/walker-iii-leaps-td-kelce-gets-2-point-conversion-delight-t-swift",
+      "player": "D'Andre Swift",
+      "meta": "RB \u00b7 CHI",
+      "date": "2026-12-04",
       "author": "ESPN",
-      "text": "Broncos mock Aaron Rodgers' celebration after safety",
+      "text": "Walker III leaps in for TD and Kelce gets 2-point conversion to delight of T-Swift",
       "verified": true,
       "faves": 0,
       "secs": 0,
-      "espn_game": "401873083",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1127/ab060d87d1de4ab0b58881d93502ef231082/ab060d87d1de4ab0b58881d93502ef231082.jpg",
-      "published": "2026-11-27T21:05:06Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/ab060d87-d1de-4ab0-b588-81d93502ef23/ab060d87-d1de-4ab0-b588-81d93502ef23.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50615531/bo-nix-turns-3rd-4th-21",
-      "player": "Bo Nix",
-      "meta": "QB \u00b7 DEN",
-      "date": "2026-11-27",
-      "author": "ESPN",
-      "text": "Bo Nix turns it over for 3rd time on 4th-and-21",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873083",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1127/0f5887090686411e87b963a1ed8220b31085/0f5887090686411e87b963a1ed8220b31085.jpg",
-      "published": "2026-11-27T22:53:13Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/0f588709-0686-411e-87b9-63a1ed8220b3/0f588709-0686-411e-87b9-63a1ed8220b3.mp4"
+      "espn_game": "401873096",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.jpg",
+      "published": "2026-12-04T03:50:33Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.mp4"
     }
   ]
 }

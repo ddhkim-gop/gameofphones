@@ -1,6 +1,6 @@
 {
   "team": "velmixon",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -259,27 +259,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/a8761dba-8546-4995-a9e2-d9ad72d738a8/a8761dba-8546-4995-a9e2-d9ad72d738a8.jpg",
       "published": "2026-11-29T18:29:24Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/a8761dba-8546-4995-a9e2-d9ad72d738a8/a8761dba-8546-4995-a9e2-d9ad72d738a8.mp4"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/6dRI-ZRAqRA",
-      "player": "Makai Lemon",
-      "meta": "WR \u00b7 PHI",
-      "date": "2026-11-27",
-      "author": "Eagles",
-      "text": "Makai Lemon with the grab for the TOUCHDOWN #shorts",
-      "verified": true,
-      "faves": 5746,
-      "secs": 12,
-      "game_id": "401873080",
-      "game_time": "Q4 2:10",
-      "play_key": "401873080:4018730804312",
-      "played_at": "2026-11-27T01:10:01Z",
-      "poster": "https://i.ytimg.com/vi/6dRI-ZRAqRA/hqdefault.jpg",
-      "published": "2026-11-27T01:20:59Z",
-      "youtube": "6dRI-ZRAqRA",
-      "author_name": "Philadelphia Eagles",
-      "avatar": "",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50641720/mendoza-gets-first-win-raiders-beat-browns-road",

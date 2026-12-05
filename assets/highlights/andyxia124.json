@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -143,6 +143,21 @@
       "author_name": "Cincinnati Bengals",
       "avatar": "",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50681349/walker-iii-leaps-td-kelce-gets-2-point-conversion-delight-t-swift",
+      "player": "Travis Kelce",
+      "meta": "TE \u00b7 KC",
+      "date": "2026-12-04",
+      "author": "ESPN",
+      "text": "Walker III leaps in for TD and Kelce gets 2-point conversion to delight of T-Swift",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873096",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.jpg",
+      "published": "2026-12-04T03:50:33Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.mp4"
     }
   ]
 }
