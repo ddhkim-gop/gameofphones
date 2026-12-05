@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -162,44 +162,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.jpg",
       "published": "2026-11-29T18:49:15Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50611502/crucial-rashee-rice-catch-third-overturned-review",
-      "player": "Patrick Mahomes",
-      "meta": "QB \u00b7 KC",
-      "date": "2026-11-27",
-      "author": "ESPN",
-      "text": "Crucial Rashee Rice catch on third down overturned after review",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873082",
-      "game_id": "401873082",
-      "game_time": "Q2 0:53",
-      "play_key": "401873082:4018730821762",
-      "played_at": "2026-11-27T02:41:07Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1127/4f5a4748-cf79-4e31-9d08-a37a58aad430/4f5a4748-cf79-4e31-9d08-a37a58aad430.jpg",
-      "published": "2026-11-27T13:49:34Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/4f5a4748-cf79-4e31-9d08-a37a58aad430/4f5a4748-cf79-4e31-9d08-a37a58aad430.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50608111/james-cook-iii-finds-opening-bills-td",
-      "player": "James Cook III",
-      "meta": "RB \u00b7 BUF",
-      "date": "2026-11-27",
-      "author": "ESPN",
-      "text": "James Cook III finds an opening for a Bills TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873082",
-      "game_id": "401873082",
-      "game_time": "Q2 14:32",
-      "play_key": "401873082:401873082870",
-      "played_at": "2026-11-27T02:05:05Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/6c1f1ff92b8744e6b4fd6e14c1f28a151353/6c1f1ff92b8744e6b4fd6e14c1f28a151353.jpg",
-      "published": "2026-11-27T02:15:17Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/6c1f1ff9-2b87-44e6-b4fd-6e14c1f28a15/6c1f1ff9-2b87-44e6-b4fd-6e14c1f28a15.mp4"
     },
     {
       "url": "https://www.youtube.com/shorts/eo8dAERJs2o",
