@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/O4zPGwM8XmQ",
+      "player": "Baker Mayfield",
+      "meta": "QB \u00b7 TB",
+      "date": "2026-12-06",
+      "author": "Buccaneers",
+      "text": "FIRE THE CANNON  \ud83d\udca3\ud83d\udca5\ud83d\udcfa: #LACvsTB #buckyirving #bakermayfield #touchdown #buccaneers #nfl #football",
+      "verified": true,
+      "faves": 24,
+      "secs": 11,
+      "game_id": "401873101",
+      "game_time": "Q2 0:35",
+      "play_key": "401873101:4018731011814",
+      "played_at": "2026-12-06T19:16:53Z",
+      "poster": "https://i.ytimg.com/vi/O4zPGwM8XmQ/hqdefault.jpg",
+      "published": "2026-12-06T19:31:17Z",
+      "youtube": "O4zPGwM8XmQ",
+      "author_name": "Tampa Bay Buccaneers",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50649803/emeka-egbuka-hauls-strike-baker-mayfield-bucs-td",
       "player": "Emeka Egbuka & Baker Mayfield",
       "meta": "WR \u00b7 TB",

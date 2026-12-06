@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Lions/status/2129641229604254103",
+      "player": "Jared Goff",
+      "meta": "QB \u00b7 DET",
+      "date": "2026-12-06",
+      "author": "Lions",
+      "text": "Air it out, JG\u203c\ufe0f\n\nJared Goff | #ProBowlVote",
+      "verified": true,
+      "faves": 1677,
+      "secs": 37,
+      "game_id": "401873098",
+      "game_time": "Q1 9:13",
+      "play_key": "401873098:401873098387",
+      "played_at": "2026-12-06T18:14:49Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129640961773047808/img/sQWUTPCHhR-xjBg0.jpg",
+      "published": "2026-12-06T18:16:50Z",
+      "video": "https://video.twimg.com/amplify_video/2129640961773047808/vid/avc1/1920x1080/lNUSqayhEXpLshJH.mp4",
+      "author_name": "Detroit Lions",
+      "avatar": "https://pbs.twimg.com/profile_images/2124918223527170048/75olEatQ_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2128680905023893719",
       "player": "Patrick Mahomes",
       "meta": "QB \u00b7 KC",
