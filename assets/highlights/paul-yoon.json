@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2129658838815211605",
+      "player": "Caleb Williams",
+      "meta": "QB \u00b7 CHI",
+      "date": "2026-12-06",
+      "author": "NFL",
+      "text": "CALEB SCRAMBLES AND FINDS ODUNZE FOR 6\n\nJAXvsCHI on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 1863,
+      "secs": 16,
+      "game_id": "401873100",
+      "game_time": "Q2 0:34",
+      "play_key": "401873100:4018731002159",
+      "played_at": "2026-12-06T19:25:55Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129658768908787712/img/Y6g9u0aOSoEhM7Gt.jpg",
+      "published": "2026-12-06T19:26:48Z",
+      "video": "https://video.twimg.com/amplify_video/2129658768908787712/vid/avc1/1920x1080/Cpsh9vPmhkMs6cv5.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/Lions/status/2129641229604254103",
       "player": "Isaac TeSlaa",
       "meta": "WR \u00b7 DET",
