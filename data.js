@@ -5740,8 +5740,8 @@ window.__STATIC_DATA__ = {
                 "height": "73",
                 "weight": "192",
                 "years_exp": 2,
-                "status": "Inactive",
-                "injury_status": "IR",
+                "status": "Active",
+                "injury_status": "Questionable",
                 "search_rank": 165
             },
             {
@@ -5788,8 +5788,8 @@ window.__STATIC_DATA__ = {
                 "height": "68",
                 "weight": "205",
                 "years_exp": 1,
-                "status": "Inactive",
-                "injury_status": "IR",
+                "status": "Active",
+                "injury_status": "Questionable",
                 "search_rank": 56
             },
             {
@@ -6530,8 +6530,8 @@ window.__STATIC_DATA__ = {
                 "height": "74",
                 "weight": "210",
                 "years_exp": 4,
-                "status": "Inactive",
-                "injury_status": "IR",
+                "status": "Active",
+                "injury_status": "Questionable",
                 "search_rank": 117
             },
             {
@@ -6824,8 +6824,8 @@ window.__STATIC_DATA__ = {
                 "height": "69",
                 "weight": "170",
                 "years_exp": 0,
-                "status": "Active",
-                "injury_status": "Out",
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 508
             },
             {
@@ -8427,7 +8427,7 @@ window.__STATIC_DATA__ = {
                 "weight": "209",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 52
             },
             {
@@ -8912,8 +8912,8 @@ window.__STATIC_DATA__ = {
                 "height": "73",
                 "weight": "196",
                 "years_exp": 1,
-                "status": "Active",
-                "injury_status": "Out",
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 175
             },
             {
@@ -9185,7 +9185,7 @@ window.__STATIC_DATA__ = {
                 "weight": "250",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 97
             },
             {
@@ -10540,7 +10540,7 @@ window.__STATIC_DATA__ = {
                 "name": "Denzel Boston",
                 "position": "WR",
                 "team": "CLE",
-                "age": 22,
+                "age": 23,
                 "birth_date": "2003-12-06",
                 "college": "Washington",
                 "height": "76",
@@ -10611,7 +10611,7 @@ window.__STATIC_DATA__ = {
                 "weight": "205",
                 "years_exp": 9,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 196
             },
             {
@@ -10873,7 +10873,7 @@ window.__STATIC_DATA__ = {
                 "weight": "241",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 63
             },
             {
