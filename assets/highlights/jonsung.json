@@ -1,6 +1,6 @@
 {
   "team": "jonsung",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -198,21 +198,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/60f03fa8-3837-4334-8e2b-794017a12b9c/60f03fa8-3837-4334-8e2b-794017a12b9c.jpg",
       "published": "2026-11-29T18:29:09Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/60f03fa8-3837-4334-8e2b-794017a12b9c/60f03fa8-3837-4334-8e2b-794017a12b9c.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50616923/falcons-play-familiar-face-kirk-cousins",
-      "player": "Kirk Cousins",
-      "meta": "QB \u00b7 MIN",
-      "date": "2026-11-28",
-      "author": "ESPN",
-      "text": "Falcons to play familiar face in Kirk Cousins. Marc Raimondi details the relationship between Bijan Robinson and Kirk Cousins ahead of Sunday's showdown.",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873084",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1127/dm_261127_falcons_ia/dm_261127_falcons_ia.jpg",
-      "published": "2026-11-28T01:21:43Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1127/dm_261127_falcons_ia/dm_261127_falcons_ia.mp4"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "team": "spiffster",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -274,42 +274,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/b8c5dd90-a9e0-441a-99a9-146ea42f55e9/b8c5dd90-a9e0-441a-99a9-146ea42f55e9.jpg",
       "published": "2026-11-29T18:33:20Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/b8c5dd90-a9e0-441a-99a9-146ea42f55e9/b8c5dd90-a9e0-441a-99a9-146ea42f55e9.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50634838/myles-price-takes-opening-kickoff-99-yard-vikings-td",
-      "player": "Myles Price",
-      "meta": "WR \u00b7 MIN",
-      "date": "2026-11-29",
-      "author": "ESPN",
-      "text": "Live on FOX: Myles Price takes the opening kickoff for a 99-yard Vikings TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873084",
-      "game_id": "401873084",
-      "game_time": "Q1 14:48",
-      "play_key": "401873084:40187308440",
-      "played_at": "2026-11-29T18:02:27Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/60f03fa8-3837-4334-8e2b-794017a12b9c/60f03fa8-3837-4334-8e2b-794017a12b9c.jpg",
-      "published": "2026-11-29T18:29:09Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/60f03fa8-3837-4334-8e2b-794017a12b9c/60f03fa8-3837-4334-8e2b-794017a12b9c.mp4"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/F88SNN-cm4c",
-      "player": "Myles Price",
-      "meta": "WR \u00b7 MIN",
-      "date": "2026-11-29",
-      "author": "Vikings",
-      "text": "Myles Price playing catch with Vikings fans \ud83e\udef6",
-      "verified": false,
-      "faves": 110,
-      "secs": 23,
-      "poster": "https://i.ytimg.com/vi/F88SNN-cm4c/hqdefault.jpg",
-      "published": "2026-11-29T17:06:13Z",
-      "youtube": "F88SNN-cm4c",
-      "author_name": "Minnesota Vikings",
-      "avatar": "",
-      "author_verified": true
     }
   ]
 }
