@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50709146/bryce-young-connects-tetairoa-mcmillan-td",
+      "player": "Tetairoa McMillan",
+      "meta": "WR \u00b7 CAR",
+      "date": "2026-12-07",
+      "author": "ESPN",
+      "text": "Bryce Young connects with Tetairoa McMillan for a TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873106",
+      "game_id": "401873106",
+      "game_time": "Q4 6:34",
+      "play_key": "401873106:4018731063752",
+      "played_at": "2026-12-07T00:08:16Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/02cd6c1d-4a65-49db-8f8c-99d95c110c83/02cd6c1d-4a65-49db-8f8c-99d95c110c83.jpg",
+      "published": "2026-12-07T00:22:22Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/02cd6c1d-4a65-49db-8f8c-99d95c110c83/02cd6c1d-4a65-49db-8f8c-99d95c110c83.mp4"
+    },
+    {
       "url": "https://x.com/BuffaloBills/status/2129726791170297889",
       "player": "James Cook III",
       "meta": "RB \u00b7 BUF",
@@ -126,6 +145,25 @@
       "author_name": "Denver Broncos",
       "avatar": "https://pbs.twimg.com/profile_images/2112577385640116224/VdpaQL_v_normal.jpg",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50707304/justin-jefferson-gets-free-64-yard-vikings-td",
+      "player": "Kyler Murray",
+      "meta": "QB \u00b7 MIN",
+      "date": "2026-12-06",
+      "author": "ESPN",
+      "text": "Justin Jefferson gets free for a 64-yard Vikings TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873106",
+      "game_id": "401873106",
+      "game_time": "Q1 2:38",
+      "play_key": "401873106:401873106670",
+      "played_at": "2026-12-06T21:48:56Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/eb67ff40-f832-4211-8529-f8e56b79a94f/eb67ff40-f832-4211-8529-f8e56b79a94f.jpg",
+      "published": "2026-12-06T21:59:59Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/eb67ff40-f832-4211-8529-f8e56b79a94f/eb67ff40-f832-4211-8529-f8e56b79a94f.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50706616/spencer-rattler-finds-devaughn-vele-end-zone-saints-td",
