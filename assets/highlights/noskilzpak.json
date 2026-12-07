@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50707256/tyler-allgeier-breaks-tackles-cards-td",
+      "player": "Tyler Allgeier",
+      "meta": "RB \u00b7 ARI",
+      "date": "2026-12-06",
+      "author": "ESPN",
+      "text": "Tyler Allgeier breaks tackles for a Cards TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873104",
+      "game_id": "401873104",
+      "game_time": "Q1 8:05",
+      "play_key": "401873104:401873104358",
+      "played_at": "2026-12-06T21:13:35Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/50d681a5-a9d5-42b3-bc62-b08646c98e2d/50d681a5-a9d5-42b3-bc62-b08646c98e2d.jpg",
+      "published": "2026-12-06T21:53:26Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/50d681a5-a9d5-42b3-bc62-b08646c98e2d/50d681a5-a9d5-42b3-bc62-b08646c98e2d.mp4"
+    },
+    {
       "url": "https://www.youtube.com/shorts/H7qmBX5nAuY",
       "player": "Brock Purdy",
       "meta": "QB \u00b7 SF",
