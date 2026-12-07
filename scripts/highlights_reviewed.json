@@ -894,7 +894,7 @@
   "https://www.espn.com/video/clip/_/id/50707256/tyler-allgeier-breaks-tackles-cards-td": "Tyler Allgeier - Tyler Allgeier breaks tackles for a Cards TD (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50707258/joe-milton-zips-devonta-smith-eagles-td": "DeVonta Smith & Joe Milton & Jalen Hurts - Joe Milton zips it to DeVonta Smith for an Eagles TD (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50707409/saquon-barkley-plows-end-zone-eagles-td": "Saquon Barkley - Live on FOX: Saquon Barkley plows into the end zone for an Eagles TD (auto: ESPN)",
-  "https://www.espn.com/video/clip/_/id/50707486/saquon-barkley-rumbles-2nd-td": "Saquon Barkley - Live on FOX: Saquon Barkley rumbles in for his 2nd TD (auto: ESPN)",
+  "https://www.espn.com/video/clip/_/id/50707486/saquon-barkley-rumbles-2nd-td": "Saquon Barkley - Saquon Barkley rumbles in for his 2nd TD (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24": "Tommy DeVito - Tommy DeVito, Patriots stun Bills 26-24 (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50707271/tommy-devito-lobs-pass-eli-raridon-early-patriots-td": "Eli Raridon & Tommy DeVito & Drake Maye - Tommy DeVito lobs a pass to Eli Raridon for an early Patriots TD (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50707324/khalil-shakir-races-endzone-61-yard-bills-td": "Khalil Shakir & Josh Allen - Khalil Shakir races into the endzone for a 61-yard Bills TD (auto: ESPN)",
@@ -935,7 +935,9 @@
   "https://www.espn.com/video/clip/_/id/50707665/bo-nix-pat-bryant-connect-denver-extends-already-favorable-lead": "Bo Nix & Pat Bryant - Bo Nix, Pat Bryant connect as Denver extends already favorable lead (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50708153/pat-bryant-doubles-td-total-day": "Pat Bryant & Bo Nix - Pat Bryant doubles his TD total on the day (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50708317/broncos-keep-crusing-rj-harvey-scores-3rd": "RJ Harvey - Broncos keep crusing as RJ Harvey scores in 3rd (auto: ESPN)",
-  "https://www.espn.com/video/clip/_/id/50708603/jonah-coleman-touchdown-puts-broncos-almost-40": "Jonah Coleman - Jonah Coleman's touchdown puts Broncos up by almost 40 (auto: ESPN)"
+  "https://www.espn.com/video/clip/_/id/50708603/jonah-coleman-touchdown-puts-broncos-almost-40": "Jonah Coleman - Jonah Coleman's touchdown puts Broncos up by almost 40 (auto: ESPN)",
+  "https://www.espn.com/video/clip/_/id/50708537/darius-cooper-keeps-feet-bounds-eagles-td": "Darius Cooper & Jalen Hurts & Joe Milton - Darius Cooper keeps both feet in bounds for an Eagles TD (auto: ESPN)",
+  "https://www.espn.com/video/clip/_/id/50709111/cardinals-secure-comeback-win-joe-milton-second-int": "Joe Milton - Cardinals secure comeback win on Joe Milton's second INT (auto: ESPN)"
  },
  "reject": {
   "https://www.espn.com/video/clip/_/id/50047823/mike-evans-carted-rib-injury": "negative play (auto): Mike Evans carted off with a rib injury (auto: ESPN)",
