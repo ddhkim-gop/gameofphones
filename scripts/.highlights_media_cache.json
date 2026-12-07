@@ -5627,6 +5627,16 @@
   "published": "2026-12-06T22:16:30Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/94f3c6c8-2211-46c1-9409-abd8e0910f32/94f3c6c8-2211-46c1-9409-abd8e0910f32.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50707665/bo-nix-pat-bryant-connect-denver-extends-already-favorable-lead": {
+  "espn_game": "401873103",
+  "game_id": "401873103",
+  "game_time": "Q2 0:47",
+  "play_key": "401873103:4018731031869",
+  "played_at": "2026-12-06T22:20:53Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/1d01d7e4-0c01-4a43-992d-e0bb7eab291f/1d01d7e4-0c01-4a43-992d-e0bb7eab291f.jpg",
+  "published": "2026-12-06T22:31:02Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/1d01d7e4-0c01-4a43-992d-e0bb7eab291f/1d01d7e4-0c01-4a43-992d-e0bb7eab291f.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50707708/tommy-devito-finds-hunter-henry-restore-patriots-lead-td": {
   "espn_game": "401873105",
   "game_id": "401873105",
@@ -5636,6 +5646,36 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95.jpg",
   "published": "2026-12-06T22:36:19Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50708153/pat-bryant-doubles-td-total-day": {
+  "espn_game": "401873103",
+  "game_id": "401873103",
+  "game_time": "Q3 12:17",
+  "play_key": "401873103:4018731032366",
+  "played_at": "2026-12-06T22:53:12Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/63ccba07-9d00-44f7-9b38-5ea279fc6b9e/63ccba07-9d00-44f7-9b38-5ea279fc6b9e.jpg",
+  "published": "2026-12-06T23:03:28Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/63ccba07-9d00-44f7-9b38-5ea279fc6b9e/63ccba07-9d00-44f7-9b38-5ea279fc6b9e.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50708317/broncos-keep-crusing-rj-harvey-scores-3rd": {
+  "espn_game": "401873103",
+  "game_id": "401873103",
+  "game_time": "Q3 5:32",
+  "play_key": "401873103:4018731032718",
+  "played_at": "2026-12-06T23:06:25Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/10312cec-f030-4112-9ea8-9fadc0320899/10312cec-f030-4112-9ea8-9fadc0320899.jpg",
+  "published": "2026-12-06T23:12:46Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/10312cec-f030-4112-9ea8-9fadc0320899/10312cec-f030-4112-9ea8-9fadc0320899.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50708603/jonah-coleman-touchdown-puts-broncos-almost-40": {
+  "espn_game": "401873103",
+  "game_id": "401873103",
+  "game_time": "Q4 12:02",
+  "play_key": "401873103:4018731033197",
+  "played_at": "2026-12-06T23:28:42Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/0b810e80-658c-45fa-a1c6-9e57d0c36608/0b810e80-658c-45fa-a1c6-9e57d0c36608.jpg",
+  "published": "2026-12-06T23:37:51Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/0b810e80-658c-45fa-a1c6-9e57d0c36608/0b810e80-658c-45fa-a1c6-9e57d0c36608.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50708681/josh-allen-connects-dalton-kincaid-bills-td": {
   "espn_game": "401873105",
