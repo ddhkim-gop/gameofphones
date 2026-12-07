@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/steelers/status/2129761034143506608",
+      "player": "Darnell Washington",
+      "meta": "TE \u00b7 PIT",
+      "date": "2026-12-07",
+      "author": "steelers",
+      "text": "HOLY DARNELL\n\n#ProBowlVote + @_Dwfootball11",
+      "verified": true,
+      "faves": 1308,
+      "secs": 16,
+      "game_id": "401873107",
+      "game_time": "Q2 10:42",
+      "play_key": "401873107:4018731071344",
+      "played_at": "2026-12-07T02:11:31Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129760871110914048/img/uBxC3GBPwISHzRkP.jpg",
+      "published": "2026-12-07T02:12:54Z",
+      "video": "https://video.twimg.com/amplify_video/2129760871110914048/vid/avc1/1920x1080/1qhQohiCV2ce_ZT8.mp4",
+      "author_name": "Pittsburgh Steelers",
+      "avatar": "https://pbs.twimg.com/profile_images/1982652036136030208/ptD9zAsL_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2129677884629590270",
       "player": "Drake London",
       "meta": "WR \u00b7 ATL",
