@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/MiamiDolphins/status/2129723257326547404",
+      "player": "Chris Bell",
+      "meta": "WR \u00b7 MIA",
+      "date": "2026-12-06",
+      "author": "MiamiDolphins",
+      "text": "What a catch for your first NFL touchdown \ud83e\udd2f\n\n#ProBowlVote + Chris Bell",
+      "verified": true,
+      "faves": 699,
+      "secs": 43,
+      "game_id": "401873103",
+      "game_time": "Q4 7:50",
+      "play_key": "401873103:4018731033509",
+      "played_at": "2026-12-06T23:40:14Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129723007950266368/img/iOxqjTbGEoGo35Ub.jpg",
+      "published": "2026-12-06T23:42:47Z",
+      "video": "https://video.twimg.com/amplify_video/2129723007950266368/vid/avc1/1920x1080/EXWGootB59qPouQ9.mp4",
+      "author_name": "Miami Dolphins",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50706738/caleb-williams-finds-rome-odunze-wide-open-another-bears-td",
       "player": "Caleb Williams",
       "meta": "QB \u00b7 CHI",
