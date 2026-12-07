@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/HoustonTexans/status/2129775135833866470",
+      "player": "Marlin Klein",
+      "meta": "TE \u00b7 HOU",
+      "date": "2026-12-07",
+      "author": "HoustonTexans",
+      "text": "Big Marlin with the Tud! \n\n\ud83d\udcfa: @SNFonNBC",
+      "verified": true,
+      "faves": 326,
+      "secs": 16,
+      "game_id": "401873107",
+      "game_time": "Q3 8:46",
+      "play_key": "401873107:4018731072513",
+      "played_at": "2026-12-07T03:06:30Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129774805184393216/img/yBVl385-hrjEGNsz.jpg",
+      "published": "2026-12-07T03:08:56Z",
+      "video": "https://video.twimg.com/amplify_video/2129774805184393216/vid/avc1/1920x1080/QGSEWS0Aq4UCJ5RV.mp4",
+      "author_name": "Houston Texans",
+      "avatar": "https://pbs.twimg.com/profile_images/2124921574671228928/5dIrq0Lu_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/Eagles/status/2129714459744899485",
       "player": "Darius Cooper",
       "meta": "WR \u00b7 PHI",
