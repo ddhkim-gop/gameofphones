@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50710279/dk-metcalf-comes-acrobatic-catch",
+      "player": "DK Metcalf",
+      "meta": "WR \u00b7 PIT",
+      "date": "2026-12-07",
+      "author": "ESPN",
+      "text": "DK Metcalf comes down with an acrobatic catch",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873107",
+      "game_id": "401873107",
+      "game_time": "Q2 11:21",
+      "play_key": "401873107:4018731071307",
+      "played_at": "2026-12-07T02:10:53Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e.jpg",
+      "published": "2026-12-07T02:11:33Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e.mp4"
+    },
+    {
       "url": "https://x.com/BuffaloBills/status/2129720564310794660",
       "player": "Josh Allen",
       "meta": "QB \u00b7 BUF",
