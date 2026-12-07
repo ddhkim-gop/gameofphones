@@ -5653,6 +5653,46 @@
   "published": "2026-12-07T00:39:47Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50710279/dk-metcalf-comes-acrobatic-catch": {
+  "espn_game": "401873107",
+  "game_id": "401873107",
+  "game_time": "Q2 11:21",
+  "play_key": "401873107:4018731071307",
+  "played_at": "2026-12-07T02:10:53Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e.jpg",
+  "published": "2026-12-07T02:11:33Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50710681/mason-rudolph-finds-pat-freiermuth-steelers-touchdown": {
+  "espn_game": "401873107",
+  "game_id": "401873107",
+  "game_time": "Q2 0:05",
+  "play_key": "401873107:4018731072103",
+  "played_at": "2026-12-07T02:41:40Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/051e7e6be48a4c2ca97c7de638067b7b1340/051e7e6be48a4c2ca97c7de638067b7b1340.jpg",
+  "published": "2026-12-07T02:55:16Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/051e7e6b-e48a-4c2c-a97c-7de638067b7b/051e7e6b-e48a-4c2c-a97c-7de638067b7b.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50710758/cj-stroud-connects-marlin-klein-texans-td": {
+  "espn_game": "401873107",
+  "game_id": "401873107",
+  "game_time": "Q3 8:46",
+  "play_key": "401873107:4018731072513",
+  "played_at": "2026-12-07T03:06:30Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/838e54a20f864e2892a394e2d472f7441341/838e54a20f864e2892a394e2d472f7441341.jpg",
+  "published": "2026-12-07T03:17:11Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/838e54a2-0f86-4e28-92a3-94e2d472f744/838e54a2-0f86-4e28-92a3-94e2d472f744.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50710976/cj-stroud-gets-pummeled-tj-watt": {
+  "espn_game": "401873107",
+  "game_id": "401873107",
+  "game_time": "Q2 1:16",
+  "play_key": "401873107:4018731071791",
+  "played_at": "2026-12-07T02:29:28Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/4f1af34d-7765-4328-ae0b-26a559785df3/4f1af34d-7765-4328-ae0b-26a559785df3.jpg",
+  "published": "2026-12-07T03:45:57Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/4f1af34d-7765-4328-ae0b-26a559785df3/4f1af34d-7765-4328-ae0b-26a559785df3.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
@@ -7332,6 +7372,15 @@
   "poster": "https://i.ytimg.com/vi/C6i296SuCE0/hqdefault.jpg",
   "published": "2026-10-04T20:56:49Z",
   "youtube": "C6i296SuCE0"
+ },
+ "https://www.youtube.com/shorts/C7HZsL3784Q": {
+  "game_id": "401873107",
+  "game_time": "Q3 8:46",
+  "play_key": "401873107:4018731072513",
+  "played_at": "2026-12-07T03:06:30Z",
+  "poster": "https://i.ytimg.com/vi/C7HZsL3784Q/hqdefault.jpg",
+  "published": "2026-12-07T03:11:39Z",
+  "youtube": "C7HZsL3784Q"
  },
  "https://www.youtube.com/shorts/C8ipQWaQqok": {
   "poster": "https://i.ytimg.com/vi/C8ipQWaQqok/hqdefault.jpg",
