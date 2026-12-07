@@ -1150,6 +1150,8 @@ https://x.com/Eagles/status/2129689178916917553
 https://x.com/Eagles/status/2129695758433849816
 https://x.com/Eagles/status/2129698653472465293
 https://x.com/Eagles/status/2129701847472689203
+https://x.com/Eagles/status/2129714459744899485
+https://x.com/Eagles/status/2129719972738056617
 https://x.com/FFPhinest/status/2095346301269357032
 https://x.com/FantasyInjuryT/status/2099242235669708959
 https://x.com/FantasyPros/status/2095905904549867837
@@ -1348,6 +1350,16 @@ https://x.com/NFL/status/2129698696371875866
 https://x.com/NFL/status/2129700326831735253
 https://x.com/NFL/status/2129700409409454313
 https://x.com/NFL/status/2129702978395217958
+https://x.com/NFL/status/2129709533987504226
+https://x.com/NFL/status/2129710959782486456
+https://x.com/NFL/status/2129711095182983232
+https://x.com/NFL/status/2129713547089486285
+https://x.com/NFL/status/2129714504673993209
+https://x.com/NFL/status/2129714700632109116
+https://x.com/NFL/status/2129716021976281221
+https://x.com/NFL/status/2129720375219290514
+https://x.com/NFL/status/2129720474712072562
+https://x.com/NFL/status/2129721420301361591
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1424,6 +1436,9 @@ https://x.com/NFLonFOX/status/2128199538288857113
 https://x.com/NFLonFOX/status/2129627157622370673
 https://x.com/NFLonFOX/status/2129642426289496292
 https://x.com/NFLonFOX/status/2129644848604938606
+https://x.com/NFLonFOX/status/2129699396233134326
+https://x.com/NFLonFOX/status/2129703037228777558
+https://x.com/NFLonFOX/status/2129704590564286774
 https://x.com/Nate_Tice/status/2095691914121265331
 https://x.com/NotJustFootball/status/2095953794605645913
 https://x.com/OwenGregorian/status/2096200858102813005
@@ -1433,6 +1448,10 @@ https://x.com/Patriots/status/2127159866079003053
 https://x.com/Patriots/status/2127165895739105677
 https://x.com/Patriots/status/2127174775101665488
 https://x.com/Patriots/status/2127181611863269408
+https://x.com/Patriots/status/2129697557278240769
+https://x.com/Patriots/status/2129700240282341841
+https://x.com/Patriots/status/2129700522479308970
+https://x.com/Patriots/status/2129704532003168656
 https://x.com/Philouimette_/status/2098217922950783404
 https://x.com/RCBTweets/status/2095858475142390244
 https://x.com/Raiders/status/2127238406660825307
