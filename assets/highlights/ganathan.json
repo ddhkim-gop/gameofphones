@@ -1,6 +1,6 @@
 {
   "team": "ganathan",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -280,6 +280,21 @@
       "author_name": "Los Angeles Rams",
       "avatar": "https://pbs.twimg.com/profile_images/2127291714780184576/S3ylJHhO_normal.jpg",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50711281/dk-metcalf-comes-acrobatic-catch",
+      "player": "DK Metcalf",
+      "meta": "WR \u00b7 PIT",
+      "date": "2026-12-07",
+      "author": "ESPN",
+      "text": "DK Metcalf comes down with an acrobatic catch",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873107",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/ef42c3c1-4468-4cde-b8c1-3aed77095e86/ef42c3c1-4468-4cde-b8c1-3aed77095e86.jpg",
+      "published": "2026-12-07T04:31:17Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/ef42c3c1-4468-4cde-b8c1-3aed77095e86/ef42c3c1-4468-4cde-b8c1-3aed77095e86.mp4"
     }
   ]
 }
