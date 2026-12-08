@@ -65402,98 +65402,98 @@ window.__STATIC_DATA__ = {
     {
       "name": "ddhk",
       "wins": 11,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
-      "pf": 2157.02,
-      "pa": 1550.46
+      "pf": 2317.84,
+      "pa": 1720.98
     },
     {
       "name": "ganathan",
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0,
-      "pf": 1973.56,
-      "pa": 1498.88
+      "pf": 2132.98,
+      "pa": 1608.12
     },
     {
       "name": "andyxia124",
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0,
-      "pf": 1795.16,
-      "pa": 1435.62
+      "pf": 1932.88,
+      "pa": 1570.54
     },
     {
       "name": "jonsung",
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0,
-      "pf": 1998.52,
-      "pa": 1642.7
+      "pf": 2191.98,
+      "pa": 1721.56
     },
     {
       "name": "NoSkilzPak",
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0,
-      "pf": 1863.0,
-      "pa": 1588.99
+      "pf": 2001.1,
+      "pa": 1697.52
     },
     {
       "name": "IconicJH",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pf": 1873.98,
-      "pa": 1786.08
+      "pf": 2044.5,
+      "pa": 1946.9
     },
     {
       "name": "ngman",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1845.52,
-      "pa": 1570.82
+      "pf": 1980.44,
+      "pa": 1708.54
     },
     {
       "name": "velmixon",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pf": 1657.54,
-      "pa": 1612.56
+      "pf": 1766.78,
+      "pa": 1771.98
     },
     {
       "name": "spiffster",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pf": 1616.6,
-      "pa": 1801.86
+      "pf": 1725.12,
+      "pa": 1939.96
     },
     {
       "name": "eikichii952",
       "wins": 2,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "pf": 1245.94,
-      "pa": 1650.12
+      "pf": 1324.8,
+      "pa": 1843.58
+    },
+    {
+      "name": "Paul_Yoon",
+      "wins": 1,
+      "losses": 12,
+      "ties": 0,
+      "pf": 840.24,
+      "pa": 1785.8
     },
     {
       "name": "paddleham",
       "wins": 1,
-      "losses": 11,
-      "ties": 0,
-      "pf": 733.78,
-      "pa": 1626.9
-    },
-    {
-      "name": "Paul_Yoon",
-      "wins": 0,
       "losses": 12,
       "ties": 0,
-      "pf": 755.98,
-      "pa": 1751.6
+      "pf": 767.98,
+      "pa": 1711.16
     }
   ],
   "2025": [
