@@ -6053,7 +6053,7 @@ window.__STATIC_DATA__ = {
                 "espn_id": 4241985,
                 "name": "J.K. Dobbins",
                 "position": "RB",
-                "team": null,
+                "team": "JAX",
                 "age": 27,
                 "birth_date": "1998-12-17",
                 "college": "Ohio State",
@@ -8142,14 +8142,14 @@ window.__STATIC_DATA__ = {
                 "name": "DeMario Douglas",
                 "position": "WR",
                 "team": "NE",
-                "age": 25,
+                "age": 26,
                 "birth_date": "2000-12-08",
                 "college": "Liberty",
                 "height": "68",
                 "weight": "185",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 484
             },
             {
@@ -9217,7 +9217,7 @@ window.__STATIC_DATA__ = {
                 "weight": "179",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 99
             }
         ]
@@ -11225,7 +11225,7 @@ window.__STATIC_DATA__ = {
                 "weight": "207",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 13
             },
             {
