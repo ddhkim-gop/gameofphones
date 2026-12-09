@@ -5511,7 +5511,7 @@ window.__STATIC_DATA__ = {
                 "weight": "198",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 10
             },
             {
@@ -5591,7 +5591,7 @@ window.__STATIC_DATA__ = {
                 "weight": "222",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 30
             },
             {
@@ -6905,7 +6905,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 9,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 164
             },
             {
@@ -9082,7 +9082,7 @@ window.__STATIC_DATA__ = {
                 "name": "Drew Stevens",
                 "position": "K",
                 "team": "WAS",
-                "age": 22,
+                "age": 23,
                 "birth_date": "2003-12-09",
                 "college": "Iowa",
                 "height": "73",
@@ -14212,7 +14212,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Jaydon Blue",
                 "position": "RB",
-                "team": "PHI"
+                "team": null
             }
         ],
         "faab": 0,
@@ -14390,7 +14390,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Jaydon Blue",
                 "position": "RB",
-                "team": "PHI"
+                "team": null
             }
         ],
         "dropped": [
@@ -16485,7 +16485,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Jaydon Blue",
                 "position": "RB",
-                "team": "PHI"
+                "team": null
             }
         ],
         "faab": 0,
