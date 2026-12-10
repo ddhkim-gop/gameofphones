@@ -1,6 +1,6 @@
 {
   "team": "velmixon",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -154,6 +154,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/7771a931-2a70-462b-8e98-cba4d19101b2/7771a931-2a70-462b-8e98-cba4d19101b2.jpg",
       "published": "2026-12-06T18:32:46Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/7771a931-2a70-462b-8e98-cba4d19101b2/7771a931-2a70-462b-8e98-cba4d19101b2.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50737023/inside-joe-burrow-mindset-ahead-showdown-chiefs",
+      "player": "Joe Burrow",
+      "meta": "QB \u00b7 CIN",
+      "date": "2026-12-10",
+      "author": "ESPN",
+      "text": "Inside Joe Burrow's mindset ahead of showdown with Chiefs. Ben Baby examines how the Bengals can get their offense back on track against the Chiefs.",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873119",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.jpg",
+      "published": "2026-12-10T01:45:21Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50710196/why-every-win-matters-49ers-season",
