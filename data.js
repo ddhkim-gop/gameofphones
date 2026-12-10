@@ -7833,6 +7833,22 @@ window.__STATIC_DATA__ = {
                 "search_rank": 27
             },
             {
+                "player_id": "11648",
+                "espn_id": null,
+                "name": "Kedon Slovis",
+                "position": "QB",
+                "team": "ARI",
+                "age": 25,
+                "birth_date": "2001-04-11",
+                "college": "BYU",
+                "height": "74",
+                "weight": "223",
+                "years_exp": 2,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 591
+            },
+            {
                 "player_id": "11783",
                 "espn_id": null,
                 "name": "Ryan Flournoy",
@@ -7959,22 +7975,6 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 670
-            },
-            {
-                "player_id": "2306",
-                "espn_id": 2969939,
-                "name": "Jameis Winston",
-                "position": "QB",
-                "team": "NYG",
-                "age": 32,
-                "birth_date": "1994-01-06",
-                "college": "Florida State",
-                "height": "76",
-                "weight": "231",
-                "years_exp": 11,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 468
             },
             {
                 "player_id": "6783",
@@ -11700,6 +11700,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 14,
+        "created": "Dec 10, 2026 • 10:02 AM PT",
+        "transaction_id": "1436814261421633536",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "IconicJH"
+        ],
+        "added": [
+            {
+                "name": "Kedon Slovis",
+                "position": "QB",
+                "team": "ARI"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Jameis Winston",
+                "position": "QB",
+                "team": "NYG"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 14,
