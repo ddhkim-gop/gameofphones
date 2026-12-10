@@ -5717,6 +5717,16 @@
   "published": "2026-12-06T23:41:37Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/f2f6389f-ec12-4921-8e1c-39d0747b14df/f2f6389f-ec12-4921-8e1c-39d0747b14df.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50709049/james-cook-td-gives-bills-first-lead-game": {
+  "espn_game": "401873105",
+  "game_id": "401873105",
+  "game_time": "Q4 11:27",
+  "play_key": "401873105:4018731053322",
+  "played_at": "2026-12-06T23:55:07Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/0f03485297e741d393435197a414e4341199/0f03485297e741d393435197a414e4341199.jpg",
+  "published": "2026-12-07T00:12:23Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/0f034852-97e7-41d3-9343-5197a414e434/0f034852-97e7-41d3-9343-5197a414e434.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50709111/cardinals-secure-comeback-win-joe-milton-second-int": {
   "espn_game": "401873104",
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/7b40c9a5e1bf4e338cd31ec1250e41e91170/7b40c9a5e1bf4e338cd31ec1250e41e91170.jpg",
@@ -5882,6 +5892,18 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/723a7666228e46e9bdbe9939d5122b791301/723a7666228e46e9bdbe9939d5122b791301.jpg",
   "published": "2026-12-08T02:32:21Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1208/723a7666-228e-46e9-bdbe-9939d5122b79/723a7666-228e-46e9-bdbe-9939d5122b79.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50735554/could-daniels-aiyuk-field-together-week": {
+  "espn_game": "401873113",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Commanders_IA/dm_261209_Commanders_IA.jpg",
+  "published": "2026-12-09T22:45:20Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_Commanders_IA/dm_261209_Commanders_IA.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50737023/inside-joe-burrow-mindset-ahead-showdown-chiefs": {
+  "espn_game": "401873119",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.jpg",
+  "published": "2026-12-10T01:45:21Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.mp4"
  },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
@@ -6710,6 +6732,11 @@
   "published": "2026-12-02T20:23:49Z",
   "youtube": "5YsPmf3Ggyw"
  },
+ "https://www.youtube.com/shorts/5_wmZKbPSYQ": {
+  "poster": "https://i.ytimg.com/vi/5_wmZKbPSYQ/hqdefault.jpg",
+  "published": "2026-12-09T22:00:08Z",
+  "youtube": "5_wmZKbPSYQ"
+ },
  "https://www.youtube.com/shorts/5eCmQ8imvfw": {
   "poster": "https://i.ytimg.com/vi/5eCmQ8imvfw/hqdefault.jpg",
   "published": "2026-11-08T21:54:48Z",
@@ -7085,6 +7112,11 @@
   "poster": "https://i.ytimg.com/vi/8JI86NiZqIw/hqdefault.jpg",
   "published": "2026-12-03T00:15:08Z",
   "youtube": "8JI86NiZqIw"
+ },
+ "https://www.youtube.com/shorts/8KCCFhCLj30": {
+  "poster": "https://i.ytimg.com/vi/8KCCFhCLj30/hqdefault.jpg",
+  "published": "2026-12-09T18:55:37Z",
+  "youtube": "8KCCFhCLj30"
  },
  "https://www.youtube.com/shorts/8P5yubNkPe0": {
   "poster": "https://i.ytimg.com/vi/8P5yubNkPe0/hqdefault.jpg",
@@ -9231,6 +9263,11 @@
   "published": "2026-12-06T23:23:41Z",
   "youtube": "OXTUQa1KEhE"
  },
+ "https://www.youtube.com/shorts/OZay_D9UKWs": {
+  "poster": "https://i.ytimg.com/vi/OZay_D9UKWs/hqdefault.jpg",
+  "published": "2026-12-10T00:01:22Z",
+  "youtube": "OZay_D9UKWs"
+ },
  "https://www.youtube.com/shorts/ObL8IZ2G-iI": {
   "poster": "https://i.ytimg.com/vi/ObL8IZ2G-iI/hqdefault.jpg",
   "published": "2026-10-14T21:52:44Z",
@@ -9505,6 +9542,11 @@
   "poster": "https://i.ytimg.com/vi/QwWzt8LN_II/hqdefault.jpg",
   "published": "2026-11-29T17:39:36Z",
   "youtube": "QwWzt8LN_II"
+ },
+ "https://www.youtube.com/shorts/QxR7LKEcDNg": {
+  "poster": "https://i.ytimg.com/vi/QxR7LKEcDNg/hqdefault.jpg",
+  "published": "2026-12-09T17:00:32Z",
+  "youtube": "QxR7LKEcDNg"
  },
  "https://www.youtube.com/shorts/QytUjGv4KqQ": {
   "game_id": "401872993",
@@ -9864,6 +9906,11 @@
   "published": "2026-11-08T20:04:05Z",
   "youtube": "TKia-SAx5aI"
  },
+ "https://www.youtube.com/shorts/TSqxb6U64b0": {
+  "poster": "https://i.ytimg.com/vi/TSqxb6U64b0/hqdefault.jpg",
+  "published": "2026-12-10T02:01:20Z",
+  "youtube": "TSqxb6U64b0"
+ },
  "https://www.youtube.com/shorts/TUnnli6WNLA": {
   "poster": "https://i.ytimg.com/vi/TUnnli6WNLA/hqdefault.jpg",
   "published": "2026-11-29T21:45:59Z",
@@ -10002,6 +10049,11 @@
   "poster": "https://i.ytimg.com/vi/UI0KcWmDV0A/hqdefault.jpg",
   "published": "2026-11-07T21:02:22Z",
   "youtube": "UI0KcWmDV0A"
+ },
+ "https://www.youtube.com/shorts/UItZPCQ804k": {
+  "poster": "https://i.ytimg.com/vi/UItZPCQ804k/hqdefault.jpg",
+  "published": "2026-12-09T22:06:31Z",
+  "youtube": "UItZPCQ804k"
  },
  "https://www.youtube.com/shorts/UJngPK-2Mv0": {
   "poster": "https://i.ytimg.com/vi/UJngPK-2Mv0/hqdefault.jpg",
@@ -10851,6 +10903,11 @@
   "published": "2026-10-28T22:23:23Z",
   "youtube": "aNzF5tcKxy8"
  },
+ "https://www.youtube.com/shorts/aOb8IQP-shU": {
+  "poster": "https://i.ytimg.com/vi/aOb8IQP-shU/hqdefault.jpg",
+  "published": "2026-12-09T16:00:05Z",
+  "youtube": "aOb8IQP-shU"
+ },
  "https://www.youtube.com/shorts/aTp_SdDWSkw": {
   "poster": "https://i.ytimg.com/vi/aTp_SdDWSkw/hqdefault.jpg",
   "published": "2026-11-15T16:59:11Z",
@@ -11085,6 +11142,11 @@
   "poster": "https://i.ytimg.com/vi/cKw584gM4Vo/hqdefault.jpg",
   "published": "2026-12-03T00:30:12Z",
   "youtube": "cKw584gM4Vo"
+ },
+ "https://www.youtube.com/shorts/cN7zkxHq9I0": {
+  "poster": "https://i.ytimg.com/vi/cN7zkxHq9I0/hqdefault.jpg",
+  "published": "2026-12-09T18:56:22Z",
+  "youtube": "cN7zkxHq9I0"
  },
  "https://www.youtube.com/shorts/cNmI4rdspJ0": {
   "game_id": "401873063",
@@ -12806,6 +12868,11 @@
   "published": "2026-10-31T16:15:27Z",
   "youtube": "phRD7LPk6hw"
  },
+ "https://www.youtube.com/shorts/plYZ-R57KNA": {
+  "poster": "https://i.ytimg.com/vi/plYZ-R57KNA/hqdefault.jpg",
+  "published": "2026-12-09T22:30:09Z",
+  "youtube": "plYZ-R57KNA"
+ },
  "https://www.youtube.com/shorts/pmvGlg_7_2w": {
   "poster": "https://i.ytimg.com/vi/pmvGlg_7_2w/hqdefault.jpg",
   "published": "2026-10-04T22:02:55Z",
@@ -13723,6 +13790,11 @@
   "poster": "https://i.ytimg.com/vi/wMijBsDHpAM/hqdefault.jpg",
   "published": "2026-11-02T00:14:21Z",
   "youtube": "wMijBsDHpAM"
+ },
+ "https://www.youtube.com/shorts/wUxeHF4uKIs": {
+  "poster": "https://i.ytimg.com/vi/wUxeHF4uKIs/hqdefault.jpg",
+  "published": "2026-12-09T14:00:14Z",
+  "youtube": "wUxeHF4uKIs"
  },
  "https://www.youtube.com/shorts/wWWjJVI7ZwQ": {
   "game_id": "401873031",

@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -42,25 +42,23 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/02cd6c1d-4a65-49db-8f8c-99d95c110c83/02cd6c1d-4a65-49db-8f8c-99d95c110c83.mp4"
     },
     {
-      "url": "https://x.com/BuffaloBills/status/2129726791170297889",
+      "url": "https://www.espn.com/video/clip/_/id/50709049/james-cook-td-gives-bills-first-lead-game",
       "player": "James Cook III",
       "meta": "RB \u00b7 BUF",
-      "date": "2026-12-06",
-      "author": "BuffaloBills",
-      "text": "Chef gives us the lead!!\n\n\ud83d\udcfa: CBS",
+      "date": "2026-12-07",
+      "author": "ESPN",
+      "text": "James Cook's TD gives Bills first lead of the game",
       "verified": true,
-      "faves": 756,
-      "secs": 19,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873105",
       "game_id": "401873105",
       "game_time": "Q4 11:27",
       "play_key": "401873105:4018731053322",
       "played_at": "2026-12-06T23:55:07Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129726531266027520/img/-5As4GpqacjG5nQV.jpg",
-      "published": "2026-12-06T23:56:50Z",
-      "video": "https://video.twimg.com/amplify_video/2129726531266027520/vid/avc1/1920x1080/F4yzbZ9VFimn4R0z.mp4",
-      "author_name": "Buffalo Bills",
-      "avatar": "",
-      "author_verified": true
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/0f03485297e741d393435197a414e4341199/0f03485297e741d393435197a414e4341199.jpg",
+      "published": "2026-12-07T00:12:23Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/0f034852-97e7-41d3-9343-5197a414e434/0f034852-97e7-41d3-9343-5197a414e434.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2129724978513981721",
@@ -185,6 +183,27 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/eb67ff40-f832-4211-8529-f8e56b79a94f/eb67ff40-f832-4211-8529-f8e56b79a94f.mp4"
     },
     {
+      "url": "https://www.youtube.com/shorts/0NLQa6VDE-Y",
+      "player": "Andy Dalton",
+      "meta": "QB \u00b7 ATL",
+      "date": "2026-12-06",
+      "author": "AtlantaFalcons",
+      "text": "Andy Dalton to Drake London for the TOUCHDOWN \ud83d\udd25 CBS | NFL+ #nfl #atlantafalcons",
+      "verified": true,
+      "faves": 253,
+      "secs": 13,
+      "game_id": "401873098",
+      "game_time": "Q4 6:52",
+      "play_key": "401873098:4018730983627",
+      "played_at": "2026-12-06T20:41:06Z",
+      "poster": "https://i.ytimg.com/vi/0NLQa6VDE-Y/hqdefault.jpg",
+      "published": "2026-12-06T20:49:11Z",
+      "youtube": "0NLQa6VDE-Y",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50706616/spencer-rattler-finds-devaughn-vele-end-zone-saints-td",
       "player": "Devaughn Vele",
       "meta": "WR \u00b7 NO",
@@ -261,6 +280,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/ed99f078-72b8-4e25-a9ac-bbcef5258cac/ed99f078-72b8-4e25-a9ac-bbcef5258cac.jpg",
       "published": "2026-12-04T01:51:17Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/ed99f078-72b8-4e25-a9ac-bbcef5258cac/ed99f078-72b8-4e25-a9ac-bbcef5258cac.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50735554/could-daniels-aiyuk-field-together-week",
+      "player": "Brandon Aiyuk",
+      "meta": "WR \u00b7 WAS",
+      "date": "2026-12-09",
+      "author": "ESPN",
+      "text": "Could Daniels and Aiyuk be on the field together this week?. John Keim discusses the possibility both Jayden Daniels and Brandon Aiyuk will be on the field in Week 14.",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873113",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Commanders_IA/dm_261209_Commanders_IA.jpg",
+      "published": "2026-12-09T22:45:20Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_Commanders_IA/dm_261209_Commanders_IA.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50705981/justin-herbert-throws-second-pick-vs-bucs",
