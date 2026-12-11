@@ -1,6 +1,6 @@
 {
   "team": "ganathan",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -280,6 +280,21 @@
       "author_name": "Los Angeles Rams",
       "avatar": "https://pbs.twimg.com/profile_images/2127291714780184576/S3ylJHhO_normal.jpg",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50742317/what-louis-riddick-takes-away-josh-allen-recent-comments",
+      "player": "Josh Allen",
+      "meta": "QB \u00b7 BUF",
+      "date": "2026-12-10",
+      "author": "ESPN",
+      "text": "What Louis Riddick takes away from Josh Allen's recent comments",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873122",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_104245580_3784564650/ss_20261210_104245580_3784564650.jpg",
+      "published": "2026-12-10T15:42:44Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/ss_20261210_104245580_3784564/ss_20261210_104245580_3784564.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50711281/dk-metcalf-comes-acrobatic-catch",
