@@ -1,6 +1,6 @@
 {
   "team": "IconicJH",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -82,7 +82,7 @@
       "published": "2026-12-06T22:11:19Z",
       "video": "https://video.twimg.com/amplify_video/2129700163132248064/vid/avc1/1920x1080/FieDoG9ikN2MmppW.mp4",
       "author_name": "New England Patriots",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2130376679306461184/EVlKAkGt_normal.jpg",
       "author_verified": true
     },
     {
@@ -265,25 +265,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/7c50758d-f000-4cf9-a3a7-4f3186ac4a1e/7c50758d-f000-4cf9-a3a7-4f3186ac4a1e.jpg",
       "published": "2026-12-06T19:46:49Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/7c50758d-f000-4cf9-a3a7-4f3186ac4a1e/7c50758d-f000-4cf9-a3a7-4f3186ac4a1e.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50704920/jameis-winston-keeps-a-giants-td",
-      "player": "Jameis Winston",
-      "meta": "QB \u00b7 NYG",
-      "date": "2026-12-06",
-      "author": "ESPN",
-      "text": "Jameis Winston keeps it himself for a Giants TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873095",
-      "game_id": "401873095",
-      "game_time": "Q1 4:39",
-      "play_key": "401873095:401873095822",
-      "played_at": "2026-12-06T18:32:25Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/ebaa5243-c5ba-4df1-a0aa-a7ecc7913288/ebaa5243-c5ba-4df1-a0aa-a7ecc7913288.jpg",
-      "published": "2026-12-06T19:12:48Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/ebaa5243-c5ba-4df1-a0aa-a7ecc7913288/ebaa5243-c5ba-4df1-a0aa-a7ecc7913288.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2129638185122865402",

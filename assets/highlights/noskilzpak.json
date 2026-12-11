@@ -1,8 +1,29 @@
 {
   "team": "NoSkilzPak",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/Patriots/status/2131209349628678550",
+      "player": "Romeo Doubs",
+      "meta": "WR \u00b7 NE",
+      "date": "2026-12-11",
+      "author": "Patriots",
+      "text": "Romeo with a gain of 21!\n\n\ud83d\udcfa Prime",
+      "verified": true,
+      "faves": 423,
+      "secs": 10,
+      "game_id": "401873109",
+      "game_time": "Q2 3:41",
+      "play_key": "401873109:4018731091366",
+      "played_at": "2026-12-11T02:07:02Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131209088935792640/img/HO3gMtttTK0LuNNR.jpg",
+      "published": "2026-12-11T02:07:59Z",
+      "video": "https://video.twimg.com/amplify_video/2131209088935792640/vid/avc1/1920x1080/dbvRnhtj-ySJ9Dw-.mp4",
+      "author_name": "New England Patriots",
+      "avatar": "https://pbs.twimg.com/profile_images/2130376679306461184/EVlKAkGt_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://x.com/NFL/status/2130111019871883696",
       "player": "Rashid Shaheed",

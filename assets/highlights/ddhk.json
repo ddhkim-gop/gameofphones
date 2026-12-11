@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -280,6 +280,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/ed99f078-72b8-4e25-a9ac-bbcef5258cac/ed99f078-72b8-4e25-a9ac-bbcef5258cac.jpg",
       "published": "2026-12-04T01:51:17Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/ed99f078-72b8-4e25-a9ac-bbcef5258cac/ed99f078-72b8-4e25-a9ac-bbcef5258cac.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50746468/jets-excited-wrs-healthy-again",
+      "player": "Garrett Wilson",
+      "meta": "WR \u00b7 NYJ",
+      "date": "2026-12-11",
+      "author": "ESPN",
+      "text": "Jets excited to have WRs healthy again. Rich Cimini explains why it's a big deal for Garrett Wilson, Adonai Mitchell and Omar Cooper Jr. to be on the field together in Week 14.",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873112",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/dm_261210_jets_ia/dm_261210_jets_ia.jpg",
+      "published": "2026-12-11T00:27:00Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/dm_261210_jets_ia/dm_261210_jets_ia.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50735554/could-daniels-aiyuk-field-together-week",
