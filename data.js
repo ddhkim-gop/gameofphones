@@ -5910,7 +5910,7 @@ window.__STATIC_DATA__ = {
                 "name": "Jacoby Brissett",
                 "position": "QB",
                 "team": "BAL",
-                "age": 33,
+                "age": 34,
                 "birth_date": "1992-12-11",
                 "college": "NC State",
                 "height": "76",
@@ -6045,7 +6045,7 @@ window.__STATIC_DATA__ = {
                 "weight": "200",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 77
             },
             {
@@ -6211,7 +6211,7 @@ window.__STATIC_DATA__ = {
                 "weight": "210",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 20
             },
             {
@@ -7647,7 +7647,7 @@ window.__STATIC_DATA__ = {
                 "weight": "264",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 471
             },
             {
@@ -7663,7 +7663,7 @@ window.__STATIC_DATA__ = {
                 "weight": "253",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 104
             },
             {
@@ -8929,7 +8929,7 @@ window.__STATIC_DATA__ = {
                 "weight": "190",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 195
             },
             {
@@ -10125,7 +10125,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 15
             },
             {
@@ -11065,7 +11065,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 36
             },
             {
