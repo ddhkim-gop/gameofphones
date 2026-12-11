@@ -12,7 +12,7 @@
     rm ~/Library/LaunchAgents/com.gameofphones.highlights-poller.plist
 
   IMPORTANT: edit the ProgramArguments path below if the repo is not at
-  ~/Desktop/Skyler/personal/fantasy football/gameofphones.
+  ~/Desktop/Skyler/projects/fantasy football/gameofphones.
 -->
 <plist version="1.0">
 <dict>
@@ -22,7 +22,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/Users/david/Desktop/Skyler/personal/fantasy football/gameofphones/scripts/run_poller.sh</string>
+    <string>/Users/ddhk/Skyler/projects/fantasy football/gameofphones/scripts/run_poller.sh</string>
   </array>
 
   <key>EnvironmentVariables</key>
@@ -38,9 +38,9 @@
   <false/>
 
   <key>StandardOutPath</key>
-  <string>/Users/david/Library/Logs/fantasy-football/highlights-poller.log</string>
+  <string>/Users/ddhk/Library/Logs/fantasy-football/highlights-poller.log</string>
   <key>StandardErrorPath</key>
-  <string>/Users/david/Library/Logs/fantasy-football/highlights-poller.log</string>
+  <string>/Users/ddhk/Library/Logs/fantasy-football/highlights-poller.log</string>
 
   <key>ProcessType</key>
   <string>Background</string>

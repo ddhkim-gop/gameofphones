@@ -9,7 +9,7 @@
         "http.server",
         "3000"
       ],
-      "cwd": "/Users/david/Desktop/Skyler/personal/fantasy football/gameofphones",
+      "cwd": "/Users/david/Desktop/Skyler/projects/fantasy football/gameofphones",
       "port": 3000
     }
   ]

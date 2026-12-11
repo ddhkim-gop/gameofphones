@@ -21,7 +21,7 @@
          from the Desktop when launchd runs it, but not a child of bash. -->
     <string>/bin/bash</string>
     <string>-c</string>
-    <string>exec /usr/bin/python3 "/Users/david/Desktop/Skyler/projects/fantasy football/gameofphones/scripts/gameday.py"</string>
+    <string>exec /usr/bin/python3 "/Users/ddhk/Skyler/projects/fantasy football/gameofphones/scripts/gameday.py"</string>
   </array>
   <key>StartInterval</key><integer>1800</integer>
   <key>RunAtLoad</key><false/>
@@ -34,8 +34,8 @@
   <key>LowPriorityIO</key><true/>
   <key>Nice</key><integer>10</integer>
   <key>StandardOutPath</key>
-  <string>/Users/david/Library/Logs/fantasy-football/gameday.out.log</string>
+  <string>/Users/ddhk/Library/Logs/fantasy-football/gameday.out.log</string>
   <key>StandardErrorPath</key>
-  <string>/Users/david/Library/Logs/fantasy-football/gameday.out.log</string>
+  <string>/Users/ddhk/Library/Logs/fantasy-football/gameday.out.log</string>
 </dict>
 </plist>

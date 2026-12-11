@@ -48,7 +48,7 @@ script is deployed to `~/Library/Application Support/gameofphones/`. After editi
 `scripts/poll_sleeper_local.py` here, re-deploy or the change does nothing:
 
 ```bash
-cp "/Users/david/Desktop/Skyler/personal/fantasy football/gameofphones/scripts/poll_sleeper_local.py" "$HOME/Library/Application Support/gameofphones/poll_sleeper_local.py"
+cp "/Users/david/Desktop/Skyler/projects/fantasy football/gameofphones/scripts/poll_sleeper_local.py" "$HOME/Library/Application Support/gameofphones/poll_sleeper_local.py"
 ```
 
 Then restart it:
