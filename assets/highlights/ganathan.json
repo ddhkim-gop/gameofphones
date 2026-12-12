@@ -1,6 +1,6 @@
 {
   "team": "ganathan",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -240,46 +240,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/a7c8f3c307b846bdbd29d9e6eb8af852820/a7c8f3c307b846bdbd29d9e6eb8af852820.jpg",
       "published": "2026-12-06T18:34:10Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/a7c8f3c3-07b8-46bd-bd29-d9e6eb8af852/a7c8f3c3-07b8-46bd-bd29-d9e6eb8af852.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50680441/matthew-stafford-fires-max-klare-rams-td",
-      "player": "Max Klare & Matthew Stafford",
-      "meta": "TE \u00b7 LAR",
-      "date": "2026-12-04",
-      "author": "ESPN",
-      "text": "Matthew Stafford fires to Max Klare for a Rams TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873096",
-      "game_id": "401873096",
-      "game_time": "Q2 8:36",
-      "play_key": "401873096:4018730961346",
-      "played_at": "2026-12-04T02:08:53Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/000857e7c7084739af3b28a6ef49662c1411/000857e7c7084739af3b28a6ef49662c1411.jpg",
-      "published": "2026-12-04T02:20:38Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/000857e7-c708-4739-af3b-28a6ef49662c/000857e7-c708-4739-af3b-28a6ef49662c.mp4"
-    },
-    {
-      "url": "https://x.com/RamsNFL/status/2128661945595425220",
-      "player": "Matthew Stafford",
-      "meta": "QB \u00b7 LAR",
-      "date": "2026-12-04",
-      "author": "RamsNFL",
-      "text": "Special pregame moment for Matthew and the family. \ud83e\udd70",
-      "verified": true,
-      "faves": 120,
-      "secs": 28,
-      "game_id": "401873096",
-      "game_time": "Q1 11:51",
-      "play_key": "401873096:401873096267",
-      "played_at": "2026-12-04T01:24:53Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128661729978785792/img/1EY0gLSzUxNi3fpw.jpg",
-      "published": "2026-12-04T01:25:31Z",
-      "video": "https://video.twimg.com/amplify_video/2128661729978785792/vid/avc1/1080x1350/OhfJ-4ga3lmGjfb1.mp4",
-      "author_name": "Los Angeles Rams",
-      "avatar": "https://pbs.twimg.com/profile_images/2127291714780184576/S3ylJHhO_normal.jpg",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50742317/what-louis-riddick-takes-away-josh-allen-recent-comments",
