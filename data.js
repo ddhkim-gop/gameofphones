@@ -5216,7 +5216,7 @@ window.__STATIC_DATA__ = {
                 "name": "Devaughn Vele",
                 "position": "WR",
                 "team": "NO",
-                "age": 28,
+                "age": 29,
                 "birth_date": "1997-12-12",
                 "college": "Utah",
                 "height": "77",
@@ -5296,7 +5296,7 @@ window.__STATIC_DATA__ = {
                 "name": "Luther Burden III",
                 "position": "WR",
                 "team": "CHI",
-                "age": 22,
+                "age": 23,
                 "birth_date": "2003-12-12",
                 "college": "Missouri",
                 "height": "72",
@@ -6013,7 +6013,7 @@ window.__STATIC_DATA__ = {
                 "weight": "256",
                 "years_exp": 8,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 94
             },
             {
@@ -6195,7 +6195,7 @@ window.__STATIC_DATA__ = {
                 "weight": "226",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 161
             },
             {
@@ -6733,6 +6733,22 @@ window.__STATIC_DATA__ = {
                 "search_rank": 190
             },
             {
+                "player_id": "11643",
+                "espn_id": null,
+                "name": "Jaylen Wright",
+                "position": "RB",
+                "team": "MIA",
+                "age": 23,
+                "birth_date": "2003-04-01",
+                "college": "Tennessee",
+                "height": "70",
+                "weight": "205",
+                "years_exp": 2,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 174
+            },
+            {
                 "player_id": "1166",
                 "espn_id": 14880,
                 "name": "Kirk Cousins",
@@ -6761,7 +6777,7 @@ window.__STATIC_DATA__ = {
                 "weight": "225",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Doubtful",
                 "search_rank": 385
             },
             {
@@ -6795,22 +6811,6 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 61
-            },
-            {
-                "player_id": "12670",
-                "espn_id": null,
-                "name": "KeAndre Lambert-Smith",
-                "position": "WR",
-                "team": "LAC",
-                "age": 25,
-                "birth_date": "2001-10-16",
-                "college": "Auburn",
-                "height": "73",
-                "weight": "182",
-                "years_exp": 1,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 649
             },
             {
                 "player_id": "13324",
@@ -6918,7 +6918,7 @@ window.__STATIC_DATA__ = {
                 "birth_date": "1996-07-24",
                 "college": "Oklahoma",
                 "height": "73",
-                "weight": "220",
+                "weight": "224",
                 "years_exp": 9,
                 "status": "Active",
                 "injury_status": null,
@@ -7065,7 +7065,7 @@ window.__STATIC_DATA__ = {
                 "weight": "170",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 33
             },
             {
@@ -7295,7 +7295,7 @@ window.__STATIC_DATA__ = {
                 "weight": "221",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 45
             },
             {
@@ -7647,7 +7647,7 @@ window.__STATIC_DATA__ = {
                 "weight": "264",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 471
             },
             {
@@ -7829,7 +7829,7 @@ window.__STATIC_DATA__ = {
                 "weight": "200",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 27
             },
             {
@@ -7989,7 +7989,7 @@ window.__STATIC_DATA__ = {
                 "weight": "195",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 160
             },
             {
@@ -8037,7 +8037,7 @@ window.__STATIC_DATA__ = {
                 "weight": "184",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 508
             },
             {
@@ -8149,7 +8149,7 @@ window.__STATIC_DATA__ = {
                 "weight": "203",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 164
             },
             {
@@ -8491,7 +8491,7 @@ window.__STATIC_DATA__ = {
                 "weight": "180",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 185
             },
             {
@@ -8801,7 +8801,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": "Doubtful",
+                "injury_status": "Out",
                 "search_rank": 141
             },
             {
@@ -9869,7 +9869,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 37
             },
             {
@@ -9964,8 +9964,8 @@ window.__STATIC_DATA__ = {
                 "height": "73",
                 "weight": "230",
                 "years_exp": 0,
-                "status": "Active",
-                "injury_status": "Questionable",
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 466
             },
             {
@@ -9997,7 +9997,7 @@ window.__STATIC_DATA__ = {
                 "weight": "190",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 111
             },
             {
@@ -10531,7 +10531,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 153
             },
             {
@@ -10691,7 +10691,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 64
             },
             {
@@ -10825,7 +10825,7 @@ window.__STATIC_DATA__ = {
                 "weight": "191",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 118
             },
             {
@@ -10857,7 +10857,7 @@ window.__STATIC_DATA__ = {
                 "weight": "241",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 63
             },
             {
@@ -11145,7 +11145,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 403
             },
             {
@@ -11177,7 +11177,7 @@ window.__STATIC_DATA__ = {
                 "weight": "193",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Doubtful",
                 "search_rank": 203
             },
             {
@@ -11209,7 +11209,7 @@ window.__STATIC_DATA__ = {
                 "weight": "207",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 13
             },
             {
@@ -11700,6 +11700,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 14,
+        "created": "Dec 11, 2026 • 8:31 AM PT",
+        "transaction_id": "1437153901068435456",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "jonsung"
+        ],
+        "added": [
+            {
+                "name": "Jaylen Wright",
+                "position": "RB",
+                "team": "MIA"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "KeAndre Lambert-Smith",
+                "position": "WR",
+                "team": "LAC"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 14,
