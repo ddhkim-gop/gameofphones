@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -231,27 +231,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/c49b9850-6859-4818-957a-137a942864a5/c49b9850-6859-4818-957a-137a942864a5.mp4"
     },
     {
-      "url": "https://x.com/Chiefs/status/2128696529322139856",
-      "player": "Travis Kelce",
-      "meta": "TE \u00b7 KC",
-      "date": "2026-12-04",
-      "author": "Chiefs",
-      "text": "KELCE PLUS 2\u203c\ufe0f",
-      "verified": true,
-      "faves": 2858,
-      "secs": 34,
-      "game_id": "401873096",
-      "game_time": "Q4 12:14",
-      "play_key": "401873096:4018730963401",
-      "played_at": "2026-12-04T03:36:12Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128695611138465792/img/BxbFMfXdBBfKaQUn.jpg",
-      "published": "2026-12-04T03:42:56Z",
-      "video": "https://video.twimg.com/amplify_video/2128695611138465792/vid/avc1/1920x1080/fTeXRb_VZXYIiToX.mp4",
-      "author_name": "Kansas City Chiefs",
-      "avatar": "https://pbs.twimg.com/profile_images/2007106813859184640/FWg8XWsT_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50710430/shedeur-sanders-shines-win",
       "player": "Shedeur Sanders",
       "meta": "QB \u00b7 CLE",
@@ -282,21 +261,6 @@
       "author_name": "Cleveland Browns",
       "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50681349/walker-iii-leaps-td-kelce-gets-2-point-conversion-delight-t-swift",
-      "player": "Travis Kelce",
-      "meta": "TE \u00b7 KC",
-      "date": "2026-12-04",
-      "author": "ESPN",
-      "text": "Walker III leaps in for TD and Kelce gets 2-point conversion to delight of T-Swift",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873096",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.jpg",
-      "published": "2026-12-04T03:50:33Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.mp4"
     }
   ]
 }
