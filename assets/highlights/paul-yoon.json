@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Chiefs/status/2132207741854773489",
+      "player": "Cyrus Allen",
+      "meta": "WR \u00b7 KC",
+      "date": "2026-12-13",
+      "author": "Chiefs",
+      "text": "13 GETS IN ON THE 13TH\u203c\ufe0f\n\n@PatrickMahomes + #ProBowlVote \n@cyrusallen_ + #ProBowlVote",
+      "verified": true,
+      "faves": 1777,
+      "secs": 39,
+      "game_id": "401873119",
+      "game_time": "Q3 0:14",
+      "play_key": "401873119:4018731193100",
+      "played_at": "2026-12-13T20:13:07Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132207467345899520/img/7o6rstiUSB_VtbFk.jpg",
+      "published": "2026-12-13T20:15:14Z",
+      "video": "https://video.twimg.com/amplify_video/2132207467345899520/vid/avc1/1920x1080/F75K1eG-tJzCSS6w.mp4",
+      "author_name": "Kansas City Chiefs",
+      "avatar": "https://pbs.twimg.com/profile_images/2007106813859184640/FWg8XWsT_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.youtube.com/shorts/ebu3g-f4EiQ",
       "player": "Andy Borregales",
       "meta": "K \u00b7 NE",
