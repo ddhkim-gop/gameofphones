@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2132222966876573934",
+      "player": "Ladd McConkey",
+      "meta": "WR \u00b7 LAC",
+      "date": "2026-12-13",
+      "author": "NFL",
+      "text": "Justin Herbert with a strike to Ladd McConkey for the TD!\n\nLACvsLV on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 765,
+      "secs": 8,
+      "game_id": "401873118",
+      "game_time": "Q1 8:45",
+      "play_key": "401873118:401873118336",
+      "played_at": "2026-12-13T21:14:20Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132222732406530049/img/8ERgbp_dsJswVjn_.jpg",
+      "published": "2026-12-13T21:15:44Z",
+      "video": "https://video.twimg.com/amplify_video/2132222732406530049/vid/avc1/1920x1080/V9WRCUbfKefWPfCS.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2132208800774115616",
       "player": "Chris Olave",
       "meta": "WR \u00b7 NO",
@@ -278,6 +299,21 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50772003/chase-brown-rushes-put-bengals-ahead",
+      "player": "Ja'Marr Chase & Joe Burrow",
+      "meta": "QB \u00b7 CIN",
+      "date": "2026-12-13",
+      "author": "ESPN",
+      "text": "Chase Brown rushes in to put Bengals ahead",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873119",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.jpg",
+      "published": "2026-12-13T20:32:26Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50737023/inside-joe-burrow-mindset-ahead-showdown-chiefs",
