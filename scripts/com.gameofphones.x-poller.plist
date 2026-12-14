@@ -18,7 +18,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>/usr/bin/python3</string>
-    <string>/Users/ddhk/Skyler/projects/fantasy football/gameofphones/scripts/x_poll.py</string>
+    <string>/Users/ddhk/Skyler/projects/games/fantasy football/gameofphones/scripts/x_poll.py</string>
   </array>
   <key>StartInterval</key><integer>90</integer>
   <key>RunAtLoad</key><false/>

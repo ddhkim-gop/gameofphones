@@ -16,7 +16,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/Users/ddhk/Skyler/projects/fantasy football/gameofphones/scripts/run_daily_scan.sh</string>
+    <string>/Users/ddhk/Skyler/projects/games/fantasy football/gameofphones/scripts/run_daily_scan.sh</string>
   </array>
   <key>StartCalendarInterval</key>
   <dict>
