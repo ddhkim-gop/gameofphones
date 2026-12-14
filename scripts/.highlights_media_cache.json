@@ -6437,6 +6437,46 @@
   "published": "2026-12-14T00:18:38Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/51f1f09c-ffa1-49b6-bc2f-2e95104411d8/51f1f09c-ffa1-49b6-bc2f-2e95104411d8.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50776596/james-cook-iii-dives-end-zone-bills-td": {
+  "espn_game": "401873122",
+  "game_id": "401873122",
+  "game_time": "Q1 10:17",
+  "play_key": "401873122:401873122397",
+  "played_at": "2026-12-14T01:38:38Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/1279e61ccaf249f0879c7d41d3dcface1291/1279e61ccaf249f0879c7d41d3dcface1291.jpg",
+  "published": "2026-12-14T02:09:20Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/1279e61c-caf2-49f0-879c-7d41d3dcface/1279e61c-caf2-49f0-879c-7d41d3dcface.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50776901/matthew-golden-speeds-end-zone-untouched-packers-td": {
+  "espn_game": "401873122",
+  "game_id": "401873122",
+  "game_time": "Q2 2:49",
+  "play_key": "401873122:4018731221869",
+  "played_at": "2026-12-14T02:44:44Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/5accfa6a586444a5b4bde2506b8c8b3a1316/5accfa6a586444a5b4bde2506b8c8b3a1316.jpg",
+  "published": "2026-12-14T02:54:21Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50777001/josh-allen-finds-khalil-shakir-bills-td-half": {
+  "espn_game": "401873122",
+  "game_id": "401873122",
+  "game_time": "Q2 0:08",
+  "play_key": "401873122:4018731222230",
+  "played_at": "2026-12-14T02:58:43Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/f780a470a3d74b3d9887c2e826cb41a01341/f780a470a3d74b3d9887c2e826cb41a01341.jpg",
+  "published": "2026-12-14T03:07:08Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/f780a470-a3d7-4b3d-9887-c2e826cb41a0/f780a470-a3d7-4b3d-9887-c2e826cb41a0.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50777480/james-cook-iii-scampers-end-zone-pull-bills-closer": {
+  "espn_game": "401873122",
+  "game_id": "401873122",
+  "game_time": "Q3 1:25",
+  "play_key": "401873122:4018731223126",
+  "played_at": "2026-12-14T03:47:20Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e.jpg",
+  "published": "2026-12-14T04:44:00Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
@@ -16620,6 +16660,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132317929882505216/img/C3K_NuCgnHrsJGEi.jpg",
   "published": "2026-12-14T03:35:58Z",
   "video": "https://video.twimg.com/amplify_video/2132317929882505216/vid/avc1/1920x1080/siPaWisbeRwb56uM.mp4"
+ },
+ "https://x.com/BuffaloBills/status/2132334677239136604": {
+  "game_id": "401873122",
+  "game_time": "Q4 0:21",
+  "play_key": "401873122:4018731224240",
+  "played_at": "2026-12-14T04:35:26Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132334480346034177/img/UAUu-GQ7WvmwMVG8.jpg",
+  "published": "2026-12-14T04:39:38Z",
+  "video": "https://video.twimg.com/amplify_video/2132334480346034177/vid/avc1/1920x1080/NO8tEXDyLLXkQzq6.mp4"
  },
  "https://x.com/ChicagoBears/status/2104729252776058977": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2104729045699108864/img/UEz-7AeTcELD2Dr4.jpg",
