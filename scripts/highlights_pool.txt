@@ -727,14 +727,19 @@ https://www.espn.com/video/clip/_/id/50772003/chase-brown-rushes-put-bengals-ahe
 https://www.espn.com/video/clip/_/id/50772266/caleb-douglas-hangs-td-catch-collision-teammate
 https://www.espn.com/video/clip/_/id/50772297/patrick-mahomes-fires-strike-cyrus-allen-38-yard-td
 https://www.espn.com/video/clip/_/id/50772507/jayden-daniels-ties-score-commanders-td-pass-john-bates
+https://www.espn.com/video/clip/_/id/50773368/zach-charbonnet-td-puts-seahawks-board-early
 https://www.espn.com/video/clip/_/id/50773469/justin-herbert-finds-ladd-mcconkey-cap-eleven-play-drive-chargers-td
 https://www.espn.com/video/clip/_/id/50773637/quentin-johnston-breaks-tackle-turns-jets-70-yard-chargers-td
 https://www.espn.com/video/clip/_/id/50773896/justin-herbert-calls-own-number-extend-chargers-lead
 https://www.espn.com/video/clip/_/id/50773901/brock-purdy-finds-george-kittle-49ers-td
 https://www.espn.com/video/clip/_/id/50774024/purdy-zips-juszczyk-pad-49ers-lead
+https://www.espn.com/video/clip/_/id/50774253/cooper-kupp-hauls-tough-td-seattle
 https://www.espn.com/video/clip/_/id/50774549/kaelon-black-rumbles-end-zone-pad-49ers-lead
+https://www.espn.com/video/clip/_/id/50774579/jaxon-smith-njigba-hauls-cinematic-td-corner-end-zone
 https://www.espn.com/video/clip/_/id/50774589/justin-herbert-connects-oronde-gadsen-3rd-passing-td-game
 https://www.espn.com/video/clip/_/id/50775078/omarion-hampton-extends-lead-chargers
+https://www.espn.com/video/clip/_/id/50775159/jaxon-smith-njigba-ducks-defender-2nd-td
+https://www.espn.com/video/clip/_/id/50775303/jaxon-smith-njigba-takes-3rd-td-89-yards-house
 https://www.espn.com/video/clip/_/id/50775335/blake-corum-breaks-free-huge-rams-gain
 https://www.youtube.com/shorts/-150A9vaDV0
 https://www.youtube.com/shorts/-AoRnEMjgCw
@@ -827,6 +832,7 @@ https://www.youtube.com/shorts/CsIinH2cD-c
 https://www.youtube.com/shorts/D3WGIJl5YBI
 https://www.youtube.com/shorts/Dezci4cQ7P8
 https://www.youtube.com/shorts/Dp4DWfd1-Vo
+https://www.youtube.com/shorts/EBdIGXjtsbo
 https://www.youtube.com/shorts/EH0MtCZpPps
 https://www.youtube.com/shorts/ENyqDipoYG4
 https://www.youtube.com/shorts/EOCm-qiSgjA
@@ -1199,6 +1205,7 @@ https://www.youtube.com/shorts/xNeZT3nMIss
 https://www.youtube.com/shorts/xafut2NyiaY
 https://www.youtube.com/shorts/xizuDLcXZ5Q
 https://www.youtube.com/shorts/xkf98p-gBtQ
+https://www.youtube.com/shorts/xoddjyE4MX4
 https://www.youtube.com/shorts/xpzGwlUGGuY
 https://www.youtube.com/shorts/xwUccKganlc
 https://www.youtube.com/shorts/yQkAmQXjW8E
@@ -1272,6 +1279,9 @@ https://x.com/BuffaloBills/status/2129650663927730530
 https://x.com/BuffaloBills/status/2129692498473660756
 https://x.com/BuffaloBills/status/2129720564310794660
 https://x.com/BuffaloBills/status/2129726791170297889
+https://x.com/BuffaloBills/status/2132239606880072055
+https://x.com/BuffaloBills/status/2132276591325487405
+https://x.com/BuffaloBills/status/2132284501833437520
 https://x.com/ChiSportsTracks/status/2095307339750404405
 https://x.com/ChicagoBears/status/2132180417708970066
 https://x.com/Chiefs/status/2128693438606610793
@@ -1565,6 +1575,8 @@ https://x.com/NFL/status/2132263013009027236
 https://x.com/NFL/status/2132268104424263917
 https://x.com/NFL/status/2132275748463595597
 https://x.com/NFL/status/2132277454286754145
+https://x.com/NFL/status/2132288411004490068
+https://x.com/NFL/status/2132289485757173818
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1647,6 +1659,8 @@ https://x.com/NFLonFOX/status/2132231886131060815
 https://x.com/NFLonFOX/status/2132232787574878303
 https://x.com/NFLonFOX/status/2132247179314020812
 https://x.com/NFLonFOX/status/2132262775233863929
+https://x.com/NFLonFOX/status/2132272548276731935
+https://x.com/NFLonFOX/status/2132276515127865508
 https://x.com/Nate_Tice/status/2095691914121265331
 https://x.com/NotJustFootball/status/2095953794605645913
 https://x.com/OwenGregorian/status/2096200858102813005
@@ -1752,6 +1766,8 @@ https://x.com/newheightshow/status/2095920685457494043
 https://x.com/packers/status/2129662932526960774
 https://x.com/packers/status/2129667361925976471
 https://x.com/packers/status/2129672142274933074
+https://x.com/packers/status/2132259496944656585
+https://x.com/packers/status/2132297185957949458
 https://x.com/rannyxkmj/status/2097884866348216770
 https://x.com/steelers/status/2129761034143506608
 https://x.com/steelers/status/2129768593956937937

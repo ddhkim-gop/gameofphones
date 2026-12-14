@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/packers/status/2132297185957949458",
+      "player": "Josh Jacobs",
+      "meta": "RB \u00b7 GB",
+      "date": "2026-12-14",
+      "author": "packers",
+      "text": "TOUCHDOWN GREEN BAY\n\n#ProBowlVote | Josh Jacobs\n\n\ud83d\udcfa: NBC",
+      "verified": true,
+      "faves": 155,
+      "secs": 6,
+      "game_id": "401873122",
+      "game_time": "Q2 14:57",
+      "play_key": "401873122:4018731221044",
+      "played_at": "2026-12-14T02:09:31Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132297018701705216/img/N9QhNENl2dSjGztP.jpg",
+      "published": "2026-12-14T02:10:39Z",
+      "video": "https://video.twimg.com/amplify_video/2132297018701705216/vid/avc1/1920x1080/k9UdCyArPTyydMsR.mp4",
+      "author_name": "Green Bay Packers",
+      "avatar": "https://pbs.twimg.com/profile_images/2130342067716902912/qywBFiFN_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2132210048218902875",
       "player": "Zay Flowers",
       "meta": "WR \u00b7 BAL",

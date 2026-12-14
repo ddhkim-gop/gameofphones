@@ -75,7 +75,7 @@
   "verified": true
  },
  "BuffaloBills": {
-  "avatar": "",
+  "avatar": "https://pbs.twimg.com/profile_images/2125273361345310721/hqpmFwpy_normal.jpg",
   "name": "Buffalo Bills",
   "verified": true
  },
@@ -315,7 +315,7 @@
   "verified": true
  },
  "Seahawks": {
-  "avatar": "https://pbs.twimg.com/profile_images/2131087879531331585/ufW8DJGR_normal.jpg",
+  "avatar": "",
   "name": "Seattle Seahawks",
   "verified": true
  },
@@ -380,7 +380,7 @@
   "verified": true
  },
  "packers": {
-  "avatar": "https://pbs.twimg.com/profile_images/2110091159766802432/OF5urpIt_normal.jpg",
+  "avatar": "https://pbs.twimg.com/profile_images/2130342067716902912/qywBFiFN_normal.jpg",
   "name": "Green Bay Packers",
   "verified": true
  },
