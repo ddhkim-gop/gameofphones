@@ -6659,7 +6659,7 @@ window.__STATIC_DATA__ = {
                 "weight": "259",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 65
             },
             {
@@ -7439,7 +7439,7 @@ window.__STATIC_DATA__ = {
                 "weight": "223",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 20
             },
             {
@@ -8890,7 +8890,7 @@ window.__STATIC_DATA__ = {
                 "name": "Chimere Dike",
                 "position": "WR",
                 "team": "TEN",
-                "age": 24,
+                "age": 25,
                 "birth_date": "2001-12-14",
                 "college": "Florida",
                 "height": "73",
@@ -10275,7 +10275,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 98
             },
             {
@@ -10355,7 +10355,7 @@ window.__STATIC_DATA__ = {
                 "weight": "214",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 208
             },
             {
@@ -10444,7 +10444,7 @@ window.__STATIC_DATA__ = {
                 "name": "Omar Cooper Jr.",
                 "position": "WR",
                 "team": "NYJ",
-                "age": 22,
+                "age": 23,
                 "birth_date": "2003-12-14",
                 "college": "Indiana",
                 "height": "72",
@@ -10937,7 +10937,7 @@ window.__STATIC_DATA__ = {
                 "weight": "192",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 392
             },
             {
@@ -11010,7 +11010,7 @@ window.__STATIC_DATA__ = {
                 "name": "DK Metcalf",
                 "position": "WR",
                 "team": "PIT",
-                "age": 28,
+                "age": 29,
                 "birth_date": "1997-12-14",
                 "college": "Ole Miss",
                 "height": "76",
