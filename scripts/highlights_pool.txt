@@ -708,6 +708,7 @@ https://www.espn.com/video/clip/_/id/50771012/bo-nix-fires-strike-pat-bryant-bro
 https://www.espn.com/video/clip/_/id/50771013/spencer-rattler-runs-put-saints-board
 https://www.espn.com/video/clip/_/id/50771080/baker-mayfield-somehow-gets-pass-ted-hurst-iii-toe-tap-td
 https://www.espn.com/video/clip/_/id/50771088/amon-ra-st-brown-makes-td-catch-helmet
+https://www.espn.com/video/clip/_/id/50771148/kyle-monangai-pads-bears-lead-td-run
 https://www.espn.com/video/clip/_/id/50771215/chuba-hubbard-scores-2nd-td-1st-half
 https://www.espn.com/video/clip/_/id/50771220/anthony-richardson-sr-throws-41-yard-td-pass-quez-watkins
 https://www.espn.com/video/clip/_/id/50771252/drake-london-keeps-feet-bounds-falcons-td
@@ -724,10 +725,16 @@ https://www.espn.com/video/clip/_/id/50771731/tommy-tremble-takes-58-yards-house
 https://www.espn.com/video/clip/_/id/50771801/jared-goff-links-jameson-williams-td
 https://www.espn.com/video/clip/_/id/50771973/williams-burden-link-td-year-candidate-see-believe
 https://www.espn.com/video/clip/_/id/50772003/chase-brown-rushes-put-bengals-ahead
+https://www.espn.com/video/clip/_/id/50772048/jameson-williams-breezes-2nd-td-game
+https://www.espn.com/video/clip/_/id/50772214/zay-flowers-breaks-tackle-en-route-go-ahead-47-yard-td-ravens
 https://www.espn.com/video/clip/_/id/50772266/caleb-douglas-hangs-td-catch-collision-teammate
 https://www.espn.com/video/clip/_/id/50772297/patrick-mahomes-fires-strike-cyrus-allen-38-yard-td
+https://www.espn.com/video/clip/_/id/50772301/tetairoa-mcmillan-hauls-bryce-young-3rd-td-pass-game
+https://www.espn.com/video/clip/_/id/50772368/andy-dalton-finds-bijan-robinson-falcons-td
 https://www.espn.com/video/clip/_/id/50772507/jayden-daniels-ties-score-commanders-td-pass-john-bates
+https://www.espn.com/video/clip/_/id/50773041/geno-smith-links-adonai-mitchell-puts-jets-ahead-late-4th-quarter
 https://www.espn.com/video/clip/_/id/50773368/zach-charbonnet-td-puts-seahawks-board-early
+https://www.espn.com/video/clip/_/id/50773459/baker-mayfield-cuts-ravens-lead-td-pass-ted-hurst-iii
 https://www.espn.com/video/clip/_/id/50773469/justin-herbert-finds-ladd-mcconkey-cap-eleven-play-drive-chargers-td
 https://www.espn.com/video/clip/_/id/50773637/quentin-johnston-breaks-tackle-turns-jets-70-yard-chargers-td
 https://www.espn.com/video/clip/_/id/50773896/justin-herbert-calls-own-number-extend-chargers-lead
@@ -1282,6 +1289,7 @@ https://x.com/BuffaloBills/status/2129726791170297889
 https://x.com/BuffaloBills/status/2132239606880072055
 https://x.com/BuffaloBills/status/2132276591325487405
 https://x.com/BuffaloBills/status/2132284501833437520
+https://x.com/BuffaloBills/status/2132310027616522749
 https://x.com/ChiSportsTracks/status/2095307339750404405
 https://x.com/ChicagoBears/status/2132180417708970066
 https://x.com/Chiefs/status/2128693438606610793
@@ -1577,6 +1585,8 @@ https://x.com/NFL/status/2132275748463595597
 https://x.com/NFL/status/2132277454286754145
 https://x.com/NFL/status/2132288411004490068
 https://x.com/NFL/status/2132289485757173818
+https://x.com/NFL/status/2132306267280744878
+https://x.com/NFL/status/2132309764176798183
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1768,6 +1778,9 @@ https://x.com/packers/status/2129667361925976471
 https://x.com/packers/status/2129672142274933074
 https://x.com/packers/status/2132259496944656585
 https://x.com/packers/status/2132297185957949458
+https://x.com/packers/status/2132302394511782196
+https://x.com/packers/status/2132306126901243940
+https://x.com/packers/status/2132315566597685293
 https://x.com/rannyxkmj/status/2097884866348216770
 https://x.com/steelers/status/2129761034143506608
 https://x.com/steelers/status/2129768593956937937

@@ -6057,6 +6057,16 @@
   "published": "2026-12-13T19:02:57Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/2be0d82d-af3c-44b1-a5f7-d1be3484e1b4/2be0d82d-af3c-44b1-a5f7-d1be3484e1b4.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50771148/kyle-monangai-pads-bears-lead-td-run": {
+  "espn_game": "401873111",
+  "game_id": "401873111",
+  "game_time": "Q2 12:30",
+  "play_key": "401873111:4018731111165",
+  "played_at": "2026-12-13T18:46:37Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/c74116ac-6fc6-4cce-845e-f081c715ef54/c74116ac-6fc6-4cce-845e-f081c715ef54.jpg",
+  "published": "2026-12-13T19:07:24Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/c74116ac-6fc6-4cce-845e-f081c715ef54/c74116ac-6fc6-4cce-845e-f081c715ef54.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50771215/chuba-hubbard-scores-2nd-td-1st-half": {
   "espn_game": "401873115",
   "game_id": "401873115",
@@ -6159,7 +6169,7 @@
  },
  "https://www.espn.com/video/clip/_/id/50771706/kelce-ties-gronk-third-most-receiving-tds-te": {
   "espn_game": "401873119",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/a515ecba-00fb-4c0b-8572-a8cd8a6c160f/a515ecba-00fb-4c0b-8572-a8cd8a6c160f.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/a515ecba00fb4c0b8572a8cd8a6c160f992/a515ecba00fb4c0b8572a8cd8a6c160f992.jpg",
   "published": "2026-12-13T20:05:09Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/a515ecba-00fb-4c0b-8572-a8cd8a6c160f/a515ecba-00fb-4c0b-8572-a8cd8a6c160f.mp4"
  },
@@ -6209,6 +6219,26 @@
   "published": "2026-12-13T20:32:26Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50772048/jameson-williams-breezes-2nd-td-game": {
+  "espn_game": "401873117",
+  "game_id": "401873117",
+  "game_time": "Q1 3:58",
+  "play_key": "401873117:401873117797",
+  "played_at": "2026-12-13T18:28:45Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/3c8c5270-0339-4215-aad6-f37211e5e516/3c8c5270-0339-4215-aad6-f37211e5e516.jpg",
+  "published": "2026-12-13T20:36:36Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/3c8c5270-0339-4215-aad6-f37211e5e516/3c8c5270-0339-4215-aad6-f37211e5e516.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50772214/zay-flowers-breaks-tackle-en-route-go-ahead-47-yard-td-ravens": {
+  "espn_game": "401873116",
+  "game_id": "401873116",
+  "game_time": "Q4 14:07",
+  "play_key": "401873116:4018731163156",
+  "played_at": "2026-12-13T20:22:49Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/ea73ecbf-250f-4f12-b9f0-8d14c7865b00/ea73ecbf-250f-4f12-b9f0-8d14c7865b00.jpg",
+  "published": "2026-12-13T20:45:23Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/ea73ecbf-250f-4f12-b9f0-8d14c7865b00/ea73ecbf-250f-4f12-b9f0-8d14c7865b00.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50772266/caleb-douglas-hangs-td-catch-collision-teammate": {
   "espn_game": "401873111",
   "game_id": "401873111",
@@ -6225,9 +6255,29 @@
   "game_time": "Q3 0:14",
   "play_key": "401873119:4018731193100",
   "played_at": "2026-12-13T20:13:07Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/d0aaa56e-6d65-43c2-be1b-9d3ac74ef125/d0aaa56e-6d65-43c2-be1b-9d3ac74ef125.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/d0aaa56e6d6543c2be1b9d3ac74ef125994/d0aaa56e6d6543c2be1b9d3ac74ef125994.jpg",
   "published": "2026-12-13T20:50:38Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/d0aaa56e-6d65-43c2-be1b-9d3ac74ef125/d0aaa56e-6d65-43c2-be1b-9d3ac74ef125.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50772301/tetairoa-mcmillan-hauls-bryce-young-3rd-td-pass-game": {
+  "espn_game": "401873115",
+  "game_id": "401873115",
+  "game_time": "Q3 11:48",
+  "play_key": "401873115:4018731152626",
+  "played_at": "2026-12-13T19:55:36Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/4552aa59-e559-4e41-b549-f720d535f5a2/4552aa59-e559-4e41-b549-f720d535f5a2.jpg",
+  "published": "2026-12-13T20:51:07Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/4552aa59-e559-4e41-b549-f720d535f5a2/4552aa59-e559-4e41-b549-f720d535f5a2.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50772368/andy-dalton-finds-bijan-robinson-falcons-td": {
+  "espn_game": "401873110",
+  "game_id": "401873110",
+  "game_time": "Q4 1:57",
+  "play_key": "401873110:4018731103639",
+  "played_at": "2026-12-13T20:47:15Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/c1c9621a-c3b5-494a-88cd-62e709693fc0/c1c9621a-c3b5-494a-88cd-62e709693fc0.jpg",
+  "published": "2026-12-13T20:55:36Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/c1c9621a-c3b5-494a-88cd-62e709693fc0/c1c9621a-c3b5-494a-88cd-62e709693fc0.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50772507/jayden-daniels-ties-score-commanders-td-pass-john-bates": {
   "espn_game": "401873113",
@@ -6239,6 +6289,16 @@
   "published": "2026-12-13T21:00:00Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/d959ec33-6035-4d98-97f8-50ed801c1e1e/d959ec33-6035-4d98-97f8-50ed801c1e1e.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50773041/geno-smith-links-adonai-mitchell-puts-jets-ahead-late-4th-quarter": {
+  "espn_game": "401873112",
+  "game_id": "401873112",
+  "game_time": "Q4 0:37",
+  "play_key": "401873112:4018731124393",
+  "played_at": "2026-12-13T21:15:42Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/d60b94a2-c283-426e-b24e-6663b3b2dad5/d60b94a2-c283-426e-b24e-6663b3b2dad5.jpg",
+  "published": "2026-12-13T21:28:01Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/d60b94a2-c283-426e-b24e-6663b3b2dad5/d60b94a2-c283-426e-b24e-6663b3b2dad5.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50773368/zach-charbonnet-td-puts-seahawks-board-early": {
   "espn_game": "401873121",
   "game_id": "401873121",
@@ -6248,6 +6308,16 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/2841c3bd-89dc-4b9a-a88f-de4cd1bdd5a5/2841c3bd-89dc-4b9a-a88f-de4cd1bdd5a5.jpg",
   "published": "2026-12-13T21:48:44Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/2841c3bd-89dc-4b9a-a88f-de4cd1bdd5a5/2841c3bd-89dc-4b9a-a88f-de4cd1bdd5a5.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50773459/baker-mayfield-cuts-ravens-lead-td-pass-ted-hurst-iii": {
+  "espn_game": "401873116",
+  "game_id": "401873116",
+  "game_time": "Q2 12:05",
+  "play_key": "401873116:4018731161177",
+  "played_at": "2026-12-13T18:48:21Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/8ef84fdd-8001-4ada-a758-a2dfd273d742/8ef84fdd-8001-4ada-a758-a2dfd273d742.jpg",
+  "published": "2026-12-13T21:54:46Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/8ef84fdd-8001-4ada-a758-a2dfd273d742/8ef84fdd-8001-4ada-a758-a2dfd273d742.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50773469/justin-herbert-finds-ladd-mcconkey-cap-eleven-play-drive-chargers-td": {
   "espn_game": "401873118",
@@ -16524,6 +16594,15 @@
   "published": "2026-12-14T01:20:15Z",
   "video": "https://video.twimg.com/amplify_video/2132284438817939457/vid/avc1/1080x1920/2g7cEvQirkZPlWuS.mp4"
  },
+ "https://x.com/BuffaloBills/status/2132310027616522749": {
+  "game_id": "401873122",
+  "game_time": "Q2 0:08",
+  "play_key": "401873122:4018731222230",
+  "played_at": "2026-12-14T02:58:43Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132309535402409984/img/6Cteur2s8VGFJOq2.jpg",
+  "published": "2026-12-14T03:01:41Z",
+  "video": "https://video.twimg.com/amplify_video/2132309535402409984/vid/avc1/1920x1080/0l97r207XsyXZAtU.mp4"
+ },
  "https://x.com/ChicagoBears/status/2104729252776058977": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2104729045699108864/img/UEz-7AeTcELD2Dr4.jpg",
   "published": "2026-09-29T00:25:32Z",
@@ -25397,6 +25476,24 @@
   "published": "2026-12-14T01:40:04Z",
   "video": "https://video.twimg.com/amplify_video/2132289279699378176/vid/avc1/1920x1080/6nqDlLW26GoDuYXZ.mp4"
  },
+ "https://x.com/NFL/status/2132306267280744878": {
+  "game_id": "401873122",
+  "game_time": "Q2 2:49",
+  "play_key": "401873122:4018731221869",
+  "played_at": "2026-12-14T02:44:44Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132305942570319872/img/tcSr7WK6AgMNHQJO.jpg",
+  "published": "2026-12-14T02:46:45Z",
+  "video": "https://video.twimg.com/amplify_video/2132305942570319872/vid/avc1/1920x1080/FHqsZdc5ieGW3-e3.mp4"
+ },
+ "https://x.com/NFL/status/2132309764176798183": {
+  "game_id": "401873122",
+  "game_time": "Q2 0:08",
+  "play_key": "401873122:4018731222230",
+  "played_at": "2026-12-14T02:58:43Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132309440972169216/img/2WqtFjtlUlhT_yF8.jpg",
+  "published": "2026-12-14T03:00:38Z",
+  "video": "https://video.twimg.com/amplify_video/2132309440972169216/vid/avc1/1920x1080/HN3-uqjvDNJb06Jg.mp4"
+ },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2098241229179981824/vid/avc1/1920x1080/Z9YA4l2bMWqkTm7Y.mp4?tag=29"
@@ -28435,6 +28532,33 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132297018701705216/img/N9QhNENl2dSjGztP.jpg",
   "published": "2026-12-14T02:10:39Z",
   "video": "https://video.twimg.com/amplify_video/2132297018701705216/vid/avc1/1920x1080/k9UdCyArPTyydMsR.mp4"
+ },
+ "https://x.com/packers/status/2132302394511782196": {
+  "game_id": "401873122",
+  "game_time": "Q2 7:12",
+  "play_key": "401873122:4018731221555",
+  "played_at": "2026-12-14T02:29:48Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132302211854073856/img/1a2NpDRmYcJVS3DA.jpg",
+  "published": "2026-12-14T02:31:21Z",
+  "video": "https://video.twimg.com/amplify_video/2132302211854073856/vid/avc1/1920x1080/lh9FQ9b5LCHjuvrD.mp4"
+ },
+ "https://x.com/packers/status/2132306126901243940": {
+  "game_id": "401873122",
+  "game_time": "Q2 2:49",
+  "play_key": "401873122:4018731221869",
+  "played_at": "2026-12-14T02:44:44Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132305925025214465/img/wxFevKl3NH5SBamd.jpg",
+  "published": "2026-12-14T02:46:11Z",
+  "video": "https://video.twimg.com/amplify_video/2132305925025214465/vid/avc1/1920x1080/nThWDhOEuhCglU7s.mp4"
+ },
+ "https://x.com/packers/status/2132315566597685293": {
+  "game_id": "401873122",
+  "game_time": "Q3 10:23",
+  "play_key": "401873122:4018731222554",
+  "played_at": "2026-12-14T03:22:24Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132315405314142208/img/Ffubvt1w4G6vP7ny.jpg",
+  "published": "2026-12-14T03:23:42Z",
+  "video": "https://video.twimg.com/amplify_video/2132315405314142208/vid/avc1/1920x1080/rUEHY79LuSxtgBXw.mp4"
  },
  "https://x.com/steelers/status/2105854701149311126": {
   "game_id": "401872964",
