@@ -22,7 +22,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/Users/ddhk/Skyler/projects/fantasy football/gameofphones/scripts/run_poller.sh</string>
+    <string>/Users/ddhk/Skyler/projects/games/fantasy football/gameofphones/scripts/run_poller.sh</string>
   </array>
 
   <key>EnvironmentVariables</key>
