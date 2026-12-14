@@ -6239,6 +6239,84 @@
   "published": "2026-12-13T21:00:00Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/d959ec33-6035-4d98-97f8-50ed801c1e1e/d959ec33-6035-4d98-97f8-50ed801c1e1e.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50773469/justin-herbert-finds-ladd-mcconkey-cap-eleven-play-drive-chargers-td": {
+  "espn_game": "401873118",
+  "game_id": "401873118",
+  "game_time": "Q1 8:45",
+  "play_key": "401873118:401873118336",
+  "played_at": "2026-12-13T21:14:20Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/e4d030fa-20f8-411d-bcca-c7162c3c3875/e4d030fa-20f8-411d-bcca-c7162c3c3875.jpg",
+  "published": "2026-12-13T21:55:27Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e4d030fa-20f8-411d-bcca-c7162c3c3875/e4d030fa-20f8-411d-bcca-c7162c3c3875.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50773637/quentin-johnston-breaks-tackle-turns-jets-70-yard-chargers-td": {
+  "espn_game": "401873118",
+  "game_id": "401873118",
+  "game_time": "Q1 2:34",
+  "play_key": "401873118:401873118765",
+  "played_at": "2026-12-13T21:29:57Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/17254c07-30e5-41f9-9bf2-bf6ccbe1bb81/17254c07-30e5-41f9-9bf2-bf6ccbe1bb81.jpg",
+  "published": "2026-12-13T22:07:47Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/17254c07-30e5-41f9-9bf2-bf6ccbe1bb81/17254c07-30e5-41f9-9bf2-bf6ccbe1bb81.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50773896/justin-herbert-calls-own-number-extend-chargers-lead": {
+  "espn_game": "401873118",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/b31ae72c-dbfd-4689-a0f7-8813b57deafe/b31ae72c-dbfd-4689-a0f7-8813b57deafe.jpg",
+  "published": "2026-12-13T22:30:03Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/b31ae72c-dbfd-4689-a0f7-8813b57deafe/b31ae72c-dbfd-4689-a0f7-8813b57deafe.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50773901/brock-purdy-finds-george-kittle-49ers-td": {
+  "espn_game": "401873120",
+  "game_id": "401873120",
+  "game_time": "Q1 4:15",
+  "play_key": "401873120:401873120646",
+  "played_at": "2026-12-13T21:49:24Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/f1158304-5dc0-4915-bf1c-de014d2d0f48/f1158304-5dc0-4915-bf1c-de014d2d0f48.jpg",
+  "published": "2026-12-13T22:30:19Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/f1158304-5dc0-4915-bf1c-de014d2d0f48/f1158304-5dc0-4915-bf1c-de014d2d0f48.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50774024/purdy-zips-juszczyk-pad-49ers-lead": {
+  "espn_game": "401873120",
+  "game_id": "401873120",
+  "game_time": "Q2 7:04",
+  "play_key": "401873120:4018731201259",
+  "played_at": "2026-12-13T22:13:47Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/a568e184-1590-44fe-b292-212dea40970d/a568e184-1590-44fe-b292-212dea40970d.jpg",
+  "published": "2026-12-13T22:40:21Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/a568e184-1590-44fe-b292-212dea40970d/a568e184-1590-44fe-b292-212dea40970d.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50774549/kaelon-black-rumbles-end-zone-pad-49ers-lead": {
+  "espn_game": "401873120",
+  "game_id": "401873120",
+  "game_time": "Q3 11:57",
+  "play_key": "401873120:4018731201957",
+  "played_at": "2026-12-13T23:01:13Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/e894ab69-eea0-4757-a692-cd351d23a7a3/e894ab69-eea0-4757-a692-cd351d23a7a3.jpg",
+  "published": "2026-12-13T23:20:35Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/e894ab69-eea0-4757-a692-cd351d23a7a3/e894ab69-eea0-4757-a692-cd351d23a7a3.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50774589/justin-herbert-connects-oronde-gadsen-3rd-passing-td-game": {
+  "espn_game": "401873118",
+  "game_id": "401873118",
+  "game_time": "Q4 14:55",
+  "play_key": "401873118:4018731183245",
+  "played_at": "2026-12-13T23:16:25Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/602fd10f-1e8d-4cc0-9e02-b52ef7476525/602fd10f-1e8d-4cc0-9e02-b52ef7476525.jpg",
+  "published": "2026-12-13T23:24:15Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/602fd10f-1e8d-4cc0-9e02-b52ef7476525/602fd10f-1e8d-4cc0-9e02-b52ef7476525.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50775078/omarion-hampton-extends-lead-chargers": {
+  "espn_game": "401873118",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/c4a035a7-93bd-4fb8-9925-3e056019b0e0/c4a035a7-93bd-4fb8-9925-3e056019b0e0.jpg",
+  "published": "2026-12-13T23:53:42Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/c4a035a7-93bd-4fb8-9925-3e056019b0e0/c4a035a7-93bd-4fb8-9925-3e056019b0e0.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50775335/blake-corum-breaks-free-huge-rams-gain": {
+  "espn_game": "401873120",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/51f1f09c-ffa1-49b6-bc2f-2e95104411d8/51f1f09c-ffa1-49b6-bc2f-2e95104411d8.jpg",
+  "published": "2026-12-14T00:18:38Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/51f1f09c-ffa1-49b6-bc2f-2e95104411d8/51f1f09c-ffa1-49b6-bc2f-2e95104411d8.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
@@ -25138,7 +25216,7 @@
  },
  "https://x.com/NFL/status/2132245215453049182": {
   "game_id": "401873121",
-  "game_time": "Q2 0:57",
+  "game_time": "Q2 1:04",
   "play_key": "401873121:4018731211814",
   "played_at": "2026-12-13T22:39:42Z",
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132244545517858816/img/l0ARTGUibhQKc2Wt.jpg",
@@ -25210,6 +25288,21 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132262810742927360/img/uXuv4KhULDUkS8rw.jpg",
   "published": "2026-12-13T23:54:52Z",
   "video": "https://video.twimg.com/amplify_video/2132262810742927360/vid/avc1/1920x1080/1yRY1bEHOkRN28am.mp4"
+ },
+ "https://x.com/NFL/status/2132268104424263917": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132267704900108288/img/AHj7Ba372THU9uiL.jpg",
+  "published": "2026-12-14T00:15:06Z",
+  "video": "https://video.twimg.com/amplify_video/2132267704900108288/vid/avc1/1080x1920/Iar9iUJ8ugdawWB3.mp4"
+ },
+ "https://x.com/NFL/status/2132275748463595597": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132275440882786304/img/xBDTfWyfUzfJcwJc.jpg",
+  "published": "2026-12-14T00:45:28Z",
+  "video": "https://video.twimg.com/amplify_video/2132275440882786304/vid/avc1/2160x3840/P-2wG4XRO9IaVeUo.mp4"
+ },
+ "https://x.com/NFL/status/2132277454286754145": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132277358606340096/img/R4VklKNL83LFYxYX.jpg",
+  "published": "2026-12-14T00:52:15Z",
+  "video": "https://video.twimg.com/amplify_video/2132277358606340096/vid/avc1/810x1080/rwGg3hQxlYX1Anuu.mp4"
  },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
@@ -26205,6 +26298,16 @@
   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132232750677590017/pu/img/ivcOC4FXReNlQkuR.jpg",
   "published": "2026-12-13T21:54:46Z",
   "video": "https://video.twimg.com/ext_tw_video/2132232750677590017/pu/vid/avc1/1280x720/iIfO114Ax4MnLFDd.mp4?tag=12"
+ },
+ "https://x.com/NFLonFOX/status/2132247179314020812": {
+  "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2132247139312869376/pu/img/N4ytv9bGmXL9I4eQ.jpg",
+  "published": "2026-12-13T22:51:57Z",
+  "video": "https://video.twimg.com/ext_tw_video/2132247139312869376/pu/vid/avc1/1280x720/73CO2oB-g-qtxLQz.mp4?tag=12"
+ },
+ "https://x.com/NFLonFOX/status/2132262775233863929": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132262506450370560/img/Qw7TxW9Knyd4O7XU.jpg",
+  "published": "2026-12-13T23:53:55Z",
+  "video": "https://video.twimg.com/amplify_video/2132262506450370560/vid/avc1/1080x1920/79JkIG3F2w4MOSPl.mp4"
  },
  "https://x.com/Panthers/status/2111884278594191399": {
   "game_id": "401872998",
@@ -27426,7 +27529,7 @@
  },
  "https://x.com/Seahawks/status/2132244932853432568": {
   "game_id": "401873121",
-  "game_time": "Q2 0:57",
+  "game_time": "Q2 1:04",
   "play_key": "401873121:4018731211814",
   "played_at": "2026-12-13T22:39:42Z",
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132244540593725440/img/oGxsQLVOnKBND5g2.jpg",
@@ -27441,6 +27544,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132252417563746304/img/yh-DInRkoC9-PZtw.jpg",
   "published": "2026-12-13T23:15:15Z",
   "video": "https://video.twimg.com/amplify_video/2132252417563746304/vid/avc1/1920x1080/Lj8eqltAOsT2O_LW.mp4"
+ },
+ "https://x.com/Seahawks/status/2132265697967587777": {
+  "game_id": "401873121",
+  "game_time": "Q4 12:45",
+  "play_key": "401873121:4018731213283",
+  "played_at": "2026-12-13T23:58:29Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132265658209726465/img/GPlubKiywNOEyiac.jpg",
+  "published": "2026-12-14T00:05:32Z",
+  "video": "https://video.twimg.com/amplify_video/2132265658209726465/vid/avc1/1920x1080/ty4b2AIQOkQFjb4g.mp4"
  },
  "https://x.com/Titans/status/2106795220092281013": {
   "game_id": "401872973",
