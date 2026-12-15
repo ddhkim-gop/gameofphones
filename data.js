@@ -5677,7 +5677,7 @@ window.__STATIC_DATA__ = {
                 "weight": "224",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 125
             },
             {
@@ -5766,7 +5766,7 @@ window.__STATIC_DATA__ = {
                 "name": "Jayden Higgins",
                 "position": "WR",
                 "team": "HOU",
-                "age": 23,
+                "age": 24,
                 "birth_date": "2002-12-15",
                 "college": "Iowa State",
                 "height": "76",
@@ -6403,7 +6403,7 @@ window.__STATIC_DATA__ = {
                 "weight": "198",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 488
             },
             {
@@ -6889,7 +6889,7 @@ window.__STATIC_DATA__ = {
                 "weight": "231",
                 "years_exp": 12,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 60
             },
             {
@@ -7033,7 +7033,7 @@ window.__STATIC_DATA__ = {
                 "weight": "218",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 65
             },
             {
@@ -7503,7 +7503,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 42
             },
             {
@@ -7877,7 +7877,7 @@ window.__STATIC_DATA__ = {
                 "weight": "209",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 44
             },
             {
@@ -8443,7 +8443,7 @@ window.__STATIC_DATA__ = {
                 "weight": "228",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 362
             },
             {
@@ -11033,7 +11033,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 130
             },
             {
@@ -11145,7 +11145,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 403
             },
             {
@@ -17808,7 +17808,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Gregory Desrosiers Jr.",
                 "position": "RB",
-                "team": null
+                "team": "LAC"
             }
         ],
         "faab": 0,
@@ -17957,7 +17957,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Gregory Desrosiers Jr.",
                 "position": "RB",
-                "team": null
+                "team": "LAC"
             }
         ],
         "dropped": [
@@ -65619,99 +65619,99 @@ window.__STATIC_DATA__ = {
   "2026": [
     {
       "name": "ddhk",
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
-      "pf": 2317.84,
-      "pa": 1720.98
+      "pf": 2531.0,
+      "pa": 1923.02
     },
     {
       "name": "ganathan",
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0,
-      "pf": 2132.98,
-      "pa": 1608.12
+      "pf": 2280.66,
+      "pa": 1743.62
     },
     {
       "name": "andyxia124",
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0,
-      "pf": 1932.88,
-      "pa": 1570.54
+      "pf": 2103.88,
+      "pa": 1648.42
     },
     {
       "name": "jonsung",
       "wins": 9,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "pf": 2191.98,
-      "pa": 1721.56
+      "pf": 2334.4,
+      "pa": 1884.32
+    },
+    {
+      "name": "IconicJH",
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "pf": 2207.26,
+      "pa": 2089.32
     },
     {
       "name": "NoSkilzPak",
       "wins": 9,
-      "losses": 4,
-      "ties": 0,
-      "pf": 2001.1,
-      "pa": 1697.52
-    },
-    {
-      "name": "IconicJH",
-      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pf": 2044.5,
-      "pa": 1946.9
+      "pf": 2203.14,
+      "pa": 1910.68
     },
     {
       "name": "ngman",
       "wins": 7,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pf": 1980.44,
-      "pa": 1708.54
+      "pf": 2115.94,
+      "pa": 1856.22
     },
     {
       "name": "velmixon",
-      "wins": 5,
+      "wins": 6,
       "losses": 8,
       "ties": 0,
-      "pf": 1766.78,
-      "pa": 1771.98
+      "pf": 1906.04,
+      "pa": 1810.38
     },
     {
       "name": "spiffster",
-      "wins": 5,
+      "wins": 6,
       "losses": 8,
       "ties": 0,
-      "pf": 1725.12,
-      "pa": 1939.96
+      "pf": 1883.0,
+      "pa": 2048.3
     },
     {
       "name": "eikichii952",
       "wins": 2,
-      "losses": 11,
+      "losses": 12,
       "ties": 0,
-      "pf": 1324.8,
-      "pa": 1843.58
+      "pf": 1433.14,
+      "pa": 2001.46
     },
     {
       "name": "Paul_Yoon",
       "wins": 1,
-      "losses": 12,
+      "losses": 13,
       "ties": 0,
-      "pf": 840.24,
-      "pa": 1785.8
+      "pf": 918.12,
+      "pa": 1956.8
     },
     {
       "name": "paddleham",
       "wins": 1,
-      "losses": 12,
+      "losses": 13,
       "ties": 0,
-      "pf": 767.98,
-      "pa": 1711.16
+      "pf": 806.38,
+      "pa": 1850.42
     }
   ],
   "2025": [
