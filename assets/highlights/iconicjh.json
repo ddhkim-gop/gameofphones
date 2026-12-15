@@ -4,25 +4,23 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
-      "url": "https://x.com/NFL/status/2132665897336832161",
+      "url": "https://www.espn.com/video/clip/_/id/50785412/bhayshul-tuten-takes-direct-snap-end-zone-jags",
       "player": "Bhayshul Tuten",
       "meta": "RB \u00b7 JAX",
       "date": "2026-12-15",
-      "author": "NFL",
-      "text": "Bhayshul Tuten takes the snap and takes it in for the TD!\n\nPITvsJAX on ESPN/ABC\u2028Stream on @NFLPlus",
+      "author": "ESPN",
+      "text": "Bhayshul Tuten takes direct snap into the end zone for the Jags",
       "verified": true,
-      "faves": 533,
-      "secs": 9,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873123",
       "game_id": "401873123",
       "game_time": "Q2 1:07",
       "play_key": "401873123:4018731231956",
       "played_at": "2026-12-15T02:34:54Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132665832958504960/img/yrnjMkbuu763JO7i.jpg",
-      "published": "2026-12-15T02:35:47Z",
-      "video": "https://video.twimg.com/amplify_video/2132665832958504960/vid/avc1/1920x1080/qOC5Z_5-LTn3U4G8.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/bf74e4a8009148a3a7d6655b447f2cc61345/bf74e4a8009148a3a7d6655b447f2cc61345.jpg",
+      "published": "2026-12-15T02:45:15Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/bf74e4a8-0091-48a3-a7d6-655b447f2cc6/bf74e4a8-0091-48a3-a7d6-655b447f2cc6.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2132263013009027236",
@@ -250,6 +248,23 @@
       "author_verified": true
     },
     {
+      "url": "https://x.com/NFL/status/2132683205614715273",
+      "player": "Jarquez Hunter",
+      "meta": "RB \u00b7 FA",
+      "date": "2026-12-15",
+      "author": "NFL",
+      "text": "TRAVIS HUNTER LAYS OUT FOR THE INT\n\nPITvsJAX on ESPN/ABC\u2028Stream on @NFLPlus",
+      "verified": false,
+      "faves": 4352,
+      "secs": 12,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132683037414735872/img/1W4-QCTAPCguvkFJ.jpg",
+      "published": "2026-12-15T03:44:34Z",
+      "video": "https://video.twimg.com/amplify_video/2132683037414735872/vid/avc1/1920x1080/ayJn_EmLtxnwkH41.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50785082/dk-metcalf-creates-separation-travis-hunter-big-gain",
       "player": "Jarquez Hunter",
       "meta": "RB \u00b7 FA",
@@ -260,7 +275,7 @@
       "faves": 0,
       "secs": 0,
       "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/b72ec1033c6d4743867c62fc894160a71345/b72ec1033c6d4743867c62fc894160a71345.jpg",
       "published": "2026-12-15T02:14:05Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.mp4"
     },

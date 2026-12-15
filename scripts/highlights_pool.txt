@@ -761,6 +761,9 @@ https://www.espn.com/video/clip/_/id/50777511/josh-allen-bills-erase-17-point-de
 https://www.espn.com/video/clip/_/id/50779481/what-did-josh-allen-bills-prove-win-packers
 https://www.espn.com/video/clip/_/id/50785082/dk-metcalf-creates-separation-travis-hunter-big-gain
 https://www.espn.com/video/clip/_/id/50785254/jk-dobbins-scores-8-yard-rushing-touchdown-jaguars
+https://www.espn.com/video/clip/_/id/50785412/bhayshul-tuten-takes-direct-snap-end-zone-jags
+https://www.espn.com/video/clip/_/id/50785861/jaguars-deny-mason-rudolph-dk-metcalf-fourth-down
+https://www.espn.com/video/clip/_/id/50785990/jakobi-meyers-scores-td-jaguars-continue-rout-steelers
 https://www.youtube.com/shorts/-150A9vaDV0
 https://www.youtube.com/shorts/-CGHLoHDdFc
 https://www.youtube.com/shorts/-Prt969WqGo
@@ -936,7 +939,6 @@ https://www.youtube.com/shorts/RTcYqGzorCY
 https://www.youtube.com/shorts/RW9jfa-Smqs
 https://www.youtube.com/shorts/RWWz3K6MydA
 https://www.youtube.com/shorts/RWxM69kg3-Q
-https://www.youtube.com/shorts/RfJbK1wBuWU
 https://www.youtube.com/shorts/RfW1LX2XwNs
 https://www.youtube.com/shorts/Rnu6bCxBcqM
 https://www.youtube.com/shorts/RssqKfBoL9A
@@ -1065,6 +1067,7 @@ https://www.youtube.com/shorts/hCW-KHjUnew
 https://www.youtube.com/shorts/hDMNfLxDHVs
 https://www.youtube.com/shorts/hFmK8OykEBA
 https://www.youtube.com/shorts/hFq1DmgUc7w
+https://www.youtube.com/shorts/hQtwtk3L9Z4
 https://www.youtube.com/shorts/hXTUbJu4D3U
 https://www.youtube.com/shorts/heBfEmBqVJw
 https://www.youtube.com/shorts/hmPZQXZffJM
@@ -1134,6 +1137,7 @@ https://www.youtube.com/shorts/qSt1l0nBBfM
 https://www.youtube.com/shorts/qWK9y8_QtOU
 https://www.youtube.com/shorts/qXuqjvHDh-Q
 https://www.youtube.com/shorts/qapUe6EtdCU
+https://www.youtube.com/shorts/qbEk0ps07yM
 https://www.youtube.com/shorts/qbGeiIjJhYI
 https://www.youtube.com/shorts/qf7po7j6V0A
 https://www.youtube.com/shorts/qgD39YVOHAI
@@ -1337,6 +1341,10 @@ https://x.com/Jaguars/status/2129647777500041346
 https://x.com/Jaguars/status/2129651125896774113
 https://x.com/Jaguars/status/2129652474315505846
 https://x.com/Jaguars/status/2129652884568420360
+https://x.com/Jaguars/status/2132666633323782331
+https://x.com/Jaguars/status/2132683951152005170
+https://x.com/Jaguars/status/2132695819648213201
+https://x.com/Jaguars/status/2132702739385975171
 https://x.com/Jojo2008_lee/status/2096034892287221948
 https://x.com/Keepitonthedeck/status/2095792747437339027
 https://x.com/Lions/status/2129641229604254103
@@ -1585,6 +1593,10 @@ https://x.com/NFL/status/2132660245210267853
 https://x.com/NFL/status/2132660935311646998
 https://x.com/NFL/status/2132665897336832161
 https://x.com/NFL/status/2132667336914276422
+https://x.com/NFL/status/2132682553312317498
+https://x.com/NFL/status/2132683205614715273
+https://x.com/NFL/status/2132694609277186466
+https://x.com/NFL/status/2132695999672102946
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1669,6 +1681,7 @@ https://x.com/NFLonFOX/status/2132247179314020812
 https://x.com/NFLonFOX/status/2132262775233863929
 https://x.com/NFLonFOX/status/2132272548276731935
 https://x.com/NFLonFOX/status/2132276515127865508
+https://x.com/NFLonFOX/status/2132602827038208499
 https://x.com/Nate_Tice/status/2095691914121265331
 https://x.com/NotJustFootball/status/2095953794605645913
 https://x.com/OwenGregorian/status/2096200858102813005

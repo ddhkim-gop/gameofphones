@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50785861/jaguars-deny-mason-rudolph-dk-metcalf-fourth-down",
+      "player": "DK Metcalf",
+      "meta": "WR \u00b7 PIT",
+      "date": "2026-12-15",
+      "author": "ESPN",
+      "text": "Jaguars deny Mason Rudolph and DK Metcalf on fourth down",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873123",
+      "game_id": "401873123",
+      "game_time": "Q4 6:52",
+      "play_key": "401873123:4018731233498",
+      "played_at": "2026-12-15T03:50:57Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.jpg",
+      "published": "2026-12-15T03:53:05Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.mp4"
+    },
+    {
       "url": "https://x.com/BuffaloBills/status/2132334677239136604",
       "player": "Josh Allen",
       "meta": "QB \u00b7 BUF",
@@ -281,7 +300,7 @@
       "faves": 0,
       "secs": 0,
       "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/b72ec1033c6d4743867c62fc894160a71345/b72ec1033c6d4743867c62fc894160a71345.jpg",
       "published": "2026-12-15T02:14:05Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.mp4"
     },

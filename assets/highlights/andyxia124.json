@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50785990/jakobi-meyers-scores-td-jaguars-continue-rout-steelers",
+      "player": "Trevor Lawrence",
+      "meta": "QB \u00b7 JAX",
+      "date": "2026-12-15",
+      "author": "ESPN",
+      "text": "Jakobi Meyers scores TD as Jaguars continue rout of Steelers",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873123",
+      "game_id": "401873123",
+      "game_time": "Q4 7:27",
+      "play_key": "401873123:4018731233402",
+      "played_at": "2026-12-15T03:45:51Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.jpg",
+      "published": "2026-12-15T04:02:17Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.mp4"
+    },
+    {
       "url": "https://x.com/packers/status/2132297185957949458",
       "player": "Josh Jacobs",
       "meta": "RB \u00b7 GB",
@@ -275,7 +294,7 @@
       "faves": 0,
       "secs": 0,
       "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/b72ec1033c6d4743867c62fc894160a71345/b72ec1033c6d4743867c62fc894160a71345.jpg",
       "published": "2026-12-15T02:14:05Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.mp4"
     },
