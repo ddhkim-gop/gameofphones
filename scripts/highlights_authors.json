@@ -50,7 +50,7 @@
   "verified": true
  },
  "Bengals": {
-  "avatar": "https://pbs.twimg.com/profile_images/2122764937265115136/iZFLmFxi_normal.jpg",
+  "avatar": "",
   "name": "Cincinnati Bengals",
   "verified": true
  },
@@ -60,7 +60,7 @@
   "verified": false
  },
  "Broncos": {
-  "avatar": "https://pbs.twimg.com/profile_images/2112577385640116224/VdpaQL_v_normal.jpg",
+  "avatar": "",
   "name": "Denver Broncos",
   "verified": true
  },
@@ -90,7 +90,7 @@
   "verified": true
  },
  "ChicagoBears": {
-  "avatar": "https://pbs.twimg.com/profile_images/2095215291395665920/hTWEqaly_normal.jpg",
+  "avatar": "",
   "name": "Chicago Bears",
   "verified": true
  },
@@ -145,7 +145,7 @@
   "verified": false
  },
  "Eagles": {
-  "avatar": "https://pbs.twimg.com/profile_images/2120199899241140224/51P-5yqj_normal.jpg",
+  "avatar": "",
   "name": "Philadelphia Eagles",
   "verified": true
  },
