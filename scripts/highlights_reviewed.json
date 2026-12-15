@@ -815,7 +815,6 @@
   "https://www.espn.com/video/clip/_/id/50710681/mason-rudolph-finds-pat-freiermuth-steelers-touchdown": "Pat Freiermuth - Mason Rudolph finds Pat Freiermuth for a Steelers touchdown (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50710758/cj-stroud-connects-marlin-klein-texans-td": "C.J. Stroud & Marlin Klein - C.J. Stroud connects with Marlin Klein for a Texans TD (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50710976/cj-stroud-gets-pummeled-tj-watt": "C.J. Stroud - C.J. Stroud gets pummeled by T.J. Watt (auto: ESPN)",
-  "https://www.youtube.com/shorts/C7HZsL3784Q": "C.J. Stroud & Marlin Klein - C.J Stroud finds Marlin Klein out of the backfield for the touchdown (auto: YouTube)",
   "https://www.espn.com/video/clip/_/id/50707665/bo-nix-pat-bryant-connect-denver-extends-already-favorable-lead": "Bo Nix & Pat Bryant - Bo Nix, Pat Bryant connect as Denver extends already favorable lead (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50708153/pat-bryant-doubles-td-total-day": "Pat Bryant & Bo Nix - Pat Bryant doubles his TD total on the day (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50708317/broncos-keep-crusing-rj-harvey-scores-3rd": "RJ Harvey - Broncos keep crusing as RJ Harvey scores in 3rd (auto: ESPN)",
@@ -1046,7 +1045,11 @@
   "https://www.espn.com/video/clip/_/id/50777410/josh-allen-finds-tyrell-shavers-back-end-zone": "Josh Allen - Josh Allen finds Tyrell Shavers in the back of the end zone (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50777480/james-cook-iii-scampers-34-yard-score-pull-bills-closer": "James Cook III - James Cook III scampers in for 34-yard score to pull Bills closer (auto: ESPN)",
   "https://www.espn.com/video/clip/_/id/50777506/josh-allen-pushes-end-zone-give-bills-late-lead": "Josh Allen - Josh Allen pushes into end zone to give Bills late lead (auto: ESPN)",
-  "https://www.espn.com/video/clip/_/id/50779481/what-did-josh-allen-bills-prove-win-packers": "Josh Allen - What did Josh Allen, Bills prove in win over Packers? (auto: ESPN)"
+  "https://www.espn.com/video/clip/_/id/50779481/what-did-josh-allen-bills-prove-win-packers": "Josh Allen - What did Josh Allen, Bills prove in win over Packers? (auto: ESPN)",
+  "https://www.espn.com/video/clip/_/id/50785082/dk-metcalf-creates-separation-travis-hunter-big-gain": "DK Metcalf & Jarquez Hunter & Travis Hunter & Trevor Lawrence - DK Metcalf creates separation from Travis Hunter for big gain (auto: ESPN)",
+  "https://www.espn.com/video/clip/_/id/50785254/jk-dobbins-scores-8-yard-rushing-touchdown-jaguars": "J.K. Dobbins - J.K. Dobbins scores 8-yard rushing touchdown for Jaguars (auto: ESPN)",
+  "https://x.com/NFL/status/2132660935311646998": "J.K. Dobbins - First game as a Jaguar for JK Dobbins. First TD as a Jaguar for JK Dobbins.\n\nPITvsJAX on ESPN/ABC Stream on @N (auto: X)",
+  "https://x.com/NFL/status/2132665897336832161": "Bhayshul Tuten - Bhayshul Tuten takes the snap and takes it in for the TD!\n\nPITvsJAX on ESPN/ABC Stream on @NFLPlus (auto: X)"
  },
  "reject": {
   "https://www.espn.com/video/clip/_/id/50047823/mike-evans-carted-rib-injury": "negative play (auto): Mike Evans carted off with a rib injury (auto: ESPN)",

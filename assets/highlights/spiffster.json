@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50785254/jk-dobbins-scores-8-yard-rushing-touchdown-jaguars",
+      "player": "J.K. Dobbins",
+      "meta": "RB \u00b7 JAX",
+      "date": "2026-12-15",
+      "author": "ESPN",
+      "text": "J.K. Dobbins scores 8-yard rushing touchdown for Jaguars",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873123",
+      "game_id": "401873123",
+      "game_time": "Q2 6:53",
+      "play_key": "401873123:4018731231539",
+      "played_at": "2026-12-15T02:14:15Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/9d652e6d-6791-44e6-a1e9-8b59be4dda7c/9d652e6d-6791-44e6-a1e9-8b59be4dda7c.jpg",
+      "published": "2026-12-15T02:24:47Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/9d652e6d-6791-44e6-a1e9-8b59be4dda7c/9d652e6d-6791-44e6-a1e9-8b59be4dda7c.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50772214/zay-flowers-breaks-tackle-en-route-go-ahead-47-yard-td-ravens",
       "player": "Jacoby Brissett",
       "meta": "QB \u00b7 BAL",
