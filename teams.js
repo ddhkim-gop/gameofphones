@@ -1,6 +1,6 @@
-import { api } from "./dataService.js?v=202611051440";
-import { renderNav } from "./components/nav.js?v=202611051440";
-import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202611051440";
+import { api } from "./dataService.js?v=202612141819";
+import { renderNav } from "./components/nav.js?v=202612141819";
+import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202612141819";
 
 // Data/helpers the shared player card needs, resolved from this page's caches.
 function playerCardCtx() {

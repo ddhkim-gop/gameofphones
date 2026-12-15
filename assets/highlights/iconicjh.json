@@ -1,6 +1,6 @@
 {
   "team": "IconicJH",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -51,7 +51,7 @@
       "meta": "WR \u00b7 LAC",
       "date": "2026-12-13",
       "author": "ESPN",
-      "text": "Live on CBS: Quentin Johnston breaks a tackle, turns on the jets for a 70-yard Chargers TD",
+      "text": "Quentin Johnston breaks a tackle, turns on the jets for a 70-yard Chargers TD",
       "verified": true,
       "faves": 0,
       "secs": 0,
@@ -162,7 +162,7 @@
       "published": "2026-12-13T20:16:35Z",
       "youtube": "gw6vvvaB0t0",
       "author_name": "Cincinnati Bengals",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2122764937265115136/iZFLmFxi_normal.jpg",
       "author_verified": true
     },
     {
@@ -229,46 +229,6 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50710681/mason-rudolph-finds-pat-freiermuth-steelers-touchdown",
-      "player": "Pat Freiermuth",
-      "meta": "TE \u00b7 PIT",
-      "date": "2026-12-07",
-      "author": "ESPN",
-      "text": "Mason Rudolph finds Pat Freiermuth for a Steelers touchdown",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873107",
-      "game_id": "401873107",
-      "game_time": "Q2 0:05",
-      "play_key": "401873107:4018731072103",
-      "played_at": "2026-12-07T02:41:40Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/051e7e6be48a4c2ca97c7de638067b7b1340/051e7e6be48a4c2ca97c7de638067b7b1340.jpg",
-      "published": "2026-12-07T02:55:16Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/051e7e6b-e48a-4c2c-a97c-7de638067b7b/051e7e6b-e48a-4c2c-a97c-7de638067b7b.mp4"
-    },
-    {
-      "url": "https://x.com/NFL/status/2129734512137674873",
-      "player": "Tommy DeVito",
-      "meta": "QB \u00b7 NE",
-      "date": "2026-12-07",
-      "author": "NFL",
-      "text": "DeVito to Hollins! What a play from the Patriots\n\nBUFvsNE on CBS/Paramount+\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 1218,
-      "secs": 8,
-      "game_id": "401873105",
-      "game_time": "Q4 1:56",
-      "play_key": "401873105:4018731054098",
-      "played_at": "2026-12-07T00:26:34Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129734392818122752/img/9iCEUL6VOhdXpN_O.jpg",
-      "published": "2026-12-07T00:27:30Z",
-      "video": "https://video.twimg.com/amplify_video/2129734392818122752/vid/avc1/1920x1080/gZxDhvHxZk3OYVAr.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50772003/chase-brown-rushes-put-bengals-ahead",
       "player": "Chase Brown",
       "meta": "RB \u00b7 CIN",
@@ -282,38 +242,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.jpg",
       "published": "2026-12-13T20:32:26Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.mp4"
-    },
-    {
-      "url": "https://x.com/NFLonFOX/status/2129952199765795059",
-      "player": "Tommy DeVito",
-      "meta": "QB \u00b7 NE",
-      "date": "2026-12-07",
-      "author": "NFLonFOX",
-      "text": "Could Tommy DeVito carry the @Patriots to the playoffs?\n\n@GronkandJules @RobGronkowski @Edelman11",
-      "verified": false,
-      "faves": 1484,
-      "secs": 119,
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129950342221873152/img/36QFd6pe3lFobXiN.jpg",
-      "published": "2026-12-07T14:52:31Z",
-      "video": "https://video.twimg.com/amplify_video/2129950342221873152/vid/avc1/1080x1920/kZU4QRwjn3XNjCDh.mp4",
-      "author_name": "FOX Sports: NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1889457774159167488/SooiqbNH_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
-      "player": "Tommy DeVito",
-      "meta": "QB \u00b7 NE",
-      "date": "2026-12-07",
-      "author": "ESPN",
-      "text": "Tommy DeVito, Patriots stun Bills 26-24",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873105",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.jpg",
-      "published": "2026-12-07T00:39:47Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4"
     }
   ]
 }

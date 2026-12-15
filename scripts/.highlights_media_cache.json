@@ -6137,6 +6137,16 @@
   "published": "2026-12-13T19:43:43Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/4d7c24ae-011b-494e-a50f-c74d73419501/4d7c24ae-011b-494e-a50f-c74d73419501.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50771583/jordan-tyson-hauls-1st-career-td-saints": {
+  "espn_game": "401873115",
+  "game_id": "401873115",
+  "game_time": "Q2 0:13",
+  "play_key": "401873115:4018731152334",
+  "played_at": "2026-12-13T19:34:22Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/11cda600-a256-4fdf-8a8c-1c51cb7aca03/11cda600-a256-4fdf-8a8c-1c51cb7aca03.jpg",
+  "published": "2026-12-13T19:49:59Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/11cda600-a256-4fdf-8a8c-1c51cb7aca03/11cda600-a256-4fdf-8a8c-1c51cb7aca03.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50771628/anthony-richardson-sr-throws-second-passing-td-colts": {
   "espn_game": "401873114",
   "game_id": "401873114",
@@ -6467,6 +6477,36 @@
   "published": "2026-12-14T03:07:08Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/f780a470-a3d7-4b3d-9887-c2e826cb41a0/f780a470-a3d7-4b3d-9887-c2e826cb41a0.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50777331/jordan-love-hits-matthew-golden-stride-2nd-td-night": {
+  "espn_game": "401873122",
+  "game_id": "401873122",
+  "game_time": "Q4 9:59",
+  "play_key": "401873122:4018731223454",
+  "played_at": "2026-12-14T04:02:47Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/ba3d4fd7e7e14924a6f60ebeaf75cc8f1406/ba3d4fd7e7e14924a6f60ebeaf75cc8f1406.jpg",
+  "published": "2026-12-14T04:12:11Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/ba3d4fd7-e7e1-4924-a6f6-0ebeaf75cc8f/ba3d4fd7-e7e1-4924-a6f6-0ebeaf75cc8f.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50777410/josh-allen-finds-tyrell-shavers-back-end-zone": {
+  "espn_game": "401873122",
+  "game_id": "401873122",
+  "game_time": "Q4 6:54",
+  "play_key": "401873122:4018731223691",
+  "played_at": "2026-12-14T04:11:29Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/6d6992c284434896a6ee0ac7f847f8631420/6d6992c284434896a6ee0ac7f847f8631420.jpg",
+  "published": "2026-12-14T04:36:49Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/6d6992c2-8443-4896-a6ee-0ac7f847f863/6d6992c2-8443-4896-a6ee-0ac7f847f863.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50777480/james-cook-iii-scampers-34-yard-score-pull-bills-closer": {
+  "espn_game": "401873122",
+  "game_id": "401873122",
+  "game_time": "Q3 1:25",
+  "play_key": "401873122:4018731223126",
+  "played_at": "2026-12-14T03:47:20Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e.jpg",
+  "published": "2026-12-14T04:44:00Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50777480/james-cook-iii-scampers-end-zone-pull-bills-closer": {
   "espn_game": "401873122",
   "game_id": "401873122",
@@ -6476,6 +6516,28 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e.jpg",
   "published": "2026-12-14T04:44:00Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50777506/josh-allen-pushes-end-zone-give-bills-late-lead": {
+  "espn_game": "401873122",
+  "game_id": "401873122",
+  "game_time": "Q4 0:21",
+  "play_key": "401873122:4018731224240",
+  "played_at": "2026-12-14T04:35:26Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/d2213b324a85435b9bb27b978cc0e4021432/d2213b324a85435b9bb27b978cc0e4021432.jpg",
+  "published": "2026-12-14T04:50:20Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/d2213b32-4a85-435b-9bb2-7b978cc0e402/d2213b32-4a85-435b-9bb2-7b978cc0e402.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50777511/josh-allen-bills-erase-17-point-deficit-stun-packers": {
+  "espn_game": "401873122",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/e453eaf8-01d6-4438-b50c-88179c4aaa74/e453eaf8-01d6-4438-b50c-88179c4aaa74.jpg",
+  "published": "2026-12-14T04:51:07Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/e453eaf8-01d6-4438-b50c-88179c4aaa74/e453eaf8-01d6-4438-b50c-88179c4aaa74.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50779481/what-did-josh-allen-bills-prove-win-packers": {
+  "espn_game": "401873122",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/ss_20261214_082758820_3790553/ss_20261214_082758820_3790553.jpg",
+  "published": "2026-12-14T13:27:55Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_082758820_3790553/ss_20261214_082758820_3790553.mp4"
  },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
