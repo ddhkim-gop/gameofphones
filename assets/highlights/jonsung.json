@@ -1,6 +1,6 @@
 {
   "team": "jonsung",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -421,21 +421,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/dm_261210_jets_ia/dm_261210_jets_ia.jpg",
       "published": "2026-12-11T00:27:00Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/dm_261210_jets_ia/dm_261210_jets_ia.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50709111/cardinals-secure-comeback-win-joe-milton-second-int",
-      "player": "Joe Milton",
-      "meta": "QB \u00b7 PHI",
-      "date": "2026-12-07",
-      "author": "ESPN",
-      "text": "Cardinals secure comeback win on Joe Milton's second INT",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873104",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/7b40c9a5e1bf4e338cd31ec1250e41e91170/7b40c9a5e1bf4e338cd31ec1250e41e91170.jpg",
-      "published": "2026-12-07T00:18:47Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9.mp4"
     }
   ]
 }

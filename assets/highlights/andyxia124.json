@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -263,27 +263,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/9b229085-cc79-4794-adcb-833310100b69/9b229085-cc79-4794-adcb-833310100b69.jpg",
       "published": "2026-12-13T18:18:25Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/9b229085-cc79-4794-adcb-833310100b69/9b229085-cc79-4794-adcb-833310100b69.mp4"
-    },
-    {
-      "url": "https://x.com/steelers/status/2129761034143506608",
-      "player": "Darnell Washington",
-      "meta": "TE \u00b7 PIT",
-      "date": "2026-12-07",
-      "author": "steelers",
-      "text": "HOLY DARNELL\n\n#ProBowlVote + @_Dwfootball11",
-      "verified": true,
-      "faves": 1308,
-      "secs": 16,
-      "game_id": "401873107",
-      "game_time": "Q2 10:42",
-      "play_key": "401873107:4018731071344",
-      "played_at": "2026-12-07T02:11:31Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129760871110914048/img/uBxC3GBPwISHzRkP.jpg",
-      "published": "2026-12-07T02:12:54Z",
-      "video": "https://video.twimg.com/amplify_video/2129760871110914048/vid/avc1/1920x1080/1qhQohiCV2ce_ZT8.mp4",
-      "author_name": "Pittsburgh Steelers",
-      "avatar": "",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50771706/kelce-ties-gronk-third-most-receiving-tds-te",

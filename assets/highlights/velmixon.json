@@ -1,6 +1,6 @@
 {
   "team": "velmixon",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -329,21 +329,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.jpg",
       "published": "2026-12-10T01:45:21Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50710196/why-every-win-matters-49ers-season",
-      "player": "Ja'Marr Chase & Joe Burrow",
-      "meta": "QB \u00b7 CIN",
-      "date": "2026-12-07",
-      "author": "ESPN",
-      "text": "Why every win matters for the 49ers this season. Nick Wagoner details the 49ers' chase for the top seed in the NFC after win over the Giants.",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873095",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Giants_beat_niners_IA/dm_261206_Giants_beat_niners_IA.jpg",
-      "published": "2026-12-07T02:04:10Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_Giants_beat_niners_IA/dm_261206_Giants_beat_niners_IA.mp4"
     }
   ]
 }
