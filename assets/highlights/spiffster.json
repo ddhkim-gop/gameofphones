@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50785990/jakobi-meyers-scores-td-jaguars-continue-rout-steelers",
+      "player": "Jakobi Meyers",
+      "meta": "WR \u00b7 JAX",
+      "date": "2026-12-15",
+      "author": "ESPN",
+      "text": "Jakobi Meyers scores TD as Jaguars continue rout of Steelers",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873123",
+      "game_id": "401873123",
+      "game_time": "Q4 7:27",
+      "play_key": "401873123:4018731233402",
+      "played_at": "2026-12-15T03:45:51Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.jpg",
+      "published": "2026-12-15T04:02:17Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50785254/jk-dobbins-scores-8-yard-rushing-touchdown-jaguars",
       "player": "J.K. Dobbins",
       "meta": "RB \u00b7 JAX",
@@ -18,7 +37,7 @@
       "game_time": "Q2 6:53",
       "play_key": "401873123:4018731231539",
       "played_at": "2026-12-15T02:14:15Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/9d652e6d-6791-44e6-a1e9-8b59be4dda7c/9d652e6d-6791-44e6-a1e9-8b59be4dda7c.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/9d652e6d679144e6a1e98b59be4dda7c1347/9d652e6d679144e6a1e98b59be4dda7c1347.jpg",
       "published": "2026-12-15T02:24:47Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/9d652e6d-6791-44e6-a1e9-8b59be4dda7c/9d652e6d-6791-44e6-a1e9-8b59be4dda7c.mp4"
     },
