@@ -1,6 +1,6 @@
 {
   "team": "velmixon",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -244,44 +244,6 @@
       "author_name": "Carolina Panthers",
       "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50718673/aj-barner-botches-celebration-second-td",
-      "player": "AJ Barner",
-      "meta": "TE \u00b7 SEA",
-      "date": "2026-12-08",
-      "author": "ESPN",
-      "text": "AJ Barner botches celebration after his second TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873108",
-      "game_id": "401873108",
-      "game_time": "Q2 4:09",
-      "play_key": "401873108:4018731081744",
-      "played_at": "2026-12-08T02:22:27Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/723a7666228e46e9bdbe9939d5122b791301/723a7666228e46e9bdbe9939d5122b791301.jpg",
-      "published": "2026-12-08T02:32:21Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1208/723a7666-228e-46e9-bdbe-9939d5122b79/723a7666-228e-46e9-bdbe-9939d5122b79.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50718437/tight-end-aj-barner-scores-tush-push-td-seahawks",
-      "player": "AJ Barner",
-      "meta": "TE \u00b7 SEA",
-      "date": "2026-12-08",
-      "author": "ESPN",
-      "text": "Tight end AJ Barner scores tush push TD for Seahawks",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873108",
-      "game_id": "401873108",
-      "game_time": "Q1 0:06",
-      "play_key": "401873108:401873108999",
-      "played_at": "2026-12-08T01:50:08Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/30cf08e6d53d4a34af1fe5020da304551280/30cf08e6d53d4a34af1fe5020da304551280.jpg",
-      "published": "2026-12-08T01:59:36Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1208/30cf08e6-d53d-4a34-af1f-e5020da30455/30cf08e6-d53d-4a34-af1f-e5020da30455.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2132213114041151835",
