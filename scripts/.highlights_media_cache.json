@@ -6585,6 +6585,18 @@
   "published": "2026-12-15T04:02:17Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50786409/dk-metcalf-travis-hunter-get-chippy-fourth-quarter": {
+  "espn_game": "401873123",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.jpg",
+  "published": "2026-12-15T04:49:47Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50786518/travis-hunter-addresses-field-exchange-dk-metcalf": {
+  "espn_game": "401873123",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.jpg",
+  "published": "2026-12-15T05:09:01Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
@@ -7514,6 +7526,11 @@
   "published": "2026-11-25T18:00:38Z",
   "youtube": "64fzMxVTmX4"
  },
+ "https://www.youtube.com/shorts/68JDUfaCgD4": {
+  "poster": "https://i.ytimg.com/vi/68JDUfaCgD4/hqdefault.jpg",
+  "published": "2026-12-15T13:00:19Z",
+  "youtube": "68JDUfaCgD4"
+ },
  "https://www.youtube.com/shorts/6CW-KrBXuWM": {
   "poster": "https://i.ytimg.com/vi/6CW-KrBXuWM/hqdefault.jpg",
   "published": "2026-09-24T20:24:36Z",
@@ -8247,6 +8264,11 @@
   "published": "2026-11-01T16:50:54Z",
   "youtube": "Aym3EdmdDZA"
  },
+ "https://www.youtube.com/shorts/AzFu3C7yyRw": {
+  "poster": "https://i.ytimg.com/vi/AzFu3C7yyRw/hqdefault.jpg",
+  "published": "2026-12-15T19:45:59Z",
+  "youtube": "AzFu3C7yyRw"
+ },
  "https://www.youtube.com/shorts/B-oVNzQZgqo": {
   "poster": "https://i.ytimg.com/vi/B-oVNzQZgqo/hqdefault.jpg",
   "published": "2026-11-02T19:22:36Z",
@@ -8521,6 +8543,11 @@
   "poster": "https://i.ytimg.com/vi/CuhxJ-lSooo/hqdefault.jpg",
   "published": "2026-11-19T23:18:17Z",
   "youtube": "CuhxJ-lSooo"
+ },
+ "https://www.youtube.com/shorts/Cv-t_umF4VM": {
+  "poster": "https://i.ytimg.com/vi/Cv-t_umF4VM/hqdefault.jpg",
+  "published": "2026-12-15T16:00:19Z",
+  "youtube": "Cv-t_umF4VM"
  },
  "https://www.youtube.com/shorts/Cw-yM4u-3xc": {
   "poster": "https://i.ytimg.com/vi/Cw-yM4u-3xc/hqdefault.jpg",
@@ -9134,6 +9161,11 @@
   "poster": "https://i.ytimg.com/vi/HFycWAPxJqE/hqdefault.jpg",
   "published": "2026-12-06T21:09:54Z",
   "youtube": "HFycWAPxJqE"
+ },
+ "https://www.youtube.com/shorts/HGMykHpqFdI": {
+  "poster": "https://i.ytimg.com/vi/HGMykHpqFdI/hqdefault.jpg",
+  "published": "2026-12-16T01:00:29Z",
+  "youtube": "HGMykHpqFdI"
  },
  "https://www.youtube.com/shorts/HMhjcSNLkEg": {
   "game_id": "401873034",
@@ -11103,6 +11135,11 @@
   "poster": "https://i.ytimg.com/vi/UtQ2u-wo2Go/hqdefault.jpg",
   "published": "2026-11-01T22:45:42Z",
   "youtube": "UtQ2u-wo2Go"
+ },
+ "https://www.youtube.com/shorts/Utod4GmKDXE": {
+  "poster": "https://i.ytimg.com/vi/Utod4GmKDXE/hqdefault.jpg",
+  "published": "2026-12-15T22:41:37Z",
+  "youtube": "Utod4GmKDXE"
  },
  "https://www.youtube.com/shorts/V2-AvBNV_Eg": {
   "game_id": "401872970",
@@ -13601,6 +13638,11 @@
   "published": "2026-12-07T01:04:47Z",
   "youtube": "mFf8Zi6CixY"
  },
+ "https://www.youtube.com/shorts/mJHaApctHWM": {
+  "poster": "https://i.ytimg.com/vi/mJHaApctHWM/hqdefault.jpg",
+  "published": "2026-12-15T16:26:28Z",
+  "youtube": "mJHaApctHWM"
+ },
  "https://www.youtube.com/shorts/mJxt-kKiIy0": {
   "poster": "https://i.ytimg.com/vi/mJxt-kKiIy0/hqdefault.jpg",
   "published": "2026-11-24T02:00:10Z",
@@ -14688,6 +14730,11 @@
   "poster": "https://i.ytimg.com/vi/tf50w_sKhFg/hqdefault.jpg",
   "published": "2026-10-15T23:00:11Z",
   "youtube": "tf50w_sKhFg"
+ },
+ "https://www.youtube.com/shorts/tf7q_PML_c0": {
+  "poster": "https://i.ytimg.com/vi/tf7q_PML_c0/hqdefault.jpg",
+  "published": "2026-12-15T22:59:06Z",
+  "youtube": "tf7q_PML_c0"
  },
  "https://www.youtube.com/shorts/th3yHThtrCo": {
   "poster": "https://i.ytimg.com/vi/th3yHThtrCo/hqdefault.jpg",

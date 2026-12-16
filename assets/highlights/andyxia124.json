@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -145,23 +145,25 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50771701/deion-sanders-loving-shedeur-sanders-passing-td",
+      "url": "https://x.com/NFL/status/2132200739489382560",
       "player": "Shedeur Sanders",
       "meta": "QB \u00b7 CLE",
       "date": "2026-12-13",
-      "author": "ESPN",
-      "text": "Deion Sanders is loving Shedeur Sanders' passing TD",
+      "author": "NFL",
+      "text": "Shedeur finds a wide open Harold Fannin Jr. for 6 \n\nATLvsCLE on CBS/Paramount+\nStream on @NFLPlus",
       "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873110",
+      "faves": 1008,
+      "secs": 16,
       "game_id": "401873110",
       "game_time": "Q3 9:31",
       "play_key": "401873110:4018731102292",
       "played_at": "2026-12-13T19:46:03Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/273e344e-e04e-4a0a-a838-08a0e5f7f07c/273e344e-e04e-4a0a-a838-08a0e5f7f07c.jpg",
-      "published": "2026-12-13T20:04:10Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/273e344e-e04e-4a0a-a838-08a0e5f7f07c/273e344e-e04e-4a0a-a838-08a0e5f7f07c.mp4"
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132200563710300160/img/Yxs99bA6imt9ZFmF.jpg",
+      "published": "2026-12-13T19:47:25Z",
+      "video": "https://video.twimg.com/amplify_video/2132200563710300160/vid/avc1/1920x1080/G9AUQQ4NygjDKQwd.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
     },
     {
       "url": "https://x.com/NFL/status/2132193469556793851",
@@ -297,6 +299,36 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/b72ec1033c6d4743867c62fc894160a71345/b72ec1033c6d4743867c62fc894160a71345.jpg",
       "published": "2026-12-15T02:14:05Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50786409/dk-metcalf-travis-hunter-get-chippy-fourth-quarter",
+      "player": "Trevor Lawrence",
+      "meta": "QB \u00b7 JAX",
+      "date": "2026-12-15",
+      "author": "ESPN",
+      "text": "DK Metcalf and Travis Hunter get chippy in the fourth quarter",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873123",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.jpg",
+      "published": "2026-12-15T04:49:47Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50786518/travis-hunter-addresses-field-exchange-dk-metcalf",
+      "player": "Trevor Lawrence",
+      "meta": "QB \u00b7 JAX",
+      "date": "2026-12-15",
+      "author": "ESPN",
+      "text": "Travis Hunter addresses on-field exchange with DK Metcalf",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873123",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.jpg",
+      "published": "2026-12-15T05:09:01Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50771706/kelce-ties-gronk-third-most-receiving-tds-te",
