@@ -5607,7 +5607,7 @@ window.__STATIC_DATA__ = {
                 "weight": "222",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 30
             },
             {
@@ -5965,7 +5965,7 @@ window.__STATIC_DATA__ = {
                 "weight": "209",
                 "years_exp": 9,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 88
             },
             {
@@ -6355,7 +6355,7 @@ window.__STATIC_DATA__ = {
                 "weight": "188",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 678
             },
             {
@@ -6642,8 +6642,8 @@ window.__STATIC_DATA__ = {
                 "height": "77",
                 "weight": "259",
                 "years_exp": 3,
-                "status": "Active",
-                "injury_status": "Out",
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 65
             },
             {
@@ -6777,7 +6777,7 @@ window.__STATIC_DATA__ = {
                 "weight": "225",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Doubtful",
+                "injury_status": "Questionable",
                 "search_rank": 385
             },
             {
@@ -7439,7 +7439,7 @@ window.__STATIC_DATA__ = {
                 "weight": "223",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 20
             },
             {
@@ -7519,7 +7519,7 @@ window.__STATIC_DATA__ = {
                 "weight": "250",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 67
             },
             {
@@ -7679,7 +7679,7 @@ window.__STATIC_DATA__ = {
                 "weight": "183",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 40
             }
         ]
@@ -8801,7 +8801,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": "Doubtful",
+                "injury_status": "Out",
                 "search_rank": 141
             },
             {
@@ -9137,7 +9137,7 @@ window.__STATIC_DATA__ = {
                 "weight": "248",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 128
             },
             {
@@ -9185,7 +9185,7 @@ window.__STATIC_DATA__ = {
                 "weight": "214",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 125
             },
             {
@@ -10189,7 +10189,7 @@ window.__STATIC_DATA__ = {
                 "weight": "245",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 230
             },
             {
@@ -10643,7 +10643,7 @@ window.__STATIC_DATA__ = {
                 "weight": "209",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 63
             },
             {
@@ -10857,7 +10857,7 @@ window.__STATIC_DATA__ = {
                 "weight": "241",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 63
             },
             {
@@ -11145,7 +11145,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 403
             },
             {
@@ -11177,7 +11177,7 @@ window.__STATIC_DATA__ = {
                 "weight": "193",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 203
             },
             {
@@ -11209,7 +11209,7 @@ window.__STATIC_DATA__ = {
                 "weight": "207",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 13
             },
             {
@@ -13159,7 +13159,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Pierre Strong Jr.",
                 "position": "RB",
-                "team": "GB"
+                "team": null
             }
         ],
         "faab": 0,
@@ -13675,7 +13675,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Pierre Strong Jr.",
                 "position": "RB",
-                "team": "GB"
+                "team": null
             }
         ],
         "dropped": [
@@ -13950,7 +13950,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Pierre Strong Jr.",
                 "position": "RB",
-                "team": "GB"
+                "team": null
             }
         ],
         "faab": 0,
@@ -14864,7 +14864,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Pierre Strong Jr.",
                 "position": "RB",
-                "team": "GB"
+                "team": null
             }
         ],
         "dropped": [
@@ -17984,7 +17984,7 @@ window.__STATIC_DATA__ = {
         ],
         "dropped": [
             {
-                "name": "Gregory Desrosiers Jr.",
+                "name": "Gregory Desrosiers",
                 "position": "RB",
                 "team": "LAC"
             }
@@ -18133,7 +18133,7 @@ window.__STATIC_DATA__ = {
         ],
         "added": [
             {
-                "name": "Gregory Desrosiers Jr.",
+                "name": "Gregory Desrosiers",
                 "position": "RB",
                 "team": "LAC"
             }
