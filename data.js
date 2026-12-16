@@ -6627,7 +6627,7 @@ window.__STATIC_DATA__ = {
                 "weight": "180",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 150
             },
             {
@@ -9328,7 +9328,7 @@ window.__STATIC_DATA__ = {
                 "name": "George Holani",
                 "position": "RB",
                 "team": "SEA",
-                "age": 26,
+                "age": 27,
                 "birth_date": "1999-12-16",
                 "college": "Boise State",
                 "height": "71",
@@ -9383,7 +9383,7 @@ window.__STATIC_DATA__ = {
                 "weight": "210",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 658
             },
             {
@@ -9520,7 +9520,7 @@ window.__STATIC_DATA__ = {
                 "name": "Jaydn Ott",
                 "position": "RB",
                 "team": "KC",
-                "age": 23,
+                "age": 24,
                 "birth_date": "2002-12-16",
                 "college": "Oklahoma",
                 "height": "71",
@@ -20506,7 +20506,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Theo Wease Jr.",
                 "position": "WR",
-                "team": null
+                "team": "LAC"
             }
         ],
         "faab": 0,
@@ -22892,7 +22892,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Theo Wease Jr.",
                 "position": "WR",
-                "team": null
+                "team": "LAC"
             }
         ],
         "dropped": [
