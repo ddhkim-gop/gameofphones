@@ -1,6 +1,6 @@
 {
   "team": "paddleham",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -42,23 +42,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/11cda600-a256-4fdf-8a8c-1c51cb7aca03/11cda600-a256-4fdf-8a8c-1c51cb7aca03.jpg",
       "published": "2026-12-13T19:49:59Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/11cda600-a256-4fdf-8a8c-1c51cb7aca03/11cda600-a256-4fdf-8a8c-1c51cb7aca03.mp4"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/cN7zkxHq9I0",
-      "player": "Erick All Jr.",
-      "meta": "TE \u00b7 CIN",
-      "date": "2026-12-09",
-      "author": "ChicagoBears",
-      "text": "All roads lead to Rome \ud83d\ude4c #chicagobears #highlights #nfl",
-      "verified": false,
-      "faves": 996,
-      "secs": 28,
-      "poster": "https://i.ytimg.com/vi/cN7zkxHq9I0/hqdefault.jpg",
-      "published": "2026-12-09T18:56:22Z",
-      "youtube": "cN7zkxHq9I0",
-      "author_name": "Chicago Bears",
-      "avatar": "",
-      "author_verified": true
     }
   ]
 }

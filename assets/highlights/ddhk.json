@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -328,6 +328,27 @@
       "author_verified": true
     },
     {
+      "url": "https://www.youtube.com/shorts/G5ICjJQttWk",
+      "player": "Tommy Tremble",
+      "meta": "TE \u00b7 CAR",
+      "date": "2026-12-13",
+      "author": "CarolinaPanthers",
+      "text": "Tommy Tremble's 58-yard catch-and-run for the TD! #carolinapanthers #nfl #NOvsCAR",
+      "verified": true,
+      "faves": 31,
+      "secs": 22,
+      "game_id": "401873115",
+      "game_time": "Q2 7:38",
+      "play_key": "401873115:4018731151706",
+      "played_at": "2026-12-13T19:09:39Z",
+      "poster": "https://i.ytimg.com/vi/G5ICjJQttWk/hqdefault.jpg",
+      "published": "2026-12-13T19:30:00Z",
+      "youtube": "G5ICjJQttWk",
+      "author_name": "Carolina Panthers",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50771088/amon-ra-st-brown-makes-td-catch-helmet",
       "player": "Amon-Ra St. Brown & Jared Goff",
       "meta": "QB \u00b7 DET",
@@ -425,6 +446,27 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/3c8c5270-0339-4215-aad6-f37211e5e516/3c8c5270-0339-4215-aad6-f37211e5e516.mp4"
     },
     {
+      "url": "https://www.youtube.com/shorts/tG2vvAoUo04",
+      "player": "Tommy Tremble",
+      "meta": "TE \u00b7 CAR",
+      "date": "2026-12-13",
+      "author": "CarolinaPanthers",
+      "text": "Bryce Young hits Tommy Tremble for the TD vs. Saints! #carolinapanthers #nfl #NOvsCAR",
+      "verified": true,
+      "faves": 52,
+      "secs": 16,
+      "game_id": "401873115",
+      "game_time": "Q1 10:54",
+      "play_key": "401873115:401873115331",
+      "played_at": "2026-12-13T18:10:02Z",
+      "poster": "https://i.ytimg.com/vi/tG2vvAoUo04/hqdefault.jpg",
+      "published": "2026-12-13T18:25:48Z",
+      "youtube": "tG2vvAoUo04",
+      "author_name": "Carolina Panthers",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.youtube.com/shorts/QS9-e04n5F8",
       "player": "Jalen Coker",
       "meta": "WR \u00b7 CAR",
@@ -491,21 +533,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/dm_261210_jets_ia/dm_261210_jets_ia.jpg",
       "published": "2026-12-11T00:27:00Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/dm_261210_jets_ia/dm_261210_jets_ia.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50735554/could-daniels-aiyuk-field-together-week",
-      "player": "Brandon Aiyuk",
-      "meta": "WR \u00b7 WAS",
-      "date": "2026-12-09",
-      "author": "ESPN",
-      "text": "Could Daniels and Aiyuk be on the field together this week?. John Keim discusses the possibility both Jayden Daniels and Brandon Aiyuk will be on the field in Week 14.",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873113",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Commanders_IA/dm_261209_Commanders_IA.jpg",
-      "published": "2026-12-09T22:45:20Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_Commanders_IA/dm_261209_Commanders_IA.mp4"
     }
   ]
 }
