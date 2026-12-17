@@ -5841,22 +5841,6 @@ window.__STATIC_DATA__ = {
                 "search_rank": 523
             },
             {
-                "player_id": "1339",
-                "espn_id": 15835,
-                "name": "Zach Ertz",
-                "position": "TE",
-                "team": "PHI",
-                "age": 36,
-                "birth_date": "1990-11-10",
-                "college": "Stanford",
-                "height": "77",
-                "weight": "250",
-                "years_exp": 13,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 646
-            },
-            {
                 "player_id": "13420",
                 "espn_id": null,
                 "name": "Bryce Lance",
@@ -6079,6 +6063,22 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 288
+            },
+            {
+                "player_id": "7562",
+                "espn_id": null,
+                "name": "Tutu Atwell",
+                "position": "WR",
+                "team": "LAR",
+                "age": 27,
+                "birth_date": "1999-10-07",
+                "college": "Louisville",
+                "height": "69",
+                "weight": "165",
+                "years_exp": 5,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 691
             },
             {
                 "player_id": "7594",
@@ -11700,6 +11700,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 17, 2026 • 8:03 AM PT",
+        "transaction_id": "1439321176064139264",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "spiffster"
+        ],
+        "added": [
+            {
+                "name": "Tutu Atwell",
+                "position": "WR",
+                "team": "LAR"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Zach Ertz",
+                "position": "TE",
+                "team": "PHI"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 15,
