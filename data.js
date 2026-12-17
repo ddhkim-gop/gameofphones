@@ -5479,7 +5479,7 @@ window.__STATIC_DATA__ = {
                 "weight": "225",
                 "years_exp": 9,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 39
             },
             {
@@ -5559,7 +5559,7 @@ window.__STATIC_DATA__ = {
                 "weight": "200",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 177
             },
             {
@@ -5933,7 +5933,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 9,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 119
             },
             {
@@ -5997,7 +5997,7 @@ window.__STATIC_DATA__ = {
                 "weight": "256",
                 "years_exp": 8,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 94
             },
             {
@@ -6109,7 +6109,7 @@ window.__STATIC_DATA__ = {
                 "weight": "210",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 151
             },
             {
@@ -6355,7 +6355,7 @@ window.__STATIC_DATA__ = {
                 "weight": "188",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 678
             },
             {
@@ -7487,7 +7487,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 697
             },
             {
@@ -7957,7 +7957,7 @@ window.__STATIC_DATA__ = {
                 "weight": "208",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 199
             },
             {
@@ -8133,7 +8133,7 @@ window.__STATIC_DATA__ = {
                 "weight": "185",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 484
             },
             {
@@ -8491,7 +8491,7 @@ window.__STATIC_DATA__ = {
                 "weight": "180",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 185
             },
             {
@@ -8753,7 +8753,7 @@ window.__STATIC_DATA__ = {
                 "weight": "205",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 162
             },
             {
@@ -9089,7 +9089,7 @@ window.__STATIC_DATA__ = {
                 "weight": "238",
                 "years_exp": 11,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Doubtful",
                 "search_rank": 355
             },
             {
@@ -9185,7 +9185,7 @@ window.__STATIC_DATA__ = {
                 "weight": "214",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 125
             },
             {
@@ -9383,7 +9383,7 @@ window.__STATIC_DATA__ = {
                 "weight": "210",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 658
             },
             {
@@ -9559,7 +9559,7 @@ window.__STATIC_DATA__ = {
                 "weight": "223",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 375
             },
             {
@@ -10077,7 +10077,7 @@ window.__STATIC_DATA__ = {
                 "weight": "240",
                 "years_exp": 9,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 456
             },
             {
@@ -10125,7 +10125,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 15
             },
             {
@@ -10221,7 +10221,7 @@ window.__STATIC_DATA__ = {
                 "weight": "204",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 68
             },
             {
@@ -10373,22 +10373,6 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 674
-            },
-            {
-                "player_id": "12497",
-                "espn_id": null,
-                "name": "Tory Horton",
-                "position": "WR",
-                "team": "SEA",
-                "age": 24,
-                "birth_date": "2002-11-29",
-                "college": "Colorado State",
-                "height": "74",
-                "weight": "196",
-                "years_exp": 1,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 199
             },
             {
                 "player_id": "12504",
@@ -10551,6 +10535,22 @@ window.__STATIC_DATA__ = {
                 "search_rank": 112
             },
             {
+                "player_id": "3271",
+                "espn_id": 2573401,
+                "name": "Tyler Higbee",
+                "position": "TE",
+                "team": "LAR",
+                "age": 33,
+                "birth_date": "1993-01-01",
+                "college": "Western Kentucky",
+                "height": "78",
+                "weight": "253",
+                "years_exp": 10,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 652
+            },
+            {
                 "player_id": "3294",
                 "espn_id": 2577417,
                 "name": "Dak Prescott",
@@ -10643,7 +10643,7 @@ window.__STATIC_DATA__ = {
                 "weight": "209",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 63
             },
             {
@@ -10755,7 +10755,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 101
             }
         ]
@@ -11193,7 +11193,7 @@ window.__STATIC_DATA__ = {
                 "weight": "227",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 58
             },
             {
@@ -11209,7 +11209,7 @@ window.__STATIC_DATA__ = {
                 "weight": "207",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 13
             },
             {
@@ -11727,6 +11727,34 @@ window.__STATIC_DATA__ = {
         "faab": 0,
         "waiver_bid": 0,
         "notes": null
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 17, 2026 • 7:42 AM PT",
+        "transaction_id": "1439315961495715840",
+        "type": "waiver",
+        "status": "complete",
+        "teams": [
+            "ngman"
+        ],
+        "added": [
+            {
+                "name": "Tyler Higbee",
+                "position": "TE",
+                "team": "LAR"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Tory Horton",
+                "position": "WR",
+                "team": "SEA"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "Your waiver claim was processed successfully!"
     },
     {
         "season": "2026",
@@ -13243,7 +13271,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Pierre Strong Jr.",
                 "position": "RB",
-                "team": null
+                "team": "PIT"
             }
         ],
         "faab": 0,
@@ -13759,7 +13787,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Pierre Strong Jr.",
                 "position": "RB",
-                "team": null
+                "team": "PIT"
             }
         ],
         "dropped": [
@@ -14034,7 +14062,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Pierre Strong Jr.",
                 "position": "RB",
-                "team": null
+                "team": "PIT"
             }
         ],
         "faab": 0,
@@ -14948,7 +14976,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Pierre Strong Jr.",
                 "position": "RB",
-                "team": null
+                "team": "PIT"
             }
         ],
         "dropped": [
