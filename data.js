@@ -5527,7 +5527,7 @@ window.__STATIC_DATA__ = {
                 "weight": "198",
                 "years_exp": 6,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 10
             },
             {
@@ -6054,7 +6054,7 @@ window.__STATIC_DATA__ = {
                 "name": "J.K. Dobbins",
                 "position": "RB",
                 "team": "JAX",
-                "age": 27,
+                "age": 28,
                 "birth_date": "1998-12-17",
                 "college": "Ohio State",
                 "height": "70",
@@ -6141,7 +6141,7 @@ window.__STATIC_DATA__ = {
                 "weight": "165",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 187
             },
             {
@@ -6179,7 +6179,7 @@ window.__STATIC_DATA__ = {
                 "weight": "210",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 679
             },
             {
@@ -6563,7 +6563,7 @@ window.__STATIC_DATA__ = {
                 "weight": "190",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 171
             },
             {
@@ -6611,7 +6611,7 @@ window.__STATIC_DATA__ = {
                 "weight": "180",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 150
             },
             {
@@ -7877,7 +7877,7 @@ window.__STATIC_DATA__ = {
                 "weight": "209",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 44
             },
             {
@@ -8149,7 +8149,7 @@ window.__STATIC_DATA__ = {
                 "weight": "203",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 164
             },
             {
@@ -8753,7 +8753,7 @@ window.__STATIC_DATA__ = {
                 "weight": "205",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 162
             },
             {
@@ -9515,6 +9515,22 @@ window.__STATIC_DATA__ = {
                 "search_rank": 515
             },
             {
+                "player_id": "13418",
+                "espn_id": null,
+                "name": "Robert Henry Jr.",
+                "position": "RB",
+                "team": "WAS",
+                "age": 24,
+                "birth_date": "2001-12-31",
+                "college": "UTSA",
+                "height": "69",
+                "weight": "196",
+                "years_exp": 0,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 534
+            },
+            {
                 "player_id": "13419",
                 "espn_id": null,
                 "name": "Jaydn Ott",
@@ -9563,38 +9579,6 @@ window.__STATIC_DATA__ = {
                 "search_rank": 644
             },
             {
-                "player_id": "3271",
-                "espn_id": 2573401,
-                "name": "Tyler Higbee",
-                "position": "TE",
-                "team": "LAR",
-                "age": 33,
-                "birth_date": "1993-01-01",
-                "college": "Western Kentucky",
-                "height": "78",
-                "weight": "253",
-                "years_exp": 10,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 652
-            },
-            {
-                "player_id": "4177",
-                "espn_id": 2991662,
-                "name": "Mack Hollins",
-                "position": "WR",
-                "team": "NE",
-                "age": 33,
-                "birth_date": "1993-09-16",
-                "college": "North Carolina",
-                "height": "76",
-                "weight": "221",
-                "years_exp": 9,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 697
-            },
-            {
                 "player_id": "5906",
                 "espn_id": 3930086,
                 "name": "Dawson Knox",
@@ -9641,6 +9625,22 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 687
+            },
+            {
+                "player_id": "8122",
+                "espn_id": null,
+                "name": "Zonovan Knight",
+                "position": "RB",
+                "team": "ARI",
+                "age": 25,
+                "birth_date": "2001-04-11",
+                "college": "NC State",
+                "height": "71",
+                "weight": "210",
+                "years_exp": 4,
+                "status": "Active",
+                "injury_status": "Questionable",
+                "search_rank": 669
             },
             {
                 "player_id": "8142",
@@ -9789,7 +9789,7 @@ window.__STATIC_DATA__ = {
                 "weight": "235",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 19
             },
             {
@@ -11700,6 +11700,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 16, 2026 • 3:40 PM PT",
+        "transaction_id": "1439073868697329664",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "paddleham"
+        ],
+        "added": [
+            {
+                "name": "Robert Henry Jr.",
+                "position": "RB",
+                "team": "WAS"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Tyler Higbee",
+                "position": "TE",
+                "team": "LAR"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 16, 2026 • 3:39 PM PT",
+        "transaction_id": "1439073465058467840",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "paddleham"
+        ],
+        "added": [
+            {
+                "name": "Zonovan Knight",
+                "position": "RB",
+                "team": "ARI"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Mack Hollins",
+                "position": "WR",
+                "team": "NE"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 15,
