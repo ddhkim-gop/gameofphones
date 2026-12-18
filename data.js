@@ -6905,7 +6905,7 @@ window.__STATIC_DATA__ = {
                 "weight": "231",
                 "years_exp": 12,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 60
             },
             {
@@ -6923,22 +6923,6 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 7
-            },
-            {
-                "player_id": "4195",
-                "espn_id": 3050478,
-                "name": "Jake Elliott",
-                "position": "K",
-                "team": "PHI",
-                "age": 31,
-                "birth_date": "1995-01-21",
-                "college": "Memphis",
-                "height": "69",
-                "weight": "167",
-                "years_exp": 9,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 214
             },
             {
                 "player_id": "4217",
@@ -6987,6 +6971,22 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 72
+            },
+            {
+                "player_id": "5119",
+                "espn_id": 3124679,
+                "name": "Jason Sanders",
+                "position": "K",
+                "team": "NYJ",
+                "age": 31,
+                "birth_date": "1995-11-16",
+                "college": "New Mexico",
+                "height": "71",
+                "weight": "186",
+                "years_exp": 8,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 582
             },
             {
                 "player_id": "6794",
@@ -11033,7 +11033,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 130
             },
             {
@@ -11700,6 +11700,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 18, 2026 • 12:01 AM PT",
+        "transaction_id": "1439562304956940288",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "jonsung"
+        ],
+        "added": [
+            {
+                "name": "Jason Sanders",
+                "position": "K",
+                "team": "NYJ"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Jake Elliott",
+                "position": "K",
+                "team": "PHI"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 15,
