@@ -1,8 +1,46 @@
 {
   "team": "ganathan",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50814480/purdy-throws-dart-kittle-extend-49ers-lead",
+      "player": "Mac Jones",
+      "meta": "QB \u00b7 SF",
+      "date": "2026-12-18",
+      "author": "ESPN",
+      "text": "Purdy throws dart to Kittle to extend 49ers' lead",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873124",
+      "game_id": "401873124",
+      "game_time": "Q2 9:57",
+      "play_key": "401873124:4018731241249",
+      "played_at": "2026-12-18T02:02:50Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1280/dab5441d505e49b8a545c78147dc12ac1280.jpg",
+      "published": "2026-12-18T02:15:08Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50814195/christian-mccaffrey-races-sideline-50-yard-td",
+      "player": "Christian McCaffrey",
+      "meta": "RB \u00b7 SF",
+      "date": "2026-12-18",
+      "author": "ESPN",
+      "text": "Christian McCaffrey races up sideline for 50-yard TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873124",
+      "game_id": "401873124",
+      "game_time": "Q1 10:36",
+      "play_key": "401873124:401873124331",
+      "played_at": "2026-12-18T01:27:37Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/e071183ba3964c16920e79e3e0dab5b31256/e071183ba3964c16920e79e3e0dab5b31256.jpg",
+      "published": "2026-12-18T01:40:13Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/e071183b-a396-4c16-920e-79e3e0dab5b3/e071183b-a396-4c16-920e-79e3e0dab5b3.mp4"
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50785861/jaguars-deny-mason-rudolph-dk-metcalf-fourth-down",
       "player": "DK Metcalf",
@@ -185,7 +223,7 @@
       "published": "2026-12-13T22:59:50Z",
       "video": "https://video.twimg.com/amplify_video/2132248834168516608/vid/avc1/1920x1080/ya-yE8deOGuRiy8W.mp4",
       "author_name": "San Francisco 49ers",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2133337119078944768/XFiunQUW_normal.jpg",
       "author_verified": true
     },
     {

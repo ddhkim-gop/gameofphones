@@ -1,6 +1,6 @@
 {
   "team": "IconicJH",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -223,7 +223,7 @@
       "published": "2026-12-11T04:17:53Z",
       "video": "https://video.twimg.com/amplify_video/2131241986485075968/vid/avc1/1920x1080/sb9cj1c9hWVn_koH.mp4",
       "author_name": "New England Patriots",
-      "avatar": "https://pbs.twimg.com/profile_images/2130376679306461184/EVlKAkGt_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -244,7 +244,7 @@
       "published": "2026-12-11T03:47:10Z",
       "video": "https://video.twimg.com/amplify_video/2131234218151673856/vid/avc1/1920x1080/00K-sYCrljnwCsjZ.mp4",
       "author_name": "New England Patriots",
-      "avatar": "https://pbs.twimg.com/profile_images/2130376679306461184/EVlKAkGt_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
