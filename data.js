@@ -6204,7 +6204,7 @@ window.__STATIC_DATA__ = {
                 "name": "Jayden Daniels",
                 "position": "QB",
                 "team": "WAS",
-                "age": 25,
+                "age": 26,
                 "birth_date": "2000-12-18",
                 "college": "LSU",
                 "height": "76",
@@ -6905,7 +6905,7 @@ window.__STATIC_DATA__ = {
                 "weight": "231",
                 "years_exp": 12,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 60
             },
             {
@@ -10348,7 +10348,7 @@ window.__STATIC_DATA__ = {
                 "name": "Jack Bech",
                 "position": "WR",
                 "team": "LV",
-                "age": 23,
+                "age": 24,
                 "birth_date": "2002-12-18",
                 "college": "TCU",
                 "height": "73",
@@ -10524,7 +10524,7 @@ window.__STATIC_DATA__ = {
                 "name": "De'Zhaun Stribling",
                 "position": "WR",
                 "team": "SF",
-                "age": 23,
+                "age": 24,
                 "birth_date": "2002-12-18",
                 "college": "Ole Miss",
                 "height": "74",
@@ -10873,7 +10873,7 @@ window.__STATIC_DATA__ = {
                 "weight": "210",
                 "years_exp": 1,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": "Out",
                 "search_rank": 179
             },
             {
@@ -11033,7 +11033,7 @@ window.__STATIC_DATA__ = {
                 "weight": "215",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 130
             },
             {
