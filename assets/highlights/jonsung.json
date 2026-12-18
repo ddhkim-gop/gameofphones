@@ -1,8 +1,27 @@
 {
   "team": "jonsung",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50814480/purdy-throws-dart-kittle-extend-49ers-lead",
+      "player": "George Kittle",
+      "meta": "TE \u00b7 SF",
+      "date": "2026-12-18",
+      "author": "ESPN",
+      "text": "Purdy throws dart to Kittle to extend 49ers' lead",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873124",
+      "game_id": "401873124",
+      "game_time": "Q2 9:57",
+      "play_key": "401873124:4018731241249",
+      "played_at": "2026-12-18T02:02:50Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1280/dab5441d505e49b8a545c78147dc12ac1280.jpg",
+      "published": "2026-12-18T02:15:08Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4"
+    },
     {
       "url": "https://x.com/packers/status/2132325851521749164",
       "player": "Jordan Love",
@@ -124,7 +143,7 @@
       "published": "2026-12-13T22:34:50Z",
       "video": "https://video.twimg.com/amplify_video/2132242777442492416/vid/avc1/1920x1080/Tb-_GEyBZrBjqdTf.mp4",
       "author_name": "San Francisco 49ers",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2133337119078944768/XFiunQUW_normal.jpg",
       "author_verified": true
     },
     {

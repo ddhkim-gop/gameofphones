@@ -1,8 +1,27 @@
 {
   "team": "velmixon",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50814480/purdy-throws-dart-kittle-extend-49ers-lead",
+      "player": "Jaxson Dart",
+      "meta": "QB \u00b7 NYG",
+      "date": "2026-12-18",
+      "author": "ESPN",
+      "text": "Purdy throws dart to Kittle to extend 49ers' lead",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873124",
+      "game_id": "401873124",
+      "game_time": "Q2 9:57",
+      "play_key": "401873124:4018731241249",
+      "played_at": "2026-12-18T02:02:50Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1280/dab5441d505e49b8a545c78147dc12ac1280.jpg",
+      "published": "2026-12-18T02:15:08Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4"
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50775303/jaxon-smith-njigba-takes-3rd-td-89-yards-house",
       "player": "Drew Lock",
@@ -276,21 +295,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.jpg",
       "published": "2026-12-13T20:32:26Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50737023/inside-joe-burrow-mindset-ahead-showdown-chiefs",
-      "player": "Joe Burrow",
-      "meta": "QB \u00b7 CIN",
-      "date": "2026-12-10",
-      "author": "ESPN",
-      "text": "Inside Joe Burrow's mindset ahead of showdown with Chiefs. Ben Baby examines how the Bengals can get their offense back on track against the Chiefs.",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873119",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.jpg",
-      "published": "2026-12-10T01:45:21Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.mp4"
     }
   ]
 }

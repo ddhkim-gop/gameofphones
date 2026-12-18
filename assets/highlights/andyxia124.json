@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -284,6 +284,23 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/9b229085-cc79-4794-adcb-833310100b69/9b229085-cc79-4794-adcb-833310100b69.jpg",
       "published": "2026-12-13T18:18:25Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/9b229085-cc79-4794-adcb-833310100b69/9b229085-cc79-4794-adcb-833310100b69.mp4"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/TJw4B7PFNp8",
+      "player": "Drake London",
+      "meta": "WR \u00b7 ATL",
+      "date": "2026-12-17",
+      "author": "AtlantaFalcons",
+      "text": "Drake London loves a spin move #nfl #falcons #drakelondon",
+      "verified": false,
+      "faves": 55,
+      "secs": 46,
+      "poster": "https://i.ytimg.com/vi/TJw4B7PFNp8/hqdefault.jpg",
+      "published": "2026-12-17T15:58:13Z",
+      "youtube": "TJw4B7PFNp8",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50785082/dk-metcalf-creates-separation-travis-hunter-big-gain",
