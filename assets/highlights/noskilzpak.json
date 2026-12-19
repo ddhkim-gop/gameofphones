@@ -1,6 +1,6 @@
 {
   "team": "NoSkilzPak",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -265,48 +265,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/bd6f69039dc64ab4963cfe81c1151bbf808/bd6f69039dc64ab4963cfe81c1151bbf808.jpg",
       "published": "2026-12-13T18:25:26Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/bd6f6903-9dc6-4ab4-963c-fe81c1151bbf/bd6f6903-9dc6-4ab4-963c-fe81c1151bbf.mp4"
-    },
-    {
-      "url": "https://x.com/Patriots/status/2131242038083407892",
-      "player": "Romeo Doubs",
-      "meta": "WR \u00b7 NE",
-      "date": "2026-12-11",
-      "author": "Patriots",
-      "text": "DeVito &amp; Doubs move the chains.\n\n\ud83d\udcfa Prime",
-      "verified": true,
-      "faves": 195,
-      "secs": 9,
-      "game_id": "401873109",
-      "game_time": "Q4 4:04",
-      "play_key": "401873109:4018731093769",
-      "played_at": "2026-12-11T04:03:50Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131241986485075968/img/7uiiEMBJTiC6nj8k.jpg",
-      "published": "2026-12-11T04:17:53Z",
-      "video": "https://video.twimg.com/amplify_video/2131241986485075968/vid/avc1/1920x1080/sb9cj1c9hWVn_koH.mp4",
-      "author_name": "New England Patriots",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/Patriots/status/2131209349628678550",
-      "player": "Romeo Doubs",
-      "meta": "WR \u00b7 NE",
-      "date": "2026-12-11",
-      "author": "Patriots",
-      "text": "Romeo with a gain of 21!\n\n\ud83d\udcfa Prime",
-      "verified": true,
-      "faves": 473,
-      "secs": 10,
-      "game_id": "401873109",
-      "game_time": "Q2 3:41",
-      "play_key": "401873109:4018731091366",
-      "played_at": "2026-12-11T02:07:02Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131209088935792640/img/HO3gMtttTK0LuNNR.jpg",
-      "published": "2026-12-11T02:07:59Z",
-      "video": "https://video.twimg.com/amplify_video/2131209088935792640/vid/avc1/1920x1080/dbvRnhtj-ySJ9Dw-.mp4",
-      "author_name": "New England Patriots",
-      "avatar": "",
-      "author_verified": true
     }
   ]
 }
