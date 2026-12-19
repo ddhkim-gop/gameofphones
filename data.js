@@ -7176,8 +7176,8 @@ window.__STATIC_DATA__ = {
                 "height": "73",
                 "weight": "225",
                 "years_exp": 4,
-                "status": "Inactive",
-                "injury_status": "IR",
+                "status": "Active",
+                "injury_status": null,
                 "search_rank": 122
             }
         ]
@@ -22601,7 +22601,7 @@ window.__STATIC_DATA__ = {
             {
                 "name": "Beaux Collins",
                 "position": "WR",
-                "team": "ATL"
+                "team": null
             }
         ],
         "faab": 0,
