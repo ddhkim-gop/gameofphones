@@ -5873,6 +5873,22 @@ window.__STATIC_DATA__ = {
                 "search_rank": 688
             },
             {
+                "player_id": "1433",
+                "espn_id": 16339,
+                "name": "Brandon McManus",
+                "position": "K",
+                "team": "LAR",
+                "age": 35,
+                "birth_date": "1991-07-25",
+                "college": "Temple",
+                "height": "75",
+                "weight": "201",
+                "years_exp": 13,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 674
+            },
+            {
                 "player_id": "2449",
                 "espn_id": 2976212,
                 "name": "Stefon Diggs",
@@ -6047,22 +6063,6 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 68
-            },
-            {
-                "player_id": "7042",
-                "espn_id": 3917232,
-                "name": "Tyler Bass",
-                "position": "K",
-                "team": "BUF",
-                "age": 29,
-                "birth_date": "1997-02-14",
-                "college": "Georgia Southern",
-                "height": "70",
-                "weight": "183",
-                "years_exp": 6,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 288
             },
             {
                 "player_id": "7562",
@@ -8491,7 +8491,7 @@ window.__STATIC_DATA__ = {
                 "weight": "232",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 647
             },
             {
@@ -9527,7 +9527,7 @@ window.__STATIC_DATA__ = {
                 "weight": "208",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 527
             },
             {
@@ -10739,7 +10739,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 101
             }
         ]
@@ -11177,7 +11177,7 @@ window.__STATIC_DATA__ = {
                 "weight": "227",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 58
             },
             {
@@ -11684,6 +11684,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 19, 2026 • 1:40 PM PT",
+        "transaction_id": "1440130752711753728",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "spiffster"
+        ],
+        "added": [
+            {
+                "name": "Brandon McManus",
+                "position": "K",
+                "team": "LAR"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Tyler Bass",
+                "position": "K",
+                "team": "BUF"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 15,
