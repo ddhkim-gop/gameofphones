@@ -208,23 +208,25 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50772297/patrick-mahomes-fires-strike-cyrus-allen-38-yard-td",
+      "url": "https://x.com/Chiefs/status/2132207741854773489",
       "player": "Patrick Mahomes",
       "meta": "QB \u00b7 KC",
       "date": "2026-12-13",
-      "author": "ESPN",
-      "text": "Patrick Mahomes fires a strike to Cyrus Allen for a 38-yard TD",
+      "author": "Chiefs",
+      "text": "13 GETS IN ON THE 13TH\u203c\ufe0f\n\n@PatrickMahomes + #ProBowlVote \n@cyrusallen_ + #ProBowlVote",
       "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873119",
+      "faves": 1777,
+      "secs": 39,
       "game_id": "401873119",
       "game_time": "Q3 0:14",
       "play_key": "401873119:4018731193100",
       "played_at": "2026-12-13T20:13:07Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/d0aaa56e6d6543c2be1b9d3ac74ef125994/d0aaa56e6d6543c2be1b9d3ac74ef125994.jpg",
-      "published": "2026-12-13T20:50:38Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/d0aaa56e-6d65-43c2-be1b-9d3ac74ef125/d0aaa56e-6d65-43c2-be1b-9d3ac74ef125.mp4"
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132207467345899520/img/7o6rstiUSB_VtbFk.jpg",
+      "published": "2026-12-13T20:15:14Z",
+      "video": "https://video.twimg.com/amplify_video/2132207467345899520/vid/avc1/1920x1080/F75K1eG-tJzCSS6w.mp4",
+      "author_name": "Kansas City Chiefs",
+      "avatar": "https://pbs.twimg.com/profile_images/2007106813859184640/FWg8XWsT_normal.jpg",
+      "author_verified": true
     },
     {
       "url": "https://x.com/NFL/status/2132206728079090141",
@@ -486,6 +488,21 @@
       "author_name": "Carolina Panthers",
       "avatar": "",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes",
+      "player": "Patrick Mahomes",
+      "meta": "QB \u00b7 KC",
+      "date": "2026-12-17",
+      "author": "ESPN",
+      "text": "Why Taylor Lewan, Adam Schefter aren't counting out Patrick Mahomes",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873139",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.jpg",
+      "published": "2026-12-17T14:47:10Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2132253742963777570",

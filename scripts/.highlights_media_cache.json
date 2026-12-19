@@ -6597,6 +6597,12 @@
   "published": "2026-12-15T05:09:01Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes": {
+  "espn_game": "401873139",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.jpg",
+  "published": "2026-12-17T14:47:10Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50814195/christian-mccaffrey-races-sideline-50-yard-td": {
   "espn_game": "401873124",
   "game_id": "401873124",
@@ -11509,6 +11515,11 @@
   "poster": "https://i.ytimg.com/vi/XmmQmPoU2UE/hqdefault.jpg",
   "published": "2026-11-29T18:00:30Z",
   "youtube": "XmmQmPoU2UE"
+ },
+ "https://www.youtube.com/shorts/XmnUD-pw_ok": {
+  "poster": "https://i.ytimg.com/vi/XmnUD-pw_ok/hqdefault.jpg",
+  "published": "2026-12-18T20:30:08Z",
+  "youtube": "XmnUD-pw_ok"
  },
  "https://www.youtube.com/shorts/Xr4mmMQN7y0": {
   "game_id": "401873077",
@@ -26134,6 +26145,29 @@
   "published": "2026-12-18T03:05:01Z",
   "video": "https://video.twimg.com/amplify_video/2133760114645778432/vid/avc1/1920x1080/UbKO8HRdtxkcJlU1.mp4"
  },
+ "https://x.com/NFL/status/2134415395264311717": {
+  "game_id": "401873125",
+  "game_time": "Q1 1:03",
+  "play_key": "401873125:401873125699",
+  "played_at": "2026-12-19T22:25:47Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134415149335486464/img/VPxEY9Kph0xJQOiD.jpg",
+  "published": "2026-12-19T22:27:40Z",
+  "video": "https://video.twimg.com/amplify_video/2134415149335486464/vid/avc1/1920x1080/Qn_t4PbMS3rjBY3b.mp4"
+ },
+ "https://x.com/NFL/status/2134417479946658215": {
+  "game_id": "401873125",
+  "game_time": "Q2 11:13",
+  "play_key": "401873125:401873125936",
+  "played_at": "2026-12-19T22:34:09Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134417178741088256/img/GJwJlL_q6L9YFx4F.jpg",
+  "published": "2026-12-19T22:35:57Z",
+  "video": "https://video.twimg.com/amplify_video/2134417178741088256/vid/avc1/1920x1080/ivL4d9MTY2ab5Jba.mp4"
+ },
+ "https://x.com/NFL/status/2134417965781303767": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134417248505004032/img/Jxv2UYIj_IJpcJs-.jpg",
+  "published": "2026-12-19T22:37:53Z",
+  "video": "https://video.twimg.com/amplify_video/2134417248505004032/vid/avc1/1920x1080/7TkD6RAxfnve3iRg.mp4"
+ },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2098241229179981824/vid/avc1/1920x1080/Z9YA4l2bMWqkTm7Y.mp4?tag=29"
@@ -27158,6 +27192,11 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2133280881964154880/img/lQUOZPNqAXXGe37p.jpg",
   "published": "2026-12-16T19:20:26Z",
   "video": "https://video.twimg.com/amplify_video/2133280881964154880/vid/avc1/1080x1920/d_F-pTiVEw-3DJR-.mp4"
+ },
+ "https://x.com/NFLonFOX/status/2134396958676533424": {
+  "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2134396891659952128/pu/img/G7RFusJ8LyEdO2t7.jpg",
+  "published": "2026-12-19T21:14:24Z",
+  "video": "https://video.twimg.com/ext_tw_video/2134396891659952128/pu/vid/avc1/1280x720/8PKWyqwY3Yu0hcdj.mp4?tag=12"
  },
  "https://x.com/Panthers/status/2111884278594191399": {
   "game_id": "401872998",
@@ -28403,6 +28442,16 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132265658209726465/img/GPlubKiywNOEyiac.jpg",
   "published": "2026-12-14T00:05:32Z",
   "video": "https://video.twimg.com/amplify_video/2132265658209726465/vid/avc1/1920x1080/ty4b2AIQOkQFjb4g.mp4"
+ },
+ "https://x.com/Seahawks/status/2134399699004129321": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134399359764590592/img/gGdUgPyK9CYMS05R.jpg",
+  "published": "2026-12-19T21:25:18Z",
+  "video": "https://video.twimg.com/amplify_video/2134399359764590592/vid/avc1/1080x1920/NB3QdC5y6joIxxTP.mp4"
+ },
+ "https://x.com/Seahawks/status/2134399978839687547": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134399893384880128/img/LqaZCBMVo_T-cDl4.jpg",
+  "published": "2026-12-19T21:26:24Z",
+  "video": "https://video.twimg.com/amplify_video/2134399893384880128/vid/avc1/1080x1920/J_0k194eoR2PoD89.mp4"
  },
  "https://x.com/Titans/status/2106795220092281013": {
   "game_id": "401872973",
