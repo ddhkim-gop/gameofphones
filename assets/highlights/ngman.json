@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50834592/dandre-swift-scoots-bears-td",
+      "player": "D'Andre Swift",
+      "meta": "RB \u00b7 CHI",
+      "date": "2026-12-20",
+      "author": "ESPN",
+      "text": "D'Andre Swift scoots in for a Bears TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873126",
+      "game_id": "401873126",
+      "game_time": "Q4 7:58",
+      "play_key": "401873126:4018731263591",
+      "played_at": "2026-12-20T03:59:54Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/c2f0d77c748a4f29a74fc5bc8b8778a41410/c2f0d77c748a4f29a74fc5bc8b8778a41410.jpg",
+      "published": "2026-12-20T04:09:49Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c2f0d77c-748a-4f29-a74f-c5bc8b8778a4/c2f0d77c-748a-4f29-a74f-c5bc8b8778a4.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50832405/sam-darnold-finds-cooper-kupp-go-ahead-seahawks-td",
       "player": "Cooper Kupp",
       "meta": "WR \u00b7 SEA",
