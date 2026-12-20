@@ -6953,7 +6953,7 @@ window.__STATIC_DATA__ = {
                 "weight": "233",
                 "years_exp": 8,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 10
             },
             {
@@ -7177,7 +7177,7 @@ window.__STATIC_DATA__ = {
                 "weight": "225",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 122
             }
         ]
@@ -9215,7 +9215,7 @@ window.__STATIC_DATA__ = {
                 "espn_id": null,
                 "name": "Jaleel McLaughlin",
                 "position": "RB",
-                "team": null,
+                "team": "LAC",
                 "age": 26,
                 "birth_date": "2000-09-13",
                 "college": "Youngstown State",
@@ -10921,7 +10921,7 @@ window.__STATIC_DATA__ = {
                 "weight": "192",
                 "years_exp": 0,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 392
             },
             {
