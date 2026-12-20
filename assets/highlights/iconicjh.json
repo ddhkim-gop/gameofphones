@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2134464301041873393",
+      "player": "Rome Odunze",
+      "meta": "WR \u00b7 CHI",
+      "date": "2026-12-20",
+      "author": "NFL",
+      "text": "Williams scrambles and hits Odunze for 27\n\nCHIvsBUF on CBS/Paramount+\u2028Stream on @NFLPlus",
+      "verified": true,
+      "faves": 677,
+      "secs": 14,
+      "game_id": "401873126",
+      "game_time": "Q1 8:01",
+      "play_key": "401873126:401873126485",
+      "played_at": "2026-12-20T01:40:47Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134464224814596097/img/SD_6I8TQRyA-v4lx.jpg",
+      "published": "2026-12-20T01:42:00Z",
+      "video": "https://video.twimg.com/amplify_video/2134464224814596097/vid/avc1/1920x1080/g11TNk1UPeBnMoEa.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50785412/bhayshul-tuten-takes-direct-snap-end-zone-jags",
       "player": "Bhayshul Tuten",
       "meta": "RB \u00b7 JAX",

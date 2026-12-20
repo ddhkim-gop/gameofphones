@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50832405/sam-darnold-finds-cooper-kupp-go-ahead-seahawks-td",
+      "player": "Cooper Kupp",
+      "meta": "WR \u00b7 SEA",
+      "date": "2026-12-20",
+      "author": "ESPN",
+      "text": "Live on FOX: Sam Darnold finds Cooper Kupp for go-ahead Seahawks TD. Sam Darnold finds Cooper Kupp for go-ahead Seahawks TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873125",
+      "game_id": "401873125",
+      "game_time": "Q4 10:07",
+      "play_key": "401873125:4018731253007",
+      "played_at": "2026-12-20T00:17:18Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/db02777f344847a3a9c92215b3b4d0f71195/db02777f344847a3a9c92215b3b4d0f71195.jpg",
+      "published": "2026-12-20T00:31:01Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/db02777f-3448-47a3-a9c9-2215b3b4d0f7/db02777f-3448-47a3-a9c9-2215b3b4d0f7.mp4"
+    },
+    {
       "url": "https://x.com/packers/status/2132315566597685293",
       "player": "Christian Watson",
       "meta": "WR \u00b7 GB",
