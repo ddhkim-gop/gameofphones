@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/BuffaloBills/status/2134501303199945193",
+      "player": "Keon Coleman",
+      "meta": "WR \u00b7 BUF",
+      "date": "2026-12-20",
+      "author": "BuffaloBills",
+      "text": "AGENT 0\u203c\ufe0f\n\n\ud83d\udcfa: CBS",
+      "verified": true,
+      "faves": 780,
+      "secs": 22,
+      "game_id": "401873126",
+      "game_time": "Q4 4:48",
+      "play_key": "401873126:4018731263779",
+      "played_at": "2026-12-20T04:07:10Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134501078519484416/img/509bmLpbWXh3ioat.jpg",
+      "published": "2026-12-20T04:09:02Z",
+      "video": "https://video.twimg.com/amplify_video/2134501078519484416/vid/avc1/1920x1080/pIXU8UPiXqGQM7kt.mp4",
+      "author_name": "Buffalo Bills",
+      "avatar": "https://pbs.twimg.com/profile_images/2132898869037932545/_-d9MtYv_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50832405/sam-darnold-finds-cooper-kupp-go-ahead-seahawks-td",
       "player": "Drew Lock",
       "meta": "QB \u00b7 SEA",
