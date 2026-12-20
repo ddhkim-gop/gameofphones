@@ -6697,7 +6697,7 @@ window.__STATIC_DATA__ = {
                 "weight": "246",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 503
             },
             {
@@ -7065,7 +7065,7 @@ window.__STATIC_DATA__ = {
                 "weight": "170",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 33
             },
             {
@@ -9227,22 +9227,6 @@ window.__STATIC_DATA__ = {
                 "search_rank": 698
             },
             {
-                "player_id": "11588",
-                "espn_id": null,
-                "name": "Jawhar Jordan",
-                "position": "RB",
-                "team": "HOU",
-                "age": 27,
-                "birth_date": "1999-08-18",
-                "college": "Louisville",
-                "height": "70",
-                "weight": "185",
-                "years_exp": 2,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 643
-            },
-            {
                 "player_id": "11589",
                 "espn_id": null,
                 "name": "Trey Benson",
@@ -9531,22 +9515,6 @@ window.__STATIC_DATA__ = {
                 "search_rank": 527
             },
             {
-                "player_id": "13424",
-                "espn_id": null,
-                "name": "Seth McGowan",
-                "position": "RB",
-                "team": "IND",
-                "age": 25,
-                "birth_date": "2001-10-23",
-                "college": "Kentucky",
-                "height": "72",
-                "weight": "223",
-                "years_exp": 0,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 375
-            },
-            {
                 "player_id": "13477",
                 "espn_id": null,
                 "name": "Colbie Young",
@@ -9561,6 +9529,54 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 644
+            },
+            {
+                "player_id": "13516",
+                "espn_id": null,
+                "name": "Max Bredeson",
+                "position": "RB",
+                "team": "MIN",
+                "age": 24,
+                "birth_date": "2002-10-04",
+                "college": "Michigan",
+                "height": "74",
+                "weight": "252",
+                "years_exp": 0,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 549
+            },
+            {
+                "player_id": "13554",
+                "espn_id": null,
+                "name": "CJ Williams",
+                "position": "WR",
+                "team": "JAX",
+                "age": 23,
+                "birth_date": "2003-10-23",
+                "college": "Stanford",
+                "height": "73",
+                "weight": "205",
+                "years_exp": 0,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 688
+            },
+            {
+                "player_id": "13580",
+                "espn_id": null,
+                "name": "Carsen Ryan",
+                "position": "TE",
+                "team": "CLE",
+                "age": 23,
+                "birth_date": "2003-08-21",
+                "college": "BYU",
+                "height": "75",
+                "weight": "255",
+                "years_exp": 0,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 600
             },
             {
                 "player_id": "5906",
@@ -9609,22 +9625,6 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 687
-            },
-            {
-                "player_id": "8122",
-                "espn_id": null,
-                "name": "Zonovan Knight",
-                "position": "RB",
-                "team": "ARI",
-                "age": 25,
-                "birth_date": "2001-04-11",
-                "college": "NC State",
-                "height": "71",
-                "weight": "210",
-                "years_exp": 4,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 669
             },
             {
                 "player_id": "8142",
@@ -10739,7 +10739,7 @@ window.__STATIC_DATA__ = {
                 "weight": "220",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 101
             }
         ]
@@ -10777,7 +10777,7 @@ window.__STATIC_DATA__ = {
                 "weight": "209",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Questionable",
                 "search_rank": 686
             },
             {
@@ -11684,6 +11684,90 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 19, 2026 • 8:53 PM PT",
+        "transaction_id": "1440239642010984448",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "paddleham"
+        ],
+        "added": [
+            {
+                "name": "CJ Williams",
+                "position": "WR",
+                "team": "JAX"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Zonovan Knight",
+                "position": "RB",
+                "team": "ARI"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 19, 2026 • 8:52 PM PT",
+        "transaction_id": "1440239460917727232",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "paddleham"
+        ],
+        "added": [
+            {
+                "name": "Max Bredeson",
+                "position": "RB",
+                "team": "MIN"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Seth McGowan",
+                "position": "RB",
+                "team": "IND"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 19, 2026 • 8:51 PM PT",
+        "transaction_id": "1440239307058085888",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "paddleham"
+        ],
+        "added": [
+            {
+                "name": "Carsen Ryan",
+                "position": "TE",
+                "team": "CLE"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Jawhar Jordan",
+                "position": "RB",
+                "team": "HOU"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 15,
