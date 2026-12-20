@@ -65,7 +65,7 @@
   "verified": true
  },
  "Browns": {
-  "avatar": "",
+  "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
   "name": "Cleveland Browns",
   "verified": true
  },
@@ -110,12 +110,12 @@
   "verified": true
  },
  "Colts": {
-  "avatar": "",
+  "avatar": "https://pbs.twimg.com/profile_images/2119807214407897088/QsbT0-qM_normal.jpg",
   "name": "Indianapolis Colts",
   "verified": true
  },
  "Commanders": {
-  "avatar": "https://pbs.twimg.com/profile_images/2125832425984946176/xrNbPqW2_normal.png",
+  "avatar": "",
   "name": "Washington Commanders",
   "verified": true
  },
@@ -145,7 +145,7 @@
   "verified": false
  },
  "Eagles": {
-  "avatar": "https://pbs.twimg.com/profile_images/2132883388059021312/1Gg1vusP_normal.jpg",
+  "avatar": "",
   "name": "Philadelphia Eagles",
   "verified": true
  },
@@ -195,7 +195,7 @@
   "verified": true
  },
  "Jaguars": {
-  "avatar": "https://pbs.twimg.com/profile_images/2130690769564352512/aCEViFvd_normal.jpg",
+  "avatar": "",
   "name": "Jacksonville Jaguars",
   "verified": true
  },
@@ -315,7 +315,7 @@
   "verified": true
  },
  "Seahawks": {
-  "avatar": "https://pbs.twimg.com/profile_images/2131087879531331585/ufW8DJGR_normal.jpg",
+  "avatar": "",
   "name": "Seattle Seahawks",
   "verified": true
  },
@@ -380,7 +380,7 @@
   "verified": true
  },
  "packers": {
-  "avatar": "https://pbs.twimg.com/profile_images/2130342067716902912/qywBFiFN_normal.jpg",
+  "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
   "name": "Green Bay Packers",
   "verified": true
  },
