@@ -30,7 +30,7 @@
       "author": "Broncos",
       "text": "That's a TD\u203c\ufe0f\n\n#ProBowlVote + @PatBryant",
       "verified": true,
-      "faves": 968,
+      "faves": 1173,
       "secs": 18,
       "game_id": "401873137",
       "game_time": "Q2 3:46",
@@ -40,7 +40,7 @@
       "published": "2026-12-20T22:34:28Z",
       "video": "https://video.twimg.com/amplify_video/2134778893597081600/vid/avc1/1920x1080/-kPOAB2lORv8KF5S.mp4",
       "author_name": "Denver Broncos",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2112577385640116224/VdpaQL_v_normal.jpg",
       "author_verified": true
     },
     {
@@ -86,25 +86,23 @@
       "author_verified": true
     },
     {
-      "url": "https://x.com/Broncos/status/2134770384893628551",
+      "url": "https://www.espn.com/video/clip/_/id/50841536/jonah-coleman-dives-broncos-td",
       "player": "Jonah Coleman",
       "meta": "RB \u00b7 DEN",
       "date": "2026-12-20",
-      "author": "Broncos",
-      "text": "The rook finds the end zone \ud83d\ude4c\n\n\ud83d\udcfa: CBS | @jonahcoleman8",
+      "author": "ESPN",
+      "text": "Jonah Coleman dives in for a Broncos TD",
       "verified": true,
-      "faves": 961,
-      "secs": 15,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873137",
       "game_id": "401873137",
       "game_time": "Q2 14:56",
       "play_key": "401873137:401873137874",
       "played_at": "2026-12-20T21:57:09Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134770229041598464/img/N8Z1THdoFYsRmyyt.jpg",
-      "published": "2026-12-20T21:58:16Z",
-      "video": "https://video.twimg.com/amplify_video/2134770229041598464/vid/avc1/1920x1080/MSXiXwIFoh9YOrTW.mp4",
-      "author_name": "Denver Broncos",
-      "avatar": "",
-      "author_verified": true
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/d9274b86-556d-4973-8880-8afbf63fef2d/d9274b86-556d-4973-8880-8afbf63fef2d.jpg",
+      "published": "2026-12-20T22:17:27Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/d9274b86-556d-4973-8880-8afbf63fef2d/d9274b86-556d-4973-8880-8afbf63fef2d.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50840160/jayden-daniels-puts-commanders-ahead-21-yard-td-pass-antonio-williams",

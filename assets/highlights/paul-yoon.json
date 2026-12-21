@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Broncos/status/2134806644811055276",
+      "player": "Troy Franklin",
+      "meta": "WR \u00b7 DEN",
+      "date": "2026-12-21",
+      "author": "Broncos",
+      "text": "The Oregon connection \ud83d\udcaa\n\n\ud83d\udcfa: CBS",
+      "verified": true,
+      "faves": 1323,
+      "secs": 7,
+      "game_id": "401873137",
+      "game_time": "Q4 0:40",
+      "play_key": "401873137:4018731374163",
+      "played_at": "2026-12-21T00:20:58Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134806400027234304/img/YUZoaL7hGu1WDa7q.jpg",
+      "published": "2026-12-21T00:22:21Z",
+      "video": "https://video.twimg.com/amplify_video/2134806400027234304/vid/avc1/1920x1080/dEYXrdcFTUsCT9Wm.mp4",
+      "author_name": "Denver Broncos",
+      "avatar": "https://pbs.twimg.com/profile_images/2112577385640116224/VdpaQL_v_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.youtube.com/shorts/2eKuhjS3KIs",
       "player": "Zachariah Branch",
       "meta": "WR \u00b7 ATL",

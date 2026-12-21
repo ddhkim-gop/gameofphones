@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/RamsNFL/status/2134799853272310090",
+      "player": "CJ Daniels",
+      "meta": "WR \u00b7 LAR",
+      "date": "2026-12-20",
+      "author": "RamsNFL",
+      "text": "This CJ Daniels Jr. toe tap \ud83d\ude2e\u200d\ud83d\udca8\n\n\ud83d\udcfa @NFLonCBS | #ProBowlVote",
+      "verified": true,
+      "faves": 559,
+      "secs": 12,
+      "game_id": "401873136",
+      "game_time": "Q4 7:50",
+      "play_key": "401873136:4018731363139",
+      "played_at": "2026-12-20T23:53:09Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134799527735652352/img/IzszgWtHwdDMbioE.jpg",
+      "published": "2026-12-20T23:55:22Z",
+      "video": "https://video.twimg.com/amplify_video/2134799527735652352/vid/avc1/1920x1080/OUcFRh1w4jKPDvcP.mp4",
+      "author_name": "Los Angeles Rams",
+      "avatar": "https://pbs.twimg.com/profile_images/2129610538846171136/NW_P9xgB_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50842678/harrison-wallace-iii-gets-cardinals-board-42-yard-td",
       "player": "Harrison Wallace III",
       "meta": "WR \u00b7 ARI",

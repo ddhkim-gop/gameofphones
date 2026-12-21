@@ -5214,6 +5214,20 @@
   "text": "Live on CBS: Dak Prescott keeps it himself for a Cowboys TD",
   "url": "https://www.espn.com/video/clip/_/id/50841474/dak-prescott-keeps-a-cowboys-td"
  },
+ "https://www.espn.com/video/clip/_/id/50841536/jonah-coleman-dives-broncos-td": {
+  "author": "ESPN",
+  "author_url": "https://www.espn.com",
+  "date": "2026-12-20",
+  "text": "Jonah Coleman dives in for a Broncos TD",
+  "url": "https://www.espn.com/video/clip/_/id/50841536/jonah-coleman-dives-broncos-td"
+ },
+ "https://www.espn.com/video/clip/_/id/50841537/fernando-mendoza-finds-tre-tucker-raiders-touchdown": {
+  "author": "ESPN",
+  "author_url": "https://www.espn.com",
+  "date": "2026-12-20",
+  "text": "Fernando Mendoza finds Tre Tucker for a Raiders touchdown",
+  "url": "https://www.espn.com/video/clip/_/id/50841537/fernando-mendoza-finds-tre-tucker-raiders-touchdown"
+ },
  "https://www.espn.com/video/clip/_/id/50841773/blake-corum-plows-end-zone-rams-td": {
   "author": "ESPN",
   "author_url": "https://www.espn.com",
@@ -5227,6 +5241,13 @@
   "date": "2026-12-20",
   "text": "Dak Prescott goes over the top for his second TD",
   "url": "https://www.espn.com/video/clip/_/id/50841977/dak-prescott-goes-top-second-td"
+ },
+ "https://www.espn.com/video/clip/_/id/50842566/fernando-mendoza-dodges-multiple-tackles-unbelievable-56-yard-td-run": {
+  "author": "ESPN",
+  "author_url": "https://www.espn.com",
+  "date": "2026-12-20",
+  "text": "Fernando Mendoza dodges multiple tackles on unbelievable 56-yard TD run",
+  "url": "https://www.espn.com/video/clip/_/id/50842566/fernando-mendoza-dodges-multiple-tackles-unbelievable-56-yard-td-run"
  },
  "https://www.espn.com/video/clip/_/id/50842667/cade-klubnik-finds-garrett-wilson-1-yard-td": {
   "author": "ESPN",
@@ -20359,7 +20380,7 @@
   "author": "Broncos",
   "author_url": "https://x.com/Broncos",
   "date": "2026-12-20",
-  "faves": 961,
+  "faves": 1010,
   "secs": 15,
   "text": "The rook finds the end zone \ud83d\ude4c\n\n\ud83d\udcfa: CBS | @jonahcoleman8",
   "url": "https://x.com/Broncos/status/2134770384893628551"
@@ -20368,7 +20389,7 @@
   "author": "Broncos",
   "author_url": "https://x.com/Broncos",
   "date": "2026-12-20",
-  "faves": 968,
+  "faves": 1173,
   "secs": 18,
   "text": "That's a TD\u203c\ufe0f\n\n#ProBowlVote + @PatBryant",
   "url": "https://x.com/Broncos/status/2134779493760008593"
@@ -20377,10 +20398,19 @@
   "author": "Broncos",
   "author_url": "https://x.com/Broncos",
   "date": "2026-12-20",
-  "faves": 747,
+  "faves": 926,
   "secs": 17,
   "text": "\ud83d\udd1f\u27a1\ufe0f1\ufe0f\u20e37\ufe0f\u20e3 for 6\ufe0f\u20e3\n\n\ud83d\udcfa: CBS",
   "url": "https://x.com/Broncos/status/2134790120184349140"
+ },
+ "https://x.com/Broncos/status/2134806644811055276": {
+  "author": "Broncos",
+  "author_url": "https://x.com/Broncos",
+  "date": "2026-12-21",
+  "faves": 1323,
+  "secs": 7,
+  "text": "The Oregon connection \ud83d\udcaa\n\n\ud83d\udcfa: CBS",
+  "url": "https://x.com/Broncos/status/2134806644811055276"
  },
  "https://x.com/Browns/status/2114409075064582482": {
   "author": "Browns",
@@ -33745,7 +33775,7 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-12-20",
-  "faves": 284,
+  "faves": 313,
   "secs": 10,
   "text": "CJ Daniels reeled it in and kept his feet in bounds!\n\nDALvsLAR on CBS/Paramount+\nStream on @NFLPlus",
   "url": "https://x.com/NFL/status/2134799642630279486"
@@ -33754,7 +33784,7 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-12-20",
-  "faves": 546,
+  "faves": 584,
   "secs": 8,
   "text": "Konata Mumpfield adds to the Rams' lead!\n\nDALvsLAR on CBS/Paramount+\nStream on @NFLPlus",
   "url": "https://x.com/NFL/status/2134800264683241976"
@@ -33763,7 +33793,7 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-12-21",
-  "faves": 530,
+  "faves": 635,
   "secs": 8,
   "text": "George Pickens throwing blocks \ud83d\ude24\n\nDALvsLAR on CBS/Paramount+\nStream on @NFLPlus",
   "url": "https://x.com/NFL/status/2134802060348723546"
@@ -33772,7 +33802,7 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-12-21",
-  "faves": 166,
+  "faves": 195,
   "secs": 10,
   "text": "Colby Parkinson moves the sticks in crunch time\n\nDALvsLAR on CBS/Paramount+\nStream on @NFLPlus",
   "url": "https://x.com/NFL/status/2134804445351624950"
@@ -33781,7 +33811,7 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-12-21",
-  "faves": 438,
+  "faves": 531,
   "secs": 11,
   "text": "Blake Corum with a first down to secure the win! \n\nHe has 150 rushing yards today.",
   "url": "https://x.com/NFL/status/2134805875097588104"
@@ -33790,10 +33820,28 @@
   "author": "NFL",
   "author_url": "https://x.com/NFL",
   "date": "2026-12-21",
-  "faves": 993,
+  "faves": 2585,
   "secs": 100,
   "text": "How Bo Nix and the @Broncos secured ANOTHER comeback win \ud83d\udc34",
   "url": "https://x.com/NFL/status/2134812494405521776"
+ },
+ "https://x.com/NFL/status/2134816400879632406": {
+  "author": "NFL",
+  "author_url": "https://x.com/NFL",
+  "date": "2026-12-21",
+  "faves": 970,
+  "secs": 6,
+  "text": "had to give Fernando Mendoza props for his 56-yard TD \ud83e\udee1",
+  "url": "https://x.com/NFL/status/2134816400879632406"
+ },
+ "https://x.com/NFL/status/2134817661326696475": {
+  "author": "NFL",
+  "author_url": "https://x.com/NFL",
+  "date": "2026-12-21",
+  "faves": 447,
+  "secs": 15,
+  "text": "Bryce Young threading the needle \ud83c\udfaf @Panthers",
+  "url": "https://x.com/NFL/status/2134817661326696475"
  },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "author": "NFL Touchdown Videos",
@@ -36158,7 +36206,7 @@
   "author": "Raiders",
   "author_url": "https://x.com/Raiders",
   "date": "2026-12-20",
-  "faves": 1060,
+  "faves": 1198,
   "secs": 14,
   "text": "Deuce cuttin' loose \u270c\ufe0f\n\n#ProBowlVote + Ashton Jeanty\n\n#DENvsLV | \ud83d\udcfa CBS",
   "url": "https://x.com/Raiders/status/2134783011866763556"
@@ -36167,7 +36215,7 @@
   "author": "Raiders",
   "author_url": "https://x.com/Raiders",
   "date": "2026-12-20",
-  "faves": 2483,
+  "faves": 4403,
   "secs": 32,
   "text": "Run, Fernando, run \ud83c\udfc3\n\n#DENvsLV | \ud83d\udcfa CBS",
   "url": "https://x.com/Raiders/status/2134792223032263146"
@@ -36360,6 +36408,33 @@
   "secs": 15,
   "text": "Blake Corum powers his way in for six! \ud83d\udcaa\n\n\ud83d\udcfa @NFLonCBS | #ProBowlVote",
   "url": "https://x.com/RamsNFL/status/2134775442251100650"
+ },
+ "https://x.com/RamsNFL/status/2134795293061517316": {
+  "author": "RamsNFL",
+  "author_url": "https://x.com/RamsNFL",
+  "date": "2026-12-20",
+  "faves": 289,
+  "secs": 8,
+  "text": "2\ufe0f\u20e33\ufe0f\u20e3 to the end zone!\n\n\ud83d\udcfa @NFLonCBS | #ProBowlVote | Kyren Willams",
+  "url": "https://x.com/RamsNFL/status/2134795293061517316"
+ },
+ "https://x.com/RamsNFL/status/2134799853272310090": {
+  "author": "RamsNFL",
+  "author_url": "https://x.com/RamsNFL",
+  "date": "2026-12-20",
+  "faves": 559,
+  "secs": 12,
+  "text": "This CJ Daniels Jr. toe tap \ud83d\ude2e\u200d\ud83d\udca8\n\n\ud83d\udcfa @NFLonCBS | #ProBowlVote",
+  "url": "https://x.com/RamsNFL/status/2134799853272310090"
+ },
+ "https://x.com/RamsNFL/status/2134800640211927046": {
+  "author": "RamsNFL",
+  "author_url": "https://x.com/RamsNFL",
+  "date": "2026-12-20",
+  "faves": 339,
+  "secs": 16,
+  "text": "Okaaay Konata \ud83d\udd7a\n\n\ud83d\udcfa @NFLonCBS | #ProBowlVote | Konata Mumpfield",
+  "url": "https://x.com/RamsNFL/status/2134800640211927046"
  },
  "https://x.com/RapSheet/status/2096015690520023318": {
   "author": "Ian Rapoport",

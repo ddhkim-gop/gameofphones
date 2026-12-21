@@ -7065,6 +7065,26 @@
   "published": "2026-12-20T22:13:43Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/a1706b0d-1d0d-426f-8931-c84556e4dcbb/a1706b0d-1d0d-426f-8931-c84556e4dcbb.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50841536/jonah-coleman-dives-broncos-td": {
+  "espn_game": "401873137",
+  "game_id": "401873137",
+  "game_time": "Q2 14:56",
+  "play_key": "401873137:401873137874",
+  "played_at": "2026-12-20T21:57:09Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/d9274b86-556d-4973-8880-8afbf63fef2d/d9274b86-556d-4973-8880-8afbf63fef2d.jpg",
+  "published": "2026-12-20T22:17:27Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/d9274b86-556d-4973-8880-8afbf63fef2d/d9274b86-556d-4973-8880-8afbf63fef2d.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50841537/fernando-mendoza-finds-tre-tucker-raiders-touchdown": {
+  "espn_game": "401873137",
+  "game_id": "401873137",
+  "game_time": "Q2 12:12",
+  "play_key": "401873137:4018731371087",
+  "played_at": "2026-12-20T22:05:26Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.jpg",
+  "published": "2026-12-20T22:17:40Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50841773/blake-corum-plows-end-zone-rams-td": {
   "espn_game": "401873136",
   "game_id": "401873136",
@@ -7084,6 +7104,16 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/754fc81f-2215-4ffa-a2e1-c49ab1f83a48/754fc81f-2215-4ffa-a2e1-c49ab1f83a48.jpg",
   "published": "2026-12-20T22:50:09Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/754fc81f-2215-4ffa-a2e1-c49ab1f83a48/754fc81f-2215-4ffa-a2e1-c49ab1f83a48.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50842566/fernando-mendoza-dodges-multiple-tackles-unbelievable-56-yard-td-run": {
+  "espn_game": "401873137",
+  "game_id": "401873137",
+  "game_time": "Q3 8:42",
+  "play_key": "401873137:4018731372625",
+  "played_at": "2026-12-20T23:21:08Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/3ab067d6-6f24-4744-85f4-c92bef875b10/3ab067d6-6f24-4744-85f4-c92bef875b10.jpg",
+  "published": "2026-12-20T23:37:09Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/3ab067d6-6f24-4744-85f4-c92bef875b10/3ab067d6-6f24-4744-85f4-c92bef875b10.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50842667/cade-klubnik-finds-garrett-wilson-1-yard-td": {
   "espn_game": "401873135",
@@ -17573,6 +17603,15 @@
   "published": "2026-12-20T23:16:41Z",
   "video": "https://video.twimg.com/amplify_video/2134789831154929664/vid/avc1/1920x1080/w1reR2BFElzyQGo0.mp4"
  },
+ "https://x.com/Broncos/status/2134806644811055276": {
+  "game_id": "401873137",
+  "game_time": "Q4 0:40",
+  "play_key": "401873137:4018731374163",
+  "played_at": "2026-12-21T00:20:58Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134806400027234304/img/YUZoaL7hGu1WDa7q.jpg",
+  "published": "2026-12-21T00:22:21Z",
+  "video": "https://video.twimg.com/amplify_video/2134806400027234304/vid/avc1/1920x1080/dEYXrdcFTUsCT9Wm.mp4"
+ },
  "https://x.com/Browns/status/2114409075064582482": {
   "game_id": "401873013",
   "game_time": "Q1 5:32",
@@ -28040,6 +28079,16 @@
   "published": "2026-12-21T00:45:36Z",
   "video": "https://video.twimg.com/amplify_video/2134811311569780736/vid/avc1/1920x1080/xpVDmL5Pss-Mwry_.mp4"
  },
+ "https://x.com/NFL/status/2134816400879632406": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134816142413975552/img/o4Csgb6jXLF_Bzpt.jpg",
+  "published": "2026-12-21T01:01:07Z",
+  "video": "https://video.twimg.com/amplify_video/2134816142413975552/vid/avc1/1080x1920/EF2bQ9mxa7tJfGkL.mp4"
+ },
+ "https://x.com/NFL/status/2134817661326696475": {
+  "poster": "https://pbs.twimg.com/media/HaBlUujbYAAp5Xw.jpg",
+  "published": "2026-12-21T01:06:08Z",
+  "video": "https://video.twimg.com/amplify_video/2134817013235404800/vid/avc1/1080x1920/BfYN3f5YRgxCn6nD.mp4"
+ },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2098241229179981824/vid/avc1/1920x1080/Z9YA4l2bMWqkTm7Y.mp4?tag=29"
@@ -29776,6 +29825,33 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2134775119323320320/img/IVkNxdP1VxMjcygn.jpg",
   "published": "2026-12-20T22:18:22Z",
   "video": "https://video.twimg.com/amplify_video/2134775119323320320/vid/avc1/1920x1080/WB-xGMLx4BfbbF96.mp4"
+ },
+ "https://x.com/RamsNFL/status/2134795293061517316": {
+  "game_id": "401873136",
+  "game_time": "Q3 0:32",
+  "play_key": "401873136:4018731362733",
+  "played_at": "2026-12-20T23:33:32Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134794473809043456/img/7ymHbLNPnVMYj_g5.jpg",
+  "published": "2026-12-20T23:37:15Z",
+  "video": "https://video.twimg.com/amplify_video/2134794473809043456/vid/avc1/1920x1080/Z8BFVi2ei-1Xo0Rf.mp4"
+ },
+ "https://x.com/RamsNFL/status/2134799853272310090": {
+  "game_id": "401873136",
+  "game_time": "Q4 7:50",
+  "play_key": "401873136:4018731363139",
+  "played_at": "2026-12-20T23:53:09Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134799527735652352/img/IzszgWtHwdDMbioE.jpg",
+  "published": "2026-12-20T23:55:22Z",
+  "video": "https://video.twimg.com/amplify_video/2134799527735652352/vid/avc1/1920x1080/OUcFRh1w4jKPDvcP.mp4"
+ },
+ "https://x.com/RamsNFL/status/2134800640211927046": {
+  "game_id": "401873136",
+  "game_time": "Q4 5:13",
+  "play_key": "401873136:4018731363248",
+  "played_at": "2026-12-20T23:55:57Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2134800167434059776/img/mcfzdyoko72yXQp8.jpg",
+  "published": "2026-12-20T23:58:29Z",
+  "video": "https://video.twimg.com/amplify_video/2134800167434059776/vid/avc1/1920x1080/60mf-4UrBoJyW9HJ.mp4"
  },
  "https://x.com/Ravens/status/2106793972064465325": {
   "game_id": "401872973",
