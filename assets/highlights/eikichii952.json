@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Vikings/status/2134827817426723254",
+      "player": "Jordan Addison",
+      "meta": "WR \u00b7 MIN",
+      "date": "2026-12-21",
+      "author": "Vikings",
+      "text": "THREEEEEEEEE\n\n#ProBowlVote @KirkCousins8 Jordan Addison\n\n\ud83d\udcfa: @SNFonNBC",
+      "verified": true,
+      "faves": 1194,
+      "secs": 45,
+      "game_id": "401873138",
+      "game_time": "Q1 3:27",
+      "play_key": "401873138:401873138599",
+      "played_at": "2026-12-21T01:41:42Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134827586710540288/img/mTY232WEz373jgHH.jpg",
+      "published": "2026-12-21T01:46:29Z",
+      "video": "https://video.twimg.com/amplify_video/2134827586710540288/vid/avc1/1920x1080/DcQdB7Y2jz5_CeoQ.mp4",
+      "author_name": "Minnesota Vikings",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50842769/braelon-allen-punches-td-jets",
       "player": "Braelon Allen",
       "meta": "RB \u00b7 NYJ",
