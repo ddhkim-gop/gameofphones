@@ -5339,20 +5339,20 @@ window.__STATIC_DATA__ = {
                 "search_rank": 39
             },
             {
-                "player_id": "12787",
-                "espn_id": null,
-                "name": "Josh Williams",
-                "position": "RB",
-                "team": "TB",
-                "age": 25,
-                "birth_date": "2001-06-09",
-                "college": "LSU",
-                "height": "69",
-                "weight": "210",
-                "years_exp": 1,
+                "player_id": "1264",
+                "espn_id": 15683,
+                "name": "Justin Tucker",
+                "position": "K",
+                "team": "KC",
+                "age": 37,
+                "birth_date": "1989-11-21",
+                "college": "Texas",
+                "height": "72",
+                "weight": "191",
+                "years_exp": 14,
                 "status": "Active",
                 "injury_status": null,
-                "search_rank": 655
+                "search_rank": 660
             },
             {
                 "player_id": "13301",
@@ -5591,7 +5591,7 @@ window.__STATIC_DATA__ = {
                 "weight": "202",
                 "years_exp": 5,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 7
             },
             {
@@ -11684,6 +11684,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 20, 2026 • 8:54 PM PT",
+        "transaction_id": "1440602288547700736",
+        "type": "free_agent",
+        "status": "complete",
+        "teams": [
+            "ddhk"
+        ],
+        "added": [
+            {
+                "name": "Justin Tucker",
+                "position": "K",
+                "team": "KC"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Josh Williams",
+                "position": "RB",
+                "team": "TB"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": null
+    },
     {
         "season": "2026",
         "week": 15,
