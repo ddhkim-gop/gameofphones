@@ -7829,7 +7829,7 @@ window.__STATIC_DATA__ = {
                 "weight": "223",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Out",
                 "search_rank": 591
             },
             {
@@ -9121,7 +9121,7 @@ window.__STATIC_DATA__ = {
                 "weight": "248",
                 "years_exp": 7,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 128
             },
             {
@@ -9392,7 +9392,7 @@ window.__STATIC_DATA__ = {
                 "name": "Ty Simpson",
                 "position": "QB",
                 "team": "LAR",
-                "age": 23,
+                "age": 24,
                 "birth_date": "2002-12-21",
                 "college": "Alabama",
                 "height": "74",
