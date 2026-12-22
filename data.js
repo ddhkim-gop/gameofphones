@@ -7717,7 +7717,7 @@ window.__STATIC_DATA__ = {
                 "weight": "210",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 656
             },
             {
@@ -8069,7 +8069,7 @@ window.__STATIC_DATA__ = {
                 "weight": "225",
                 "years_exp": 4,
                 "status": "Active",
-                "injury_status": null,
+                "injury_status": "Doubtful",
                 "search_rank": 679
             },
             {
@@ -8117,7 +8117,7 @@ window.__STATIC_DATA__ = {
                 "weight": "185",
                 "years_exp": 3,
                 "status": "Active",
-                "injury_status": "Questionable",
+                "injury_status": null,
                 "search_rank": 484
             },
             {
@@ -9056,8 +9056,8 @@ window.__STATIC_DATA__ = {
                 "height": "73",
                 "weight": "213",
                 "years_exp": 0,
-                "status": "Active",
-                "injury_status": null,
+                "status": "Inactive",
+                "injury_status": "IR",
                 "search_rank": 630
             },
             {
