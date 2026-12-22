@@ -1027,6 +1027,7 @@ https://www.youtube.com/shorts/S-Qq30wtpww
 https://www.youtube.com/shorts/S9otdMQOYT8
 https://www.youtube.com/shorts/SG3PdmR-kQg
 https://www.youtube.com/shorts/SHUAZLrNiFo
+https://www.youtube.com/shorts/SLeg7KaFmZ8
 https://www.youtube.com/shorts/SRMLuNPZMp0
 https://www.youtube.com/shorts/SWtfGkDKwj4
 https://www.youtube.com/shorts/SXxiXBesk68
@@ -1347,7 +1348,6 @@ https://x.com/BuffaloBills/status/2129650663927730530
 https://x.com/BuffaloBills/status/2129692498473660756
 https://x.com/BuffaloBills/status/2129720564310794660
 https://x.com/BuffaloBills/status/2129726791170297889
-https://x.com/BuffaloBills/status/2132350429262758325
 https://x.com/BuffaloBills/status/2134489376541335962
 https://x.com/BuffaloBills/status/2134491214317576221
 https://x.com/BuffaloBills/status/2134496669504868582
@@ -1706,6 +1706,7 @@ https://x.com/NFL/status/2135194257719972238
 https://x.com/NFL/status/2135228666758246878
 https://x.com/NFL/status/2135229014851870736
 https://x.com/NFL/status/2135234787577332093
+https://x.com/NFL/status/2135249246660247937
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1814,6 +1815,7 @@ https://x.com/Patriots/status/2129700522479308970
 https://x.com/Patriots/status/2129704532003168656
 https://x.com/Patriots/status/2135184821752082912
 https://x.com/Patriots/status/2135228471487975764
+https://x.com/Patriots/status/2135242107505824116
 https://x.com/Philouimette_/status/2098217922950783404
 https://x.com/RCBTweets/status/2095858475142390244
 https://x.com/Raiders/status/2134783011866763556
