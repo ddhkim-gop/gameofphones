@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50854725/tommy-devito-td-pass-hunter-henry-wins-patriots",
+      "player": "Trevor Lawrence",
+      "meta": "QB \u00b7 JAX",
+      "date": "2026-12-22",
+      "author": "ESPN",
+      "text": "Tommy Devito's TD pass to Hunter Henry wins it for Patriots",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873139",
+      "game_id": "401873139",
+      "game_time": "Q4 0:08",
+      "play_key": "401873139:4018731394374",
+      "played_at": "2026-12-22T04:17:50Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.jpg",
+      "published": "2026-12-22T04:21:34Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.mp4"
+    },
+    {
       "url": "https://x.com/NFL/status/2135194257719972238",
       "player": "Travis Kelce",
       "meta": "TE \u00b7 KC",
@@ -11,7 +30,7 @@
       "author": "NFL",
       "text": "That Mahomes and Kelce connection \ud83d\ude0c\n\nNEvsKC on ESPN/ABC\nStream on @NFLPlus",
       "verified": true,
-      "faves": 1241,
+      "faves": 1485,
       "secs": 10,
       "game_id": "401873139",
       "game_time": "Q2 10:39",
@@ -39,7 +58,7 @@
       "game_time": "Q1 14:23",
       "play_key": "401873139:401873139114",
       "played_at": "2026-12-22T01:18:08Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/7a1912c4-6edd-40dc-978b-752459e593b5/7a1912c4-6edd-40dc-978b-752459e593b5.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/7a1912c46edd40dc978b752459e593b51317/7a1912c46edd40dc978b752459e593b51317.jpg",
       "published": "2026-12-22T02:43:44Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/7a1912c4-6edd-40dc-978b-752459e593b5/7a1912c4-6edd-40dc-978b-752459e593b5.mp4"
     },
@@ -334,21 +353,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.jpg",
       "published": "2026-12-15T04:49:47Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50786518/travis-hunter-addresses-field-exchange-dk-metcalf",
-      "player": "Trevor Lawrence",
-      "meta": "QB \u00b7 JAX",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "Travis Hunter addresses on-field exchange with DK Metcalf",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.jpg",
-      "published": "2026-12-15T05:09:01Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.mp4"
     }
   ]
 }

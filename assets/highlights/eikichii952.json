@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50854725/tommy-devito-td-pass-hunter-henry-wins-patriots",
+      "player": "Travis Hunter",
+      "meta": "DB \u00b7 JAX",
+      "date": "2026-12-22",
+      "author": "ESPN",
+      "text": "Tommy Devito's TD pass to Hunter Henry wins it for Patriots",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873139",
+      "game_id": "401873139",
+      "game_time": "Q4 0:08",
+      "play_key": "401873139:4018731394374",
+      "played_at": "2026-12-22T04:17:50Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.jpg",
+      "published": "2026-12-22T04:21:34Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.mp4"
+    },
+    {
       "url": "https://x.com/NFL/status/2134862733187363221",
       "player": "T.J. Hockenson",
       "meta": "TE \u00b7 MIN",
@@ -203,21 +222,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/b72ec1033c6d4743867c62fc894160a71345/b72ec1033c6d4743867c62fc894160a71345.jpg",
       "published": "2026-12-15T02:14:05Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50786409/dk-metcalf-travis-hunter-get-chippy-fourth-quarter",
-      "player": "Travis Hunter",
-      "meta": "DB \u00b7 JAX",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "DK Metcalf and Travis Hunter get chippy in the fourth quarter",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.jpg",
-      "published": "2026-12-15T04:49:47Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.mp4"
     }
   ]
 }

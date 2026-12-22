@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50854725/tommy-devito-td-pass-hunter-henry-wins-patriots",
+      "player": "Hunter Henry",
+      "meta": "TE \u00b7 NE",
+      "date": "2026-12-22",
+      "author": "ESPN",
+      "text": "Tommy Devito's TD pass to Hunter Henry wins it for Patriots",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873139",
+      "game_id": "401873139",
+      "game_time": "Q4 0:08",
+      "play_key": "401873139:4018731394374",
+      "played_at": "2026-12-22T04:17:50Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.jpg",
+      "published": "2026-12-22T04:21:34Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50853467/tommy-devito-finds-wide-open-eli-raridon-opening-patriots-td",
       "player": "Eli Raridon",
       "meta": "TE \u00b7 NE",
