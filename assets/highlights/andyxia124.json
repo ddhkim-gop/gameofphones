@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -23,6 +23,25 @@
       "author_name": "Detroit Lions",
       "avatar": "https://pbs.twimg.com/profile_images/2124918223527170048/75olEatQ_normal.jpg",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50844323/jahmyr-gibbs-finds-seam-end-zone-detroit",
+      "player": "Jahmyr Gibbs",
+      "meta": "RB \u00b7 DET",
+      "date": "2026-12-21",
+      "author": "ESPN",
+      "text": "Jahmyr Gibbs finds a seam into the end zone for Detroit. Jahmyr Gibbs finds a seam into the end zone for Detroit ",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873138",
+      "game_id": "401873138",
+      "game_time": "Q2 13:36",
+      "play_key": "401873138:401873138892",
+      "played_at": "2026-12-21T01:54:30Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/54e7941429de490d9073eb08ae64315f1278/54e7941429de490d9073eb08ae64315f1278.jpg",
+      "published": "2026-12-21T02:06:00Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/54e79414-29de-490d-9073-eb08ae64315f/54e79414-29de-490d-9073-eb08ae64315f.mp4"
     },
     {
       "url": "https://x.com/RamsNFL/status/2134799853272310090",
@@ -198,27 +217,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.jpg",
       "published": "2026-12-15T04:02:17Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.mp4"
-    },
-    {
-      "url": "https://x.com/packers/status/2132297185957949458",
-      "player": "Josh Jacobs",
-      "meta": "RB \u00b7 GB",
-      "date": "2026-12-14",
-      "author": "packers",
-      "text": "TOUCHDOWN GREEN BAY\n\n#ProBowlVote | Josh Jacobs\n\n\ud83d\udcfa: NBC",
-      "verified": true,
-      "faves": 1154,
-      "secs": 6,
-      "game_id": "401873122",
-      "game_time": "Q2 14:57",
-      "play_key": "401873122:4018731221044",
-      "played_at": "2026-12-14T02:09:31Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132297018701705216/img/N9QhNENl2dSjGztP.jpg",
-      "published": "2026-12-14T02:10:39Z",
-      "video": "https://video.twimg.com/amplify_video/2132297018701705216/vid/avc1/1920x1080/k9UdCyArPTyydMsR.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50839263/drake-london-exits-game-concussion",

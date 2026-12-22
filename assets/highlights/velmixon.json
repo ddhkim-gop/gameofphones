@@ -1,8 +1,27 @@
 {
   "team": "velmixon",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50853467/tommy-devito-finds-wide-open-eli-raridon-opening-patriots-td",
+      "player": "Eli Raridon",
+      "meta": "TE \u00b7 NE",
+      "date": "2026-12-22",
+      "author": "ESPN",
+      "text": "Tommy DeVito finds a wide open Eli Raridon for opening Patriots TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873139",
+      "game_id": "401873139",
+      "game_time": "Q1 9:49",
+      "play_key": "401873139:401873139329",
+      "played_at": "2026-12-22T01:23:53Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/eac9f205-b40b-41aa-8c55-663a7a65942a/eac9f205-b40b-41aa-8c55-663a7a65942a.jpg",
+      "published": "2026-12-22T01:36:26Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/eac9f205-b40b-41aa-8c55-663a7a65942a/eac9f205-b40b-41aa-8c55-663a7a65942a.mp4"
+    },
     {
       "url": "https://x.com/Raiders/status/2134792223032263146",
       "player": "Fernando Mendoza",
@@ -20,8 +39,8 @@
       "poster": "https://pbs.twimg.com/amplify_video_thumb/2134791517692952576/img/b2gj6YIHKnKR4KMD.jpg",
       "published": "2026-12-20T23:25:03Z",
       "video": "https://video.twimg.com/amplify_video/2134791517692952576/vid/avc1/1920x1080/unxSJ_4mDIUymyX0.mp4",
-      "author_name": "Las Vegas Raiders",
-      "avatar": "https://pbs.twimg.com/profile_images/1846312316486537220/UXydCG21_normal.jpg",
+      "author_name": "Raiders",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -41,8 +60,8 @@
       "poster": "https://pbs.twimg.com/amplify_video_thumb/2134782841573793792/img/sS4a8yRAUhAsvUCD.jpg",
       "published": "2026-12-20T22:48:27Z",
       "video": "https://video.twimg.com/amplify_video/2134782841573793792/vid/avc1/1920x1080/0010U8idDsrCVH-e.mp4",
-      "author_name": "Las Vegas Raiders",
-      "avatar": "https://pbs.twimg.com/profile_images/1846312316486537220/UXydCG21_normal.jpg",
+      "author_name": "Raiders",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -60,7 +79,7 @@
       "game_time": "Q2 12:12",
       "play_key": "401873137:4018731371087",
       "played_at": "2026-12-20T22:05:26Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/2200f74381a64048b6cf611f5b1ab7281226/2200f74381a64048b6cf611f5b1ab7281226.jpg",
       "published": "2026-12-20T22:17:40Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.mp4"
     },

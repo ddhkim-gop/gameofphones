@@ -1,6 +1,6 @@
 {
   "team": "ganathan",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -101,7 +101,7 @@
       "published": "2026-12-20T20:24:52Z",
       "video": "https://video.twimg.com/amplify_video/2134746727366221824/vid/avc1/1920x1080/nCOO5K_Nc5-gpUF5.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -160,7 +160,7 @@
       "published": "2026-12-20T18:06:36Z",
       "video": "https://video.twimg.com/amplify_video/2134711965645783040/vid/avc1/1920x1080/omT_fIVmnNG6q6_W.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -345,44 +345,21 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.mp4"
     },
     {
-      "url": "https://x.com/packers/status/2132325851521749164",
-      "player": "Matthew Golden",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-14",
-      "author": "packers",
-      "text": "What a night for this guy\n\nRT to #ProBowlVote | Matthew Golden\n\n\ud83d\udcfa: NBC",
-      "verified": true,
-      "faves": 2015,
-      "secs": 15,
-      "game_id": "401873122",
-      "game_time": "Q4 9:59",
-      "play_key": "401873122:4018731223454",
-      "played_at": "2026-12-14T04:02:47Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132325619882971136/img/BO-_822LsSpOouwz.jpg",
-      "published": "2026-12-14T04:04:34Z",
-      "video": "https://video.twimg.com/amplify_video/2132325619882971136/vid/avc1/1920x1080/SgQ_P4qQ7cx-CF7t.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
+      "url": "https://www.youtube.com/shorts/kNz5yZe04ME",
+      "player": "Harold Fannin Jr.",
+      "meta": "TE \u00b7 CLE",
+      "date": "2026-12-21",
+      "author": "Browns",
+      "text": "an absolute DAWG\ud83d\ude24 #ProBowlVote x Harold Fannin Jr watch more highlights on clevelandbrowns.com",
+      "verified": false,
+      "faves": 370,
+      "secs": 124,
+      "poster": "https://i.ytimg.com/vi/kNz5yZe04ME/hqdefault.jpg",
+      "published": "2026-12-21T19:30:01Z",
+      "youtube": "kNz5yZe04ME",
+      "author_name": "Cleveland Browns",
+      "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50776901/matthew-golden-speeds-end-zone-untouched-packers-td",
-      "player": "Matthew Golden",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-14",
-      "author": "ESPN",
-      "text": "Matthew Golden speeds into end zone untouched for a Packers TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873122",
-      "game_id": "401873122",
-      "game_time": "Q2 2:49",
-      "play_key": "401873122:4018731221869",
-      "played_at": "2026-12-14T02:44:44Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/5accfa6a586444a5b4bde2506b8c8b3a1316/5accfa6a586444a5b4bde2506b8c8b3a1316.jpg",
-      "published": "2026-12-14T02:54:21Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50785082/dk-metcalf-creates-separation-travis-hunter-big-gain",
@@ -428,23 +405,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.jpg",
       "published": "2026-12-15T05:09:01Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.mp4"
-    },
-    {
-      "url": "https://x.com/NFL/status/2132325799147835670",
-      "player": "Matthew Golden",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-14",
-      "author": "NFL",
-      "text": "Two TDs for Matthew Golden \u203c\ufe0f\n\nBUFvsGB on NBC/Peacock\nStream on @NFLPlus",
-      "verified": false,
-      "faves": 1075,
-      "secs": 12,
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132325563306262528/img/FdBbg1_9mhm4hEd6.jpg",
-      "published": "2026-12-14T04:04:21Z",
-      "video": "https://video.twimg.com/amplify_video/2132325563306262528/vid/avc1/1920x1080/VaHnH9g5ylRsEypS.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
     }
   ]
 }

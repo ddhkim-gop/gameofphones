@@ -1,6 +1,6 @@
 {
   "team": "ngman",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -25,23 +25,25 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50842799/dak-prescott-dives-goal-line-pull-cowboys-closer",
+      "url": "https://www.youtube.com/shorts/UvxEM5HSXfg",
       "player": "Dak Prescott",
       "meta": "QB \u00b7 DAL",
       "date": "2026-12-20",
-      "author": "ESPN",
-      "text": "Dak Prescott dives across the goal line to pull Cowboys closer",
+      "author": "dallascowboys",
+      "text": "Make that 3 TDs for 4\ufe0f\u20e3 | \ud83d\udcfa: #DALvsLAR on CBS\ud83d\udcf2:Stream on NFL+\u00a0|#DallasCowboys #DakPrescott #shorts",
       "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873136",
+      "faves": 12,
+      "secs": 13,
       "game_id": "401873136",
       "game_time": "Q4 10:54",
       "play_key": "401873136:4018731362985",
       "played_at": "2026-12-20T23:45:47Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/9cde4d06-c4b9-486c-a2da-7d7a37192df3/9cde4d06-c4b9-486c-a2da-7d7a37192df3.jpg",
-      "published": "2026-12-20T23:57:00Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/9cde4d06-c4b9-486c-a2da-7d7a37192df3/9cde4d06-c4b9-486c-a2da-7d7a37192df3.mp4"
+      "poster": "https://i.ytimg.com/vi/UvxEM5HSXfg/hqdefault.jpg",
+      "published": "2026-12-20T23:55:26Z",
+      "youtube": "UvxEM5HSXfg",
+      "author_name": "Dallas Cowboys",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://x.com/Broncos/status/2134790120184349140",
@@ -110,7 +112,7 @@
       "meta": "RB \u00b7 LAR",
       "date": "2026-12-20",
       "author": "ESPN",
-      "text": "Live on CBS: Blake Corum plows into the end zone for a Rams TD. Live on CBS: Blake Corum plows into the end zone for a Rams TD ",
+      "text": "Blake Corum plows into the end zone for a Rams TD. Blake Corum plows into the end zone for a Rams TD ",
       "verified": true,
       "faves": 0,
       "secs": 0,
@@ -129,7 +131,7 @@
       "meta": "QB \u00b7 DAL",
       "date": "2026-12-20",
       "author": "ESPN",
-      "text": "Live on CBS: Dak Prescott keeps it himself for a Cowboys TD",
+      "text": "Dak Prescott keeps it himself for a Cowboys TD",
       "verified": true,
       "faves": 0,
       "secs": 0,
@@ -240,25 +242,19 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/db02777f-3448-47a3-a9c9-2215b3b4d0f7/db02777f-3448-47a3-a9c9-2215b3b4d0f7.mp4"
     },
     {
-      "url": "https://x.com/packers/status/2132315566597685293",
-      "player": "Christian Watson",
-      "meta": "WR \u00b7 GB",
-      "date": "2026-12-14",
-      "author": "packers",
-      "text": "That was fun!\n\nRT to #ProBowlVote | Jordan Love &amp; Christian Watson\n\n\ud83d\udcfa: NBC",
+      "url": "https://www.espn.com/video/clip/_/id/50843289/george-pickens-rises-filthy-snag-two-defenders",
+      "player": "Dak Prescott",
+      "meta": "QB \u00b7 DAL",
+      "date": "2026-12-21",
+      "author": "ESPN",
+      "text": "George Pickens rises for a filthy snag over two defenders. George Pickens rises for a filthy snag over two defenders ",
       "verified": true,
-      "faves": 1932,
-      "secs": 15,
-      "game_id": "401873122",
-      "game_time": "Q3 10:23",
-      "play_key": "401873122:4018731222554",
-      "played_at": "2026-12-14T03:22:24Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132315405314142208/img/Ffubvt1w4G6vP7ny.jpg",
-      "published": "2026-12-14T03:23:42Z",
-      "video": "https://video.twimg.com/amplify_video/2132315405314142208/vid/avc1/1920x1080/rUEHY79LuSxtgBXw.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
-      "author_verified": true
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873136",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.jpg",
+      "published": "2026-12-21T00:29:04Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.mp4"
     },
     {
       "url": "https://www.youtube.com/shorts/GG-2cJYLJDo",
@@ -291,21 +287,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/34e66425-3b9f-4dfc-8e97-9b1a2258e089/34e66425-3b9f-4dfc-8e97-9b1a2258e089.jpg",
       "published": "2026-12-20T21:34:58Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/34e66425-3b9f-4dfc-8e97-9b1a2258e089/34e66425-3b9f-4dfc-8e97-9b1a2258e089.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50775335/blake-corum-breaks-free-huge-rams-gain",
-      "player": "Blake Corum",
-      "meta": "RB \u00b7 LAR",
-      "date": "2026-12-14",
-      "author": "ESPN",
-      "text": "Blake Corum breaks free for a huge Rams gain",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873120",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/51f1f09c-ffa1-49b6-bc2f-2e95104411d8/51f1f09c-ffa1-49b6-bc2f-2e95104411d8.jpg",
-      "published": "2026-12-14T00:18:38Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/51f1f09c-ffa1-49b6-bc2f-2e95104411d8/51f1f09c-ffa1-49b6-bc2f-2e95104411d8.mp4"
     }
   ]
 }
