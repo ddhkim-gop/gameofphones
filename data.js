@@ -7817,22 +7817,6 @@ window.__STATIC_DATA__ = {
                 "search_rank": 27
             },
             {
-                "player_id": "11648",
-                "espn_id": null,
-                "name": "Kedon Slovis",
-                "position": "QB",
-                "team": "ARI",
-                "age": 25,
-                "birth_date": "2001-04-11",
-                "college": "BYU",
-                "height": "74",
-                "weight": "223",
-                "years_exp": 2,
-                "status": "Active",
-                "injury_status": "Out",
-                "search_rank": 591
-            },
-            {
                 "player_id": "11783",
                 "espn_id": null,
                 "name": "Ryan Flournoy",
@@ -7959,6 +7943,22 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 670
+            },
+            {
+                "player_id": "13424",
+                "espn_id": null,
+                "name": "Seth McGowan",
+                "position": "RB",
+                "team": "IND",
+                "age": 25,
+                "birth_date": "2001-10-23",
+                "college": "Kentucky",
+                "height": "72",
+                "weight": "223",
+                "years_exp": 0,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 375
             },
             {
                 "player_id": "6783",
@@ -10765,20 +10765,20 @@ window.__STATIC_DATA__ = {
                 "search_rank": 58
             },
             {
-                "player_id": "11577",
+                "player_id": "11630",
                 "espn_id": null,
-                "name": "Will Shipley",
-                "position": "RB",
-                "team": "PHI",
-                "age": 24,
-                "birth_date": "2002-08-29",
-                "college": "Clemson",
-                "height": "71",
-                "weight": "209",
+                "name": "Roman Wilson",
+                "position": "WR",
+                "team": "PIT",
+                "age": 25,
+                "birth_date": "2001-06-19",
+                "college": "Michigan",
+                "height": "72",
+                "weight": "192",
                 "years_exp": 2,
                 "status": "Active",
-                "injury_status": "Questionable",
-                "search_rank": 686
+                "injury_status": null,
+                "search_rank": 688
             },
             {
                 "player_id": "11792",
@@ -10891,22 +10891,6 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 212
-            },
-            {
-                "player_id": "13322",
-                "espn_id": null,
-                "name": "Sam Roush",
-                "position": "TE",
-                "team": "CHI",
-                "age": 23,
-                "birth_date": "2003-09-06",
-                "college": "Stanford",
-                "height": "77",
-                "weight": "267",
-                "years_exp": 0,
-                "status": "Active",
-                "injury_status": null,
-                "search_rank": 630
             },
             {
                 "player_id": "13402",
@@ -11195,6 +11179,22 @@ window.__STATIC_DATA__ = {
                 "status": "Active",
                 "injury_status": null,
                 "search_rank": 13
+            },
+            {
+                "player_id": "8154",
+                "espn_id": null,
+                "name": "Brian Robinson Jr.",
+                "position": "RB",
+                "team": "ATL",
+                "age": 27,
+                "birth_date": "1999-03-22",
+                "college": "Alabama",
+                "height": "73",
+                "weight": "225",
+                "years_exp": 4,
+                "status": "Active",
+                "injury_status": null,
+                "search_rank": 80
             },
             {
                 "player_id": "8210",
@@ -11687,6 +11687,178 @@ window.__STATIC_DATA__ = {
     {
         "season": "2026",
         "week": 15,
+        "created": "Dec 22, 2026 • 11:15 PM PT",
+        "transaction_id": "1441362567338393600",
+        "type": "waiver",
+        "status": "failed",
+        "teams": [
+            "ganathan"
+        ],
+        "added": [
+            {
+                "name": "Roman Wilson",
+                "position": "WR",
+                "team": "PIT"
+            }
+        ],
+        "dropped": [],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "This player was claimed by another owner."
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 22, 2026 • 11:15 PM PT",
+        "transaction_id": "1441362551244869632",
+        "type": "waiver",
+        "status": "complete",
+        "teams": [
+            "ganathan"
+        ],
+        "added": [
+            {
+                "name": "Roman Wilson",
+                "position": "WR",
+                "team": "PIT"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Will Shipley",
+                "position": "RB",
+                "team": "PHI"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 22, 2026 • 11:15 PM PT",
+        "transaction_id": "1441362503190708224",
+        "type": "waiver",
+        "status": "failed",
+        "teams": [
+            "ganathan"
+        ],
+        "added": [
+            {
+                "name": "Roman Wilson",
+                "position": "WR",
+                "team": "PIT"
+            }
+        ],
+        "dropped": [],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "Unfortunately, your roster will have too many players after this transaction."
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 22, 2026 • 11:14 PM PT",
+        "transaction_id": "1441362342641139712",
+        "type": "waiver",
+        "status": "failed",
+        "teams": [
+            "ganathan"
+        ],
+        "added": [
+            {
+                "name": "Seth McGowan",
+                "position": "RB",
+                "team": "IND"
+            }
+        ],
+        "dropped": [],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "This player was claimed by another owner."
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 22, 2026 • 11:14 PM PT",
+        "transaction_id": "1441362264731951104",
+        "type": "waiver",
+        "status": "failed",
+        "teams": [
+            "ganathan"
+        ],
+        "added": [
+            {
+                "name": "Seth McGowan",
+                "position": "RB",
+                "team": "IND"
+            }
+        ],
+        "dropped": [],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "This player was claimed by another owner."
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 22, 2026 • 11:13 PM PT",
+        "transaction_id": "1441362024792588288",
+        "type": "waiver",
+        "status": "complete",
+        "teams": [
+            "ganathan"
+        ],
+        "added": [
+            {
+                "name": "Brian Robinson Jr.",
+                "position": "RB",
+                "team": "ATL"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Sam Roush",
+                "position": "TE",
+                "team": "CHI"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 22, 2026 • 9:03 AM PT",
+        "transaction_id": "1441148217864507392",
+        "type": "waiver",
+        "status": "complete",
+        "teams": [
+            "IconicJH"
+        ],
+        "added": [
+            {
+                "name": "Seth McGowan",
+                "position": "RB",
+                "team": "IND"
+            }
+        ],
+        "dropped": [
+            {
+                "name": "Kedon Slovis",
+                "position": "QB",
+                "team": "ARI"
+            }
+        ],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+        "season": "2026",
+        "week": 15,
         "created": "Dec 20, 2026 • 8:54 PM PT",
         "transaction_id": "1440602288547700736",
         "type": "free_agent",
@@ -11711,6 +11883,28 @@ window.__STATIC_DATA__ = {
         "faab": 0,
         "waiver_bid": 0,
         "notes": null
+    },
+    {
+        "season": "2026",
+        "week": 15,
+        "created": "Dec 20, 2026 • 7:07 AM PT",
+        "transaction_id": "1440394109436039168",
+        "type": "waiver",
+        "status": "failed",
+        "teams": [
+            "NoSkilzPak"
+        ],
+        "added": [
+            {
+                "name": "Seth McGowan",
+                "position": "RB",
+                "team": "IND"
+            }
+        ],
+        "dropped": [],
+        "faab": 0,
+        "waiver_bid": 0,
+        "notes": "This player was claimed by another owner."
     },
     {
         "season": "2026",
