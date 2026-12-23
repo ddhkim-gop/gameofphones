@@ -1,8 +1,27 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50854867/justin-tucker-convert-game-tying-fg-expires-chiefs",
+      "player": "Justin Tucker",
+      "meta": "K \u00b7 KC",
+      "date": "2026-12-22",
+      "author": "ESPN",
+      "text": "Justin Tucker can't convert game-tying FG as time expires for Chiefs. Justin Tucker can't convert game-tying FG as time expires for Chiefs ",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873139",
+      "game_id": "401873139",
+      "game_time": "Q3 6:09",
+      "play_key": "401873139:4018731392728",
+      "played_at": "2026-12-22T03:11:14Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_233345820_3802897/ss_20261221_233345820_3802897.jpg",
+      "published": "2026-12-22T04:33:45Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_233345820_3802897/ss_20261221_233345820_3802897.mp4"
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50853947/pat-mahomes-connects-travis-kelce-move-chains",
       "player": "Patrick Mahomes",

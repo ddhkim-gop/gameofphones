@@ -1,6 +1,6 @@
 {
   "team": "ganathan",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -326,25 +326,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/e071183b-a396-4c16-920e-79e3e0dab5b3/e071183b-a396-4c16-920e-79e3e0dab5b3.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50785861/jaguars-deny-mason-rudolph-dk-metcalf-fourth-down",
-      "player": "DK Metcalf",
-      "meta": "WR \u00b7 PIT",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "Jaguars deny Mason Rudolph and DK Metcalf on fourth down",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "game_id": "401873123",
-      "game_time": "Q4 6:52",
-      "play_key": "401873123:4018731233498",
-      "played_at": "2026-12-15T03:50:57Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.jpg",
-      "published": "2026-12-15T03:53:05Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/a1bb1464-4cb7-4c24-a613-46ec8935303f/a1bb1464-4cb7-4c24-a613-46ec8935303f.mp4"
-    },
-    {
       "url": "https://www.youtube.com/shorts/kNz5yZe04ME",
       "player": "Harold Fannin Jr.",
       "meta": "TE \u00b7 CLE",
@@ -360,51 +341,6 @@
       "author_name": "Cleveland Browns",
       "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50785082/dk-metcalf-creates-separation-travis-hunter-big-gain",
-      "player": "DK Metcalf",
-      "meta": "WR \u00b7 PIT",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "DK Metcalf creates separation from Travis Hunter for big gain",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/b72ec1033c6d4743867c62fc894160a71345/b72ec1033c6d4743867c62fc894160a71345.jpg",
-      "published": "2026-12-15T02:14:05Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50786409/dk-metcalf-travis-hunter-get-chippy-fourth-quarter",
-      "player": "DK Metcalf",
-      "meta": "WR \u00b7 PIT",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "DK Metcalf and Travis Hunter get chippy in the fourth quarter",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.jpg",
-      "published": "2026-12-15T04:49:47Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50786518/travis-hunter-addresses-field-exchange-dk-metcalf",
-      "player": "DK Metcalf",
-      "meta": "WR \u00b7 PIT",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "Travis Hunter addresses on-field exchange with DK Metcalf",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.jpg",
-      "published": "2026-12-15T05:09:01Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.mp4"
     }
   ]
 }

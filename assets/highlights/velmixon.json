@@ -1,6 +1,6 @@
 {
   "team": "velmixon",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -9,7 +9,7 @@
       "meta": "TE \u00b7 NE",
       "date": "2026-12-22",
       "author": "ESPN",
-      "text": "Tommy Devito's TD pass to Hunter Henry wins it for Patriots",
+      "text": "Tommy DeVito's TD pass to Hunter Henry wins it for Patriots",
       "verified": true,
       "faves": 0,
       "secs": 0,
@@ -18,7 +18,7 @@
       "game_time": "Q4 0:08",
       "play_key": "401873139:4018731394374",
       "played_at": "2026-12-22T04:17:50Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_38028781414/ss_20261221_232135362_38028781414.jpg",
       "published": "2026-12-22T04:21:34Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.mp4"
     },

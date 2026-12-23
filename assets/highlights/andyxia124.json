@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -9,7 +9,7 @@
       "meta": "QB \u00b7 JAX",
       "date": "2026-12-22",
       "author": "ESPN",
-      "text": "Tommy Devito's TD pass to Hunter Henry wins it for Patriots",
+      "text": "Tommy DeVito's TD pass to Hunter Henry wins it for Patriots",
       "verified": true,
       "faves": 0,
       "secs": 0,
@@ -18,7 +18,7 @@
       "game_time": "Q4 0:08",
       "play_key": "401873139:4018731394374",
       "played_at": "2026-12-22T04:17:50Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_38028781414/ss_20261221_232135362_38028781414.jpg",
       "published": "2026-12-22T04:21:34Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.mp4"
     },
@@ -259,25 +259,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/39f2141b-92c3-4992-aeb9-6449a51011ab/39f2141b-92c3-4992-aeb9-6449a51011ab.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50785990/jakobi-meyers-scores-td-jaguars-continue-rout-steelers",
-      "player": "Trevor Lawrence",
-      "meta": "QB \u00b7 JAX",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "Jakobi Meyers scores TD as Jaguars continue rout of Steelers",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "game_id": "401873123",
-      "game_time": "Q4 7:27",
-      "play_key": "401873123:4018731233402",
-      "played_at": "2026-12-15T03:45:51Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.jpg",
-      "published": "2026-12-15T04:02:17Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b2a2202a-307e-4024-9df3-79459f51074f/b2a2202a-307e-4024-9df3-79459f51074f.mp4"
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50839263/drake-london-exits-game-concussion",
       "player": "Drake London",
       "meta": "WR \u00b7 ATL",
@@ -323,36 +304,6 @@
       "author_name": "Atlanta Falcons",
       "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50785082/dk-metcalf-creates-separation-travis-hunter-big-gain",
-      "player": "Trevor Lawrence",
-      "meta": "QB \u00b7 JAX",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "DK Metcalf creates separation from Travis Hunter for big gain",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/b72ec1033c6d4743867c62fc894160a71345/b72ec1033c6d4743867c62fc894160a71345.jpg",
-      "published": "2026-12-15T02:14:05Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/b72ec103-3c6d-4743-867c-62fc894160a7/b72ec103-3c6d-4743-867c-62fc894160a7.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50786409/dk-metcalf-travis-hunter-get-chippy-fourth-quarter",
-      "player": "Trevor Lawrence",
-      "meta": "QB \u00b7 JAX",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "DK Metcalf and Travis Hunter get chippy in the fourth quarter",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.jpg",
-      "published": "2026-12-15T04:49:47Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.mp4"
     }
   ]
 }
