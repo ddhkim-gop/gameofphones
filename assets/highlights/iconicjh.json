@@ -1,6 +1,6 @@
 {
   "team": "IconicJH",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -46,25 +46,6 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50842900/reggie-virgil-snags-ridiculous-one-handed-td-cardinals",
-      "player": "Kedon Slovis",
-      "meta": "QB \u00b7 ARI",
-      "date": "2026-12-21",
-      "author": "ESPN",
-      "text": "Reggie Virgil snags ridiculous one-handed TD for Cardinals",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873135",
-      "game_id": "401873135",
-      "game_time": "Q4 8:22",
-      "play_key": "401873135:4018731353782",
-      "played_at": "2026-12-20T23:44:53Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/311b196df9204898bd6e98c0bb55126c1206/311b196df9204898bd6e98c0bb55126c1206.jpg",
-      "published": "2026-12-21T00:04:13Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/311b196d-f920-4898-bd6e-98c0bb55126c/311b196d-f920-4898-bd6e-98c0bb55126c.mp4"
-    },
-    {
       "url": "https://x.com/Raiders/status/2134783011866763556",
       "player": "Ashton Jeanty",
       "meta": "RB \u00b7 LV",
@@ -82,27 +63,6 @@
       "published": "2026-12-20T22:48:27Z",
       "video": "https://video.twimg.com/amplify_video/2134782841573793792/vid/avc1/1920x1080/0010U8idDsrCVH-e.mp4",
       "author_name": "Raiders",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/AZCardinals/status/2134777581811695796",
-      "player": "Kedon Slovis",
-      "meta": "QB \u00b7 ARI",
-      "date": "2026-12-20",
-      "author": "AZCardinals",
-      "text": "Slovis \u27a1\ufe0f McBride for +2\ufe0f\u20e37\ufe0f\u20e3\n\n\ud83d\udcfa FOX",
-      "verified": true,
-      "faves": 27,
-      "secs": 6,
-      "game_id": "401873135",
-      "game_time": "Q2 0:13",
-      "play_key": "401873135:4018731352105",
-      "played_at": "2026-12-20T22:28:28Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134777191917641728/img/ViqTA0Q9u-8VCyIy.jpg",
-      "published": "2026-12-20T22:26:52Z",
-      "video": "https://video.twimg.com/amplify_video/2134777191917641728/vid/avc1/1920x1080/B9GzSPywWZowkNNs.mp4",
-      "author_name": "Arizona Cardinals",
       "avatar": "",
       "author_verified": true
     },
@@ -126,23 +86,46 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50840578/malik-nabers-hauls-incredible-td-pad-giants-lead",
+      "url": "https://x.com/NFL/status/2134743680946942149",
       "player": "Malik Nabers",
       "meta": "WR \u00b7 NYG",
       "date": "2026-12-20",
-      "author": "ESPN",
-      "text": "Malik Nabers hauls in incredible TD to pad Giants lead",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873130",
-      "game_id": "401873130",
+      "author": "NFL",
+      "text": "MALIK NABERS WOW\n\nCLEvsNYG on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": false,
+      "faves": 1002,
+      "secs": 12,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134743615935246336/img/YrVnVd_OLBbwEegI.jpg",
+      "published": "2026-12-20T20:12:09Z",
+      "video": "https://video.twimg.com/amplify_video/2134743615935246336/vid/avc1/1920x1080/scO5X7B4Q7q5xabg.mp4",
+      "played_at": "2026-12-20T20:40:07Z",
       "game_time": "Q4 3:34",
       "play_key": "401873130:4018731303407",
-      "played_at": "2026-12-20T20:40:07Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/efa8301d-b87c-44e9-88e6-9c169c52ff36/efa8301d-b87c-44e9-88e6-9c169c52ff36.jpg",
-      "published": "2026-12-20T21:04:17Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/efa8301d-b87c-44e9-88e6-9c169c52ff36/efa8301d-b87c-44e9-88e6-9c169c52ff36.mp4"
+      "game_id": "401873130",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://x.com/Colts/status/2134745636935188749",
+      "player": "Seth McGowan",
+      "meta": "RB \u00b7 IND",
+      "date": "2026-12-20",
+      "author": "Colts",
+      "text": "SETH McGOWAN FOR 57-YARDS! \n\n\ud83d\udcfa CBS x #ProBowlVote x Seth McGowan",
+      "verified": true,
+      "faves": 740,
+      "secs": 15,
+      "game_id": "401873131",
+      "game_time": "Q3 2:12",
+      "play_key": "401873131:4018731313144",
+      "played_at": "2026-12-20T20:18:17Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134745438053924864/img/hTVn3zj-cEf6Yh6r.jpg",
+      "published": "2026-12-20T20:19:56Z",
+      "video": "https://video.twimg.com/amplify_video/2134745438053924864/vid/avc1/1920x1080/KzuewqzIr1pXwKCZ.mp4",
+      "author_name": "Indianapolis Colts",
+      "avatar": "https://pbs.twimg.com/profile_images/2119807214407897088/QsbT0-qM_normal.jpg",
+      "author_verified": true
     },
     {
       "url": "https://x.com/NFL/status/2134743974044983301",
@@ -323,21 +306,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/c3cf0910-d19c-4200-b6e5-7a1206800ef3/c3cf0910-d19c-4200-b6e5-7a1206800ef3.jpg",
       "published": "2026-12-20T21:30:55Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c3cf0910-d19c-4200-b6e5-7a1206800ef3/c3cf0910-d19c-4200-b6e5-7a1206800ef3.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50818284/dan-orlovsky-calls-malik-nabers-step-vs-denzel-ward",
-      "player": "Malik Nabers",
-      "meta": "WR \u00b7 NYG",
-      "date": "2026-12-18",
-      "author": "ESPN",
-      "text": "Dan Orlovsky calls for Malik Nabers to step up vs. Denzel Ward",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873130",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/ss_20261218_094209866_3796020/ss_20261218_094209866_3796020.jpg",
-      "published": "2026-12-18T14:42:08Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1218/ss_20261218_094209866_3796020/ss_20261218_094209866_3796020.mp4"
     }
   ]
 }

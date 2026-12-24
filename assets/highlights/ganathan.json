@@ -1,6 +1,6 @@
 {
   "team": "ganathan",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -23,23 +23,25 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/95eb9d54-57d0-4e3c-9ff7-60031c7bde14/95eb9d54-57d0-4e3c-9ff7-60031c7bde14.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50842680/matthew-stafford-finds-kyren-williams-rams-td",
+      "url": "https://x.com/RamsNFL/status/2134795293061517316",
       "player": "Kyren Williams & Matthew Stafford",
       "meta": "QB \u00b7 LAR",
       "date": "2026-12-20",
-      "author": "ESPN",
-      "text": "Matthew Stafford finds Kyren Williams for a Rams TD",
+      "author": "RamsNFL",
+      "text": "2\ufe0f\u20e33\ufe0f\u20e3 to the end zone!\n\n\ud83d\udcfa @NFLonCBS | #ProBowlVote | Kyren Willams",
       "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873136",
+      "faves": 289,
+      "secs": 8,
       "game_id": "401873136",
       "game_time": "Q3 0:32",
       "play_key": "401873136:4018731362733",
       "played_at": "2026-12-20T23:33:32Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/4116eb5e-742b-4a4f-ae6a-71a9510705e0/4116eb5e-742b-4a4f-ae6a-71a9510705e0.jpg",
-      "published": "2026-12-20T23:44:52Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4116eb5e-742b-4a4f-ae6a-71a9510705e0/4116eb5e-742b-4a4f-ae6a-71a9510705e0.mp4"
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134794473809043456/img/7ymHbLNPnVMYj_g5.jpg",
+      "published": "2026-12-20T23:37:15Z",
+      "video": "https://video.twimg.com/amplify_video/2134794473809043456/vid/avc1/1920x1080/Z8BFVi2ei-1Xo0Rf.mp4",
+      "author_name": "Los Angeles Rams",
+      "avatar": "https://pbs.twimg.com/profile_images/2129610538846171136/NW_P9xgB_normal.jpg",
+      "author_verified": true
     },
     {
       "url": "https://x.com/Broncos/status/2134790120184349140",
@@ -324,6 +326,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/e071183ba3964c16920e79e3e0dab5b31256/e071183ba3964c16920e79e3e0dab5b31256.jpg",
       "published": "2026-12-18T01:40:13Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/e071183b-a396-4c16-920e-79e3e0dab5b3/e071183b-a396-4c16-920e-79e3e0dab5b3.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50870056/davante-adams-ruled-showdown-seahawks",
+      "player": "Matthew Stafford",
+      "meta": "QB \u00b7 LAR",
+      "date": "2026-12-24",
+      "author": "ESPN",
+      "text": "Davante Adams ruled out for showdown with Seahawks. Sarah Barshop reports on Davante Adams continuing his recovery from a hamstring injury.",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873143",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_rams_ia/dm_261223_rams_ia.jpg",
+      "published": "2026-12-24T00:42:33Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1223/dm_261223_rams_ia/dm_261223_rams_ia.mp4"
     },
     {
       "url": "https://www.youtube.com/shorts/kNz5yZe04ME",

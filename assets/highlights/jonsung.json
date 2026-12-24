@@ -1,6 +1,6 @@
 {
   "team": "jonsung",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -486,6 +486,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1418/dab5441d505e49b8a545c78147dc12ac1418.jpg",
       "published": "2026-12-18T02:15:08Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50870629/inside-geno-smith-generous-gift-offensive-linemen",
+      "player": "Geno Smith",
+      "meta": "QB \u00b7 NYJ",
+      "date": "2026-12-24",
+      "author": "ESPN",
+      "text": "Inside Geno Smith's generous gift to his offensive linemen. Rich Cimini reveals the expensive gift Geno Smith handed out to the offensive linemen on the Jets.",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873151",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_geno_smith/dm_261223_geno_smith.jpg",
+      "published": "2026-12-24T02:54:07Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1223/dm_261223_geno_smith/dm_261223_geno_smith.mp4"
     },
     {
       "url": "https://www.youtube.com/shorts/HxQbNulOFOM",
