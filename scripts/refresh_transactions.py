@@ -429,7 +429,7 @@ def main():
             print("Updated: matchups")
             sys.exit(0)   # signal to workflow: commit needed
         print("No changes detected.")
-        sys.exit(1)   # signal to workflow: nothing to commit
+        sys.exit(3)   # nothing to commit; not 1, which is what a crash exits with
 
     with open(DATA_JS, "w") as f:
         f.write(content)

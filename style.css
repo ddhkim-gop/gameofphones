@@ -232,7 +232,7 @@ nav a.active { color: var(--text-1); font-weight: 700; }
 /* ── Teams ─────────────────────────────────────────────────── */
 #teams-container {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(auto-fill, minmax(max(230px, (100% - 5 * var(--gap)) / 6), 1fr)); /* as many as fit, 6 at most */
     gap: var(--gap);
 }
 
@@ -360,7 +360,6 @@ main {
 /* ── Tablet 601–900px ──────────────────────────────────────── */
 @media (min-width: 601px) and (max-width: 900px) {
     :root { --page-pad: 16px; }
-    #teams-container { grid-template-columns: repeat(3, 1fr); }
     #content { grid-template-columns: repeat(2, 1fr) !important; }
 }
 

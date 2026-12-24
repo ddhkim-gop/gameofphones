@@ -26,3 +26,10 @@ scripts/.daily-scan.log
 .highlightly_cred
 scripts/.highlightly_cred
 .reddit_cred
+
+# local agent scratch
+.agent-activity.jsonl
+scripts/.poller.log.archived
+
+# 16 MB, refetched from Sleeper; committing it grew the repo past 1 GB
+scripts/players_cache.json
