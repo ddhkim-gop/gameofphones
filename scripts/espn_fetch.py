@@ -79,6 +79,7 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
 # Reuse the X builder's roster load and name matcher verbatim, so ESPN clips are
 # attributed with the same ambiguity guard (shared surnames need a first name).
 sys.path.insert(0, str(HERE))
+import season  # noqa: E402
 from build_highlights import rosters, mentions, playtime_key  # noqa: E402
 PLAYTIMES = HERE / ".playtimes.json"
 
@@ -288,7 +289,7 @@ def current_week() -> int:
         return 1
 
 
-def game_ids(week: int, year: int) -> list[tuple[str, str]]:
+def game_ids(week: int, year: int = season.nfl_season()) -> list[tuple[str, str]]:
     """[(gameId, 'AWAY@HOME'), ...] for every NFL game in a regular-season week.
 
     One scoreboard call returns the whole week's slate (~16 games), so this hits
@@ -600,7 +601,7 @@ def rostered_passer(text: str, summ: dict, union: list[str]) -> list[str]:
 
 
 def locate_play(text: str, names: list[str], team: str, date_iso: str,
-                week: int, year: int = 2026) -> dict:
+                week: int, year: int = season.nfl_season()) -> dict:
     """match_play for a clip with no game attached (an X post).
 
     Tries that team's games from the post date backwards, as far as three
@@ -649,7 +650,7 @@ def _load(path: Path) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--week", type=int, help="NFL week (default: current from Sleeper)")
-    ap.add_argument("--year", type=int, default=2026)
+    ap.add_argument("--year", type=int, default=season.nfl_season())
     ap.add_argument("--no-build", action="store_true")
     ap.add_argument("--dry-run", action="store_true", help="print matches only")
     a = ap.parse_args()

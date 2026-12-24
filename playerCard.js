@@ -3,6 +3,10 @@
 // page (team.js) can open the same card. Pure helpers (posColor, pvLookup,
 // posRankStr, calcAgeDecimal) and page data (statsCache, transactions, YEARS)
 // are injected per open() call via ctx, since each page owns its own caches.
+import { CURRENT, yearOptions } from "./dataService.js?v=202612240122";
+
+// The last n seasons as <option>s, newest first.
+const cardYears = n => yearOptions(Array.from({ length: n }, (_, i) => String(+CURRENT - i)));
 
 const espnIdCache = {};
 const SOURCE_LABEL = { rotoballer: "RotoBaller", rotowire: "RotoWire", fantasy_pros: "FantasyPros" };
@@ -313,11 +317,7 @@ export async function openPlayerCard(element, player, ctx) {
                     <div style="font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#5a6070;font-weight:700;">Career</div>
                     <select id="pc-stats-year" style="background:#252830;border:1px solid #2d3139;border-radius:6px;color:#f0f1f3;font-size:12px;padding:3px 8px;cursor:pointer;">
                         <option value="all">All</option>
-                        <option value="2025">2025</option>
-                        <option value="2024">2024</option>
-                        <option value="2023">2023</option>
-                        <option value="2022">2022</option>
-                        <option value="2021">2021</option>
+                        ${cardYears(6)}
                     </select>
                 </div>
                 <div id="pc-stats-body"><div style="color:#5a6070;font-size:12px;">Loading...</div></div>
@@ -326,10 +326,7 @@ export async function openPlayerCard(element, player, ctx) {
                 <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
                     <div style="font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#5a6070;font-weight:700;">Season</div>
                     <select id="pc-gamelog-year" style="background:#252830;border:1px solid #2d3139;border-radius:6px;color:#f0f1f3;font-size:12px;padding:3px 8px;cursor:pointer;">
-                        <option value="2025">2025</option>
-                        <option value="2024">2024</option>
-                        <option value="2023">2023</option>
-                        <option value="2022">2022</option>
+                        ${cardYears(5)}
                     </select>
                 </div>
                 <div id="pc-gamelog-body"><div style="color:#5a6070;font-size:12px;">Loading...</div></div>

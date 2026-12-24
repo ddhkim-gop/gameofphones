@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, CURRENT, yearOptions } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 const POS_COLORS = { QB:"#e74c82", RB:"#3ecf8e", WR:"#4299e1", TE:"#f6ad55", K:"#9f7aea", DEF:"#94a3b8" };
 const FAAB_BUDGET = 100;
@@ -589,10 +589,7 @@ async function init() {
     <div class="filter-bar">
         <select id="filterYear">
             <option value="all">All Years</option>
-            <option value="2026">2026</option>
-            <option value="2025">2025</option>
-            <option value="2024">2024</option>
-            <option value="2023">2023</option>
+            ${yearOptions()}
         </select>
         <select id="filterType">
             <option value="all">All Types</option>
@@ -616,8 +613,8 @@ async function init() {
         (usersList || []).forEach(u => { usersMap[u.username] = u.username === "Paul_Yoon" ? PAUL_YOON_AVATAR : u.avatar_url; });
 
         // Determine active users (have rosters in any year)
-        const rosters2026 = await api.getRosters("2026").catch(() => []);
-        const activeSet = new Set((rosters2026 || []).map(r => r.owner).filter(Boolean));
+        const rostersNow = await api.getRosters(CURRENT).catch(() => []);
+        const activeSet = new Set((rostersNow || []).map(r => r.owner).filter(Boolean));
         // Collect ALL usernames from transactions (captures former members not in leagueUsers)
         const txUsernames = new Set();
         (txData || []).forEach(t => {

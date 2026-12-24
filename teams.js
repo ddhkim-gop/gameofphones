@@ -1,14 +1,14 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
-import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202612240018";
+import { api, SEASONS, SEASONS_DESC, CURRENT, FUTURE } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
+import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202612240122";
 
 // Data/helpers the shared player card needs, resolved from this page's caches.
 function playerCardCtx() {
     return { posColor, pvLookup, posRankStr, calcAgeDecimal, statsCache, transactions: allTransactions, YEARS };
 }
 
-const YEARS = ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"];
-const FUTURE_YEARS = ["2027", "2028", "2029"];
+const YEARS = ["2018", "2019", "2020", "2021", "2022", ...SEASONS];
+const FUTURE_YEARS = FUTURE;
 const ROUNDS = [1, 2, 3];
 const POS_ORDER = ["QB", "RB", "WR", "TE", "K", "DEF"];
 
@@ -59,16 +59,18 @@ const POS_COLORS = {
 function posColor(pos) { return POS_COLORS[(pos||"").toUpperCase()] || "#5a6070"; }
 
 function playerValueScore(p) {
-    // Sort by 2025 pts_half_ppr desc; fallback to 2024, then 0
+    // Sort by the most recent season's points, walking back through earlier years
     const pid = p.player_id;
-    if (statsCache["2025"]?.[pid]?.pts_half_ppr > 0) return statsCache["2025"][pid].pts_half_ppr;
-    if (statsCache["2024"]?.[pid]?.pts_half_ppr > 0) return statsCache["2024"][pid].pts_half_ppr;
+    for (const yr of SEASONS_DESC) {
+        const v = statsCache[yr]?.[pid]?.pts_half_ppr;
+        if (v > 0) return v;
+    }
     return 0;
 }
 
 function posRankStr(p) {
     const pid = p.player_id;
-    for (const yr of ["2025", "2024", "2023"]) {
+    for (const yr of SEASONS_DESC) {
         const s = statsCache[yr]?.[pid];
         if (s?.rank > 0) return `${s.position || p.position}${s.rank}`;
     }
@@ -89,7 +91,7 @@ async function init() {
     container.innerHTML = `<div style="color:#8b9099;padding:20px;">Loading...</div>`;
 
     const [rosters, tradedPicks, leagueUsers, txData, playerValues] = await Promise.all([
-        api.getRosters("2026"),
+        api.getRosters(CURRENT),
         api.getTradedPicks(),
         api.getLeagueUsers(),
         api.getTransactions(),

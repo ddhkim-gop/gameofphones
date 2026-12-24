@@ -69,7 +69,7 @@ class Games:
         if self._by_team is None:
             self._by_team = {}
             for w in (self.week, self.week - 1):
-                for gid, _label in (E.game_ids(w, 2026) if w >= 1 else []):
+                for gid, _label in (E.game_ids(w) if w >= 1 else []):
                     s = E.game_summary(gid)
                     for t in s.get("teams") or []:
                         self._by_team.setdefault(t, []).append(s)

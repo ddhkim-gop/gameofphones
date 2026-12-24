@@ -3,7 +3,7 @@
 Auto-refresh script for Game of Phones fantasy site.
 Fetches current transactions and rosters from Sleeper API,
 updates data.js if anything changed.
-Exit code 0 = changes written; exit code 1 = no changes.
+Exit code 0 = changes written; exit code 3 = no changes.
 """
 
 import json, re, sys, time
@@ -12,14 +12,10 @@ from zoneinfo import ZoneInfo
 from urllib.request import urlopen, Request
 from urllib.error import URLError
 
-# ── League IDs ────────────────────────────────────────────────────────────────
-LEAGUES = {
-    "2023": "961534259393581056",
-    "2024": "1048330675767648256",
-    "2025": "1180125390714953728",
-    "2026": "1313903635586899968",
-}
-CURRENT_YEAR = "2026"
+import season
+
+LEAGUES = season.leagues()
+CURRENT_YEAR = max(LEAGUES)
 CURRENT_LEAGUE = LEAGUES[CURRENT_YEAR]
 
 DATA_JS = "data.js"          # relative to repo root (script runs from there)
@@ -107,8 +103,8 @@ def fetch_transactions(league_id, season, rid_to_name, players):
     txns = []
     for week in range(0, 19):
         raw = fetch(f"https://api.sleeper.app/v1/league/{league_id}/transactions/{week}")
-        if not raw:
-            continue
+        if raw is None:     # stop here: carrying on would drop that week's moves from the site
+            raise RuntimeError(f"week {week} transactions unavailable")
         for t in raw:
             if t.get("status") not in ("complete", "failed"):
                 continue
@@ -214,21 +210,14 @@ def build_rosters(rosters_raw, rid_to_name, players):
             positions = p.get("fantasy_positions") or []
             pos = fmt_pos(p)
             birth = p.get("birth_date")
-            age = None
-            if birth:
-                try:
-                    bd = datetime.strptime(birth, "%Y-%m-%d")
-                    today = datetime.now()
-                    age = today.year - bd.year - ((today.month, today.day) < (bd.month, bd.day))
-                except ValueError:
-                    pass
+            # age is NOT baked — it drifts with the calendar (birthdays) and would
+            # trigger pushes unrelated to Sleeper data. Frontend derives it from birth_date.
             player_list.append({
                 "player_id": str(pid),
                 "espn_id": p.get("espn_id"),
                 "name": full_name,
                 "position": pos,
                 "team": p.get("team"),
-                "age": age,
                 "birth_date": birth,
                 "college": p.get("college"),
                 "height": p.get("height"),
@@ -339,6 +328,8 @@ def update_current_standings(data, rosters_raw, rid_to_name):
     for r in rosters_raw:
         s = r.get('settings') or {}
         required = ('wins', 'losses', 'fpts', 'fpts_against')
+        if not s.get('wins') and not s.get('losses'):
+            s = {**dict.fromkeys(required, 0), **s}     # before week 1 Sleeper leaves some out
         if any(k not in s for k in required):
             raise ValueError('Incomplete standings record; standings left unchanged')
         rows.append({'name': rid_to_name[r['roster_id']],
@@ -349,7 +340,8 @@ def update_current_standings(data, rosters_raw, rid_to_name):
     data.setdefault('standings', {})[CURRENT_YEAR] = rows
     return rows
 
-def main():
+def refresh():
+    """Refresh the current season; True if anything on the site changed."""
     print("Loading players...")
     players = load_players()
     if not players:
@@ -361,32 +353,20 @@ def main():
     print(f"  {len(rid_to_name)} rosters, {len(uid_to_name)} users")
 
     print("Fetching transactions...")
-    txns_2026 = fetch_transactions(CURRENT_LEAGUE, CURRENT_YEAR, rid_to_name, players)
+    txns_now = fetch_transactions(CURRENT_LEAGUE, CURRENT_YEAR, rid_to_name, players)
 
-    # For older years, include transactions already in data.js (don't re-fetch)
-    # Read existing data.js
+    # Read + parse the full data object. We rewrite the WHOLE file with the same
+    # formatting build_data.py uses (indent=2), so when nothing actually changed the
+    # output is byte-identical to what's on disk -> git sees no diff -> no commit.
     with open(DATA_JS) as f:
         content = f.read()
+    data = json.loads(content[content.index("{"):content.rindex("}") + 1])
 
-    data = json.loads(content[content.index('{'):content.rindex('}') + 1])
-    update_current_standings(data, rosters_raw, rid_to_name)
-
-    # Extract existing transactions for older years
-    idx = content.find('"transactions"')
-    tx_start = content.index('[', idx)
-    depth = 0
-    for i in range(tx_start, len(content)):
-        if content[i] == '[': depth += 1
-        elif content[i] == ']':
-            depth -= 1
-            if depth == 0: tx_end = i + 1; break
-
-    existing_txns = json.loads(content[tx_start:tx_end])
-    old_txns = [t for t in existing_txns if t.get("season") != CURRENT_YEAR]
-
-    all_txns = txns_2026 + old_txns
-
-    print(f"  {len(txns_2026)} {CURRENT_YEAR} transactions, {len(old_txns)} prior")
+    # Keep prior years' transactions as-is; refresh only the current year.
+    old_txns = [t for t in data.get("transactions", []) if t.get("season") != CURRENT_YEAR]
+    all_txns = txns_now + old_txns
+    all_txns.sort(key=lambda x: int(x["transaction_id"]), reverse=True)  # match build_data ordering
+    print(f"  {len(txns_now)} {CURRENT_YEAR} transactions, {len(old_txns)} prior")
 
     print("Building enriched rosters...")
     rosters = build_rosters(rosters_raw, rid_to_name, players)
@@ -395,9 +375,9 @@ def main():
     mu_changed = refresh_matchups(CURRENT_LEAGUE, rid_to_name, players)
 
     print("Fetching traded picks...")
-    traded_picks_raw = fetch(f"https://api.sleeper.app/v1/league/{CURRENT_LEAGUE}/traded_picks") or []
+    traded_picks_raw = fetch(f"https://api.sleeper.app/v1/league/{CURRENT_LEAGUE}/traded_picks")
     traded_picks = []
-    for p in traded_picks_raw:
+    for p in traded_picks_raw or []:
         owner_name    = rid_to_name.get(p.get("owner_id"),          "Unknown")
         orig_name     = rid_to_name.get(p.get("roster_id"),         "Unknown")
         prev_name     = rid_to_name.get(p.get("previous_owner_id"), "Unknown")
@@ -413,26 +393,22 @@ def main():
         })
     print(f"  {len(traded_picks)} traded picks")
 
-    # Inject into data.js
-    txns_json   = json.dumps(all_txns,    indent=4, ensure_ascii=False)
-    rosters_json = json.dumps(rosters,    indent=4, ensure_ascii=False)
-    picks_json   = json.dumps(traded_picks, indent=4, ensure_ascii=False)
+    # Update only the live sections, preserving key order, then re-dump the whole file.
+    update_current_standings(data, rosters_raw, rid_to_name)
+    data["transactions"] = all_txns
+    data["rosters"]      = rosters
+    if traded_picks_raw is not None:
+        data["traded_picks"] = traded_picks
+    files_changed = season.update(data, fetch, CURRENT_LEAGUE, CURRENT_YEAR, rosters_raw, rid_to_name, players)
+    files_changed |= season.write_json(CURRENT_YEAR, "rosters.json", rosters)
+    new_content = "window.__STATIC_DATA__ = " + json.dumps(data, indent=2, ensure_ascii=False) + ";\n"
 
-    content, tx_changed    = inject_section(content, "transactions",  txns_json)
-    content, ros_changed   = inject_section(content, "rosters",       rosters_json)
-    content, picks_changed = inject_section(content, "traded_picks",  picks_json)
-
-    content, st_changed = inject_section(content, 'standings', json.dumps(data['standings'], indent=2, ensure_ascii=False))
-
-    if not tx_changed and not ros_changed and not picks_changed and not st_changed:
-        if mu_changed:
-            print("Updated: matchups")
-            sys.exit(0)   # signal to workflow: commit needed
-        print("No changes detected.")
-        sys.exit(3)   # nothing to commit; not 1, which is what a crash exits with
+    if new_content == content:
+        print("Updated: season files" if mu_changed or files_changed else "No changes detected.")
+        return mu_changed or files_changed
 
     with open(DATA_JS, "w") as f:
-        f.write(content)
+        f.write(new_content)
 
     # Bump data.js version string in all HTML files so browsers re-fetch
     import glob, re as _re
@@ -449,12 +425,20 @@ def main():
     if bumped:
         print(f"  Bumped data.js version to {new_ver} in: {', '.join(sorted(bumped))}")
 
-    changes = []
-    if tx_changed:    changes.append(f"transactions ({len(txns_2026)} in {CURRENT_YEAR})")
-    if ros_changed:   changes.append("rosters")
-    if picks_changed: changes.append(f"traded_picks ({len(traded_picks)})")
-    print("Updated:", ", ".join(changes))
-    sys.exit(0)   # signal to workflow: commit needed
+    print(f"Updated: {len(txns_now)} {CURRENT_YEAR} transactions, rosters, {len(traded_picks)} traded picks")
+    return True
+
+
+def main():
+    global CURRENT_YEAR, CURRENT_LEAGUE
+    changed = refresh()
+    new_year = season.roll(fetch)
+    if new_year:
+        print(f"Moving on to {new_year}")
+        CURRENT_YEAR, CURRENT_LEAGUE = new_year, season.leagues()[new_year]
+        refresh()
+        changed = True
+    sys.exit(0 if changed else 3)   # 3 = nothing to commit; not 1, which is what a crash exits with
 
 if __name__ == "__main__":
     main()

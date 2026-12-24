@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, COMPLETED } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 renderNav();
 
@@ -467,7 +467,7 @@ function generateTeamRecap(teamName, year, s) {
             } else {
                 movesText += `Week ${ti.week}: sent ${ti.gave.join(", ")} to ${ti.other}`;
             }
-            if (ti.postRecord && parseInt(year) <= 2025) {
+            if (ti.postRecord && COMPLETED.includes(String(year))) {
                 movesText += ` — they went ${ti.postRecord} that deal`;
             }
             movesText += `. `;

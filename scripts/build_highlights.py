@@ -31,9 +31,11 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import season
+
 REPO = Path(__file__).resolve().parent.parent
 OUT_DIR = REPO / "assets" / "highlights"
-LEAGUE_ID = "1313903635586899968"          # Game of Phones 2026
+LEAGUE_ID = max(season.leagues().items())[1]   # newest season
 SLEEPER = "https://api.sleeper.app/v1"
 OEMBED = "https://publish.twitter.com/oembed"
 MAX_PER_TEAM = 30
@@ -42,7 +44,7 @@ MAX_PER_PLAYER = 5      # a player can make several distinct plays in a game;
 # How far back a highlight may come from. In season this is the current game
 # week only - the panel is about what just happened. Before week 1 there are no
 # games, so it opens up to the whole camp/preseason run.
-PRESEASON_FLOOR = "2026-07-01"
+PRESEASON_FLOOR = f"{season.nfl_season()}-07-01"
 
 # Previous-season footage is never shown, in or out of season (David,
 # 2026-09-07): a clip of last year's touchdown is not this year's highlight,
@@ -50,11 +52,6 @@ PRESEASON_FLOOR = "2026-07-01"
 # panels fall back on it.
 ALLOW_PREVIOUS_SEASON = False
 MAX_AGE_DAYS = 7        # fallback if Sleeper is unreachable AND no saved state
-# Temporary (David, 2026-10-26): the 10-08..10-26 stuck-rebase outage meant week 6
-# never showed, so its plays stay in the window alongside week 7 until week 8
-# kicks off. Inert after BACKFILL_UNTIL (UTC); delete these two and their use then.
-BACKFILL_FLOOR = "2026-10-15"
-BACKFILL_UNTIL = datetime(2026, 10, 29)
 
 # Team defences are excluded: their "name" is a city or franchise, so any post
 # mentioning the place matches. That produced 11 entries like a Vikings tweet
@@ -641,9 +638,6 @@ def window_start() -> str:
             # archival.
             floor_dt = min(wk_start, today - timedelta(days=7))
             floor = floor_dt.strftime("%Y-%m-%d")
-            if today < BACKFILL_UNTIL and BACKFILL_FLOOR < floor:
-                floor = BACKFILL_FLOOR
-                print(f"window: week 6 backfill on until {BACKFILL_UNTIL:%Y-%m-%d} UTC")
             _IN_SEASON = True
             print(f"window: from {floor} (week {week} start "
                   f"{wk_start:%Y-%m-%d}, 7-day floor applied); "

@@ -34,8 +34,10 @@ import tempfile
 import time
 from pathlib import Path
 
+import season
+
 HERE = Path(__file__).parent
-ROSTERS = HERE.parent / "data" / "2026" / "rosters.json"
+ROSTERS = HERE.parent / "data" / max(season.leagues()) / "rosters.json"
 FETCHER = HERE / "reddit_fetch.py"   # Reddit primary, YouTube fallback (no auth)
 
 

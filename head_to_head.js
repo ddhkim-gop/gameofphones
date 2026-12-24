@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, yearOptions } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 let data = null;
 let currentView = "all_time";
@@ -242,10 +242,7 @@ async function init() {
             <div class="filter-bar">
                 <select id="h2h-select">
                     <option value="all_time">All Years</option>
-                    <option value="2026">2026</option>
-                    <option value="2025">2025</option>
-                    <option value="2024">2024</option>
-                    <option value="2023">2023</option>
+                    ${yearOptions()}
                 </select>
             </div>
         `;

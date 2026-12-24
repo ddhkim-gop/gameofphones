@@ -28,15 +28,18 @@ import time
 import urllib.request
 from pathlib import Path
 
+import season
+
 HERE = Path(__file__).parent
-ROSTERS = HERE.parent / "data" / "2026" / "rosters.json"
+ROSTERS = HERE.parent / "data" / max(season.leagues()) / "rosters.json"
 # Names for players rostered only in a sibling league.
-SIBLING_ROSTERS = [HERE.parent.parent / "st" / "data" / "2026" / "rosters.json"]
+SIBLING_ROSTERS = [HERE.parent.parent / "st" / "data" / max(season.leagues()) / "rosters.json"]
 FEEDS = HERE.parent / "assets" / "highlights"
 EVENTS = HERE / "highlights_events.jsonl"
 SEEN = HERE / ".daily_seen.json"
-LEAGUE_IDS = ["1313903635586899968",                 # Game of Phones 2026
-              "1400268451699818496"]                 # ST 2026
+# This league and ST, whichever season each is on.
+LEAGUE_IDS = [max(json.loads((HERE.parent.parent / r / "data" / "leagues.json").read_text()).items())[1]
+              for r in ("gameofphones", "st")]
 
 # Any real injury (in-game OR practice). In-game gets a replay clip; practice
 # is news-only (no footage) - both captured, tagged by setting.

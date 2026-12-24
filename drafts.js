@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, CURRENT } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 function el(id) {
     return document.getElementById(id);
@@ -72,7 +72,7 @@ function applyStyles() {
 }
 
 async function buildRosterMap() {
-    const rosters = await api.getRosters("2026");
+    const rosters = await api.getRosters(CURRENT);
 
     const map = {};
 

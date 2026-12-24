@@ -33,17 +33,20 @@ import time
 import urllib.request
 from pathlib import Path
 
+import season
+
 HERE = Path(__file__).parent
 STATE = HERE / ".poll_state.json"
 EVENTS = HERE / "highlights_events.jsonl"
-ROSTERS = HERE.parent / "data" / "2026" / "rosters.json"
+ROSTERS = HERE.parent / "data" / max(season.leagues()) / "rosters.json"
 # A player rostered only in another league still needs a name, so meta is read
 # from every league repo's snapshot, not just this one's.
-SIBLING_ROSTERS = [HERE.parent.parent / "st" / "data" / "2026" / "rosters.json"]
+SIBLING_ROSTERS = [HERE.parent.parent / "st" / "data" / max(season.leagues()) / "rosters.json"]
 
-LEAGUE_IDS = ["1313903635586899968",                 # Game of Phones 2026
-              "1400268451699818496"]                 # ST 2026
-YEAR = 2026
+# This league and ST, whichever season each is on.
+LEAGUE_IDS = [max(json.loads((HERE.parent.parent / r / "data" / "leagues.json").read_text()).items())[1]
+              for r in ("gameofphones", "st")]
+YEAR = season.nfl_season()
 
 # Big single-poll yardage gain (no TD) that still counts as a highlight.
 BIG_PLAY_YDS = 20

@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS, COMPLETED, CURRENT, SEASONS_DESC, yearOptions } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 const PLAYER_PROFILES = {
   // 2026
@@ -417,14 +417,14 @@ async function renderDraftAnalysis(picks, year) {
     if (!el) return;
     el.innerHTML = `<div style="color:#5a6070;font-size:13px;">Loading analysis…</div>`;
 
-    const isStartup = year === "2023";
+    const isStartup = year === SEASONS[0];
     const revisitYear = parseInt(year) + 2;
-    const canRevisit = revisitYear <= 2026;
+    const canRevisit = revisitYear <= +CURRENT;
     const totalTeams = 12;
 
     // Get current rosters for retention check + positional depth
     let rosters = [];
-    try { rosters = await api.getRosters("2026"); } catch {}
+    try { rosters = await api.getRosters(CURRENT); } catch {}
     const rosterByOwner = {};
     const rosterDepth = {}; // team → {QB:n, RB:n, WR:n, TE:n}
     (rosters||[]).forEach(r => {
@@ -675,7 +675,7 @@ async function load(year) {
         (picks||[]).forEach(p => { p.season = year; });
 
         // Load player stats for this year if available (2023-2025)
-        if (["2023","2024","2025"].includes(year)) {
+        if (COMPLETED.includes(year)) {
             const [stats, nameMap] = await Promise.all([
                 api.getPlayerStats(year).catch(()=>({})),
                 api.getPlayerNameMap().catch(()=>({})),
@@ -706,6 +706,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     try { leagueUsers     = await api.getLeagueUsers()  || []; } catch { leagueUsers = []; }
 
     const select = document.getElementById("yearSelect");
+    const drafted = await Promise.all(SEASONS_DESC.map(y => api.getDraft(y)));   // a season shows up once its draft is held
+    select.innerHTML = yearOptions(SEASONS_DESC.filter((_, i) => drafted[i].length));
     const validYears = new Set(Array.from(select.options).map(o => o.value));
     const hashYear = location.hash.replace("#", "");
     if (validYears.has(hashYear)) select.value = hashYear;

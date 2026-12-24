@@ -1,7 +1,8 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS, COMPLETED, yearOptions } from "./dataService.js?v=202612240122";
+import { FINANCE, PAYOUTS, PAYOUT_NOTE, SIDE_POT } from "./rules.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
-const YEARS = ["2023", "2024", "2025", "2026"];
+const YEARS = SEASONS;
 let standingsData = null;
 let historyData = null;
 let rostersData = null;
@@ -64,7 +65,7 @@ function buildPlayoffRecords(year) {
     return records;
 }
 
-const COMPLETED_YEARS = ["2023", "2024", "2025"];
+const COMPLETED_YEARS = COMPLETED;
 const PRIZE_FIRST = 250, PRIZE_SECOND = 100, PRIZE_THIRD = 50;
 const SIDE_POT_PER_YEAR = 200;
 
@@ -141,7 +142,7 @@ function teamLogoHome(abbrev) {
 function bestPlayerForTeam(teamName, year) {
     const isAllTime = !year || year === "all_time";
 
-    const allStatYears = ["2023", "2024", "2025", "2026"];
+    const allStatYears = SEASONS;
 
     if (isAllTime) {
         // Use end-of-season roster for each year (fetched from data/YEAR/rosters.json).
@@ -368,20 +369,9 @@ function updateStandings() {
 
 // ── League Rules ──────────────────────────────────────────────
 
-const PAYOUTS = [
-    { bracket:"Playoff",     rank:"1st",  prize:"$250", pick:"12th" },
-    { bracket:"Playoff",     rank:"2nd",  prize:"$100", pick:"11th" },
-    { bracket:"Playoff",     rank:"3rd",  prize:"$50",  pick:"10th" },
-    { bracket:"Playoff",     rank:"4th",  prize:"—",    pick:"9th" },
-    { bracket:"Playoff",     rank:"5th–8th", prize:"—", pick:"5th–8th" },
-    { bracket:"Consolation", rank:"9th",  prize:"—",    pick:"4th" },
-    { bracket:"Consolation", rank:"10th", prize:"—",    pick:"3rd" },
-    { bracket:"Consolation", rank:"11th", prize:"—",    pick:"2nd" },
-    { bracket:"Consolation", rank:"12th", prize:"—",    pick:"1st" },
-];
 
 function buildFeesTable() {
-    const ALL_YEARS = ["2023", "2024", "2025", "2026"];
+    const ALL_YEARS = SEASONS;
     const userYearsMap = {};
     ALL_YEARS.forEach(year => {
         (standingsData[year] || []).forEach(r => {
@@ -491,18 +481,13 @@ function renderRules() {
             <!-- Finance card -->
             <div style="background:#1e2027;border:1px solid #2d3139;border-radius:10px;padding:16px;">
                 <div style="font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#5a6070;font-weight:700;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid #2d3139;">Finance</div>
-                ${[
-                    ["Entry Fee", "Year 1: $100 · Annually: $50"],
-                    ["Total Dues", "$600 / year"],
-                    ["Annual Payout", "$400"],
-                    ["Side Pot", "$200 / year"],
-                ].map(([label, val]) => `
+                ${FINANCE.map(([label, val]) => `
                     <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid #2d3139;font-size:13px;">
                         <span style="color:#8b9099;">${label}</span>
                         <span style="font-weight:600;color:#f0f1f3;">${val}</span>
                     </div>`).join("")}
                 <div style="margin-top:10px;padding:8px 10px;background:#252830;border-radius:8px;font-size:11px;color:#8b9099;line-height:1.5;">
-                    Side pot is claimed when a manager wins the title <strong style="color:#fbbf24;">2× in any 3-year window</strong>. Pot then restarts at $0.
+                    ${SIDE_POT}
                 </div>
             </div>
 
@@ -520,7 +505,7 @@ function renderRules() {
                     </table>
                 </div>
                 <div style="margin-top:10px;font-size:11px;color:#8b9099;line-height:1.5;">
-                    * Seeds 5–8: winner of those games earns the higher draft pick. Consolation bracket is best-ball.
+                    ${PAYOUT_NOTE}
                 </div>
             </div>
         </div>
@@ -552,55 +537,32 @@ async function init() {
         <div style="font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#5a6070;font-weight:700;">Standings</div>
         <select id="home-year-select">
             <option value="all_time" selected>All Years</option>
-            <option value="2026">2026</option>
-            <option value="2025">2025</option>
-            <option value="2024">2024</option>
-            <option value="2023">2023</option>
+            ${yearOptions()}
         </select>
     </div>
     <div id="home-standings-table" style="color:#5a6070;padding:20px 0;">Loading...</div>`;
 
     try {
-        const [standings, history, leagueUsers, transactions, rosters2026, rosters2025, rosters2024, rosters2023,
-               mu2026, mu2025, mu2024, mu2023] = await Promise.all([
+        const [standings, history, leagueUsers, transactions, rostersByYear, matchupsByYear] = await Promise.all([
             api.getStandings(),
             api.getSeasonHistory(),
             api.getLeagueUsers(),
             api.getTransactions(),
-            api.getRosters("2026"),
-            api.getRosters("2025"),
-            api.getRosters("2024"),
-            api.getRosters("2023"),
-            api.getMatchups("2026").catch(() => ({})),
-            api.getMatchups("2025").catch(() => ({})),
-            api.getMatchups("2024").catch(() => ({})),
-            api.getMatchups("2023").catch(() => ({})),
+            Promise.all(SEASONS.map(y => api.getRosters(y).catch(() => []))),
+            Promise.all(SEASONS.map(y => api.getMatchups(y).catch(() => ({})))),
         ]);
 
         standingsData = standings;
         historyData = history;
         transactionsData = transactions || [];
-        matchupsData = { "2026": mu2026||{}, "2025": mu2025||{}, "2024": mu2024||{}, "2023": mu2023||{} };
-        rostersData = {
-            "2026": rosters2026 || [],
-            "2025": rosters2025 || [],
-            "2024": rosters2024 || [],
-            "2023": rosters2023 || [],
-        };
+        matchupsData = Object.fromEntries(SEASONS.map((y, i) => [y, matchupsByYear[i] || {}]));
+        rostersData  = Object.fromEntries(SEASONS.map((y, i) => [y, rostersByYear[i] || []]));
         const PAUL_YOON_AVATAR = "https://sleepercdn.com/images/v4/avatars/avatar_default_blue.webp";
         (leagueUsers || []).forEach(u => { usersMap[u.username] = u.username === "Paul_Yoon" ? PAUL_YOON_AVATAR : u.avatar_url; });
 
         // Load stats for best player column (all years)
-        const [s26, s25, s24, s23] = await Promise.all([
-            api.getPlayerStats("2026").catch(() => ({})),
-            api.getPlayerStats("2025").catch(() => ({})),
-            api.getPlayerStats("2024").catch(() => ({})),
-            api.getPlayerStats("2023").catch(() => ({})),
-        ]);
-        statsCache["2026"] = s26 || {};
-        statsCache["2025"] = s25 || {};
-        statsCache["2024"] = s24 || {};
-        statsCache["2023"] = s23 || {};
+        const loaded = await Promise.all(SEASONS.map(y => api.getPlayerStats(y).catch(() => ({}))));
+        SEASONS.forEach((y, i) => { statsCache[y] = loaded[i] || {}; });
 
         document.getElementById("home-year-select").addEventListener("change", e => {
             selectedYear = e.target.value;

@@ -1,11 +1,11 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS_DESC, COMPLETED, CURRENT, SEASONS } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 renderNav();
 
-const YEARS = ["2026", "2025", "2024", "2023"];
+const YEARS = SEASONS_DESC;
 // Only years with real completed stats
-const REAL_STAT_YEARS = ["2023", "2024", "2025"];
+const REAL_STAT_YEARS = COMPLETED;
 const POS_COLORS = { QB:"#e74c82", RB:"#3ecf8e", WR:"#4299e1", TE:"#f6ad55", K:"#9f7aea", PICK:"#5a6070" };
 
 // Consistent 0–100 scale: 400 half-PPR pts = 100. Linear, position-agnostic.
@@ -26,7 +26,7 @@ let nameToId = {};
 let statsCache = {};
 let draftCache = {};
 let usersMap = {};
-let selectedYear = "2026";
+let selectedYear = CURRENT;
 let selectedTAUser = "all";
 
 // ── Value system ──────────────────────────────────────────────────────────────
@@ -91,7 +91,7 @@ function pickPostTradeValue(asset, receivingTeam, tradeYear, givingTeam, usedPic
     }
 
     // Unresolved — estimate by round (converted to 0-100 scale)
-    const baseVal = parseInt(pickYear) > 2025 ? null :
+    const baseVal = !COMPLETED.includes(String(parseInt(pickYear))) ? null :
         round === 1 ? 45 : round === 2 ? 28 : 14;
     return { avg: baseVal, byYear: [], resolved: null, estimated: baseVal !== null, position: null };
 }
@@ -296,7 +296,7 @@ function renderItemCard(item, tradeYear) {
         const round_ta = m ? parseInt(m[2]) : null;
         const slotTA = (m && item.resolvedPickNo) ? ` (${round_ta}.${String(item.resolvedPickNo - (round_ta - 1) * NUM_TEAMS_TA).padStart(2, '0')})` : '';
         const label = m ? `${m[1]} R${m[2]}${slotTA}` : item.name;
-        const future = !m || parseInt(m[1]) > 2025;
+        const future = !m || !COMPLETED.includes(m[1]);
 
         let resolvedHtml = "";
         if (item.resolved) {
@@ -553,8 +553,8 @@ async function init() {
     (leagueUsers || []).forEach(u => { usersMap[u.username] = u.username === "Paul_Yoon" ? PAUL_YOON_AVATAR : u.avatar_url; });
 
     // Build user dropdown from trade data (captures all participants)
-    const rosters2026ta = await api.getRosters("2026").catch(() => []);
-    const activeSetTA = new Set((rosters2026ta || []).map(r => r.owner).filter(Boolean));
+    const rostersNow = await api.getRosters(CURRENT).catch(() => []);
+    const activeSetTA = new Set((rostersNow || []).map(r => r.owner).filter(Boolean));
     const taUsernames = new Set();
     (allTransactions || []).forEach(t => { (t.teams || []).forEach(u => taUsernames.add(u)); });
     (leagueUsers || []).forEach(u => taUsernames.add(u.username));
@@ -565,7 +565,7 @@ async function init() {
 
     await Promise.all([
         ...REAL_STAT_YEARS.map(y => api.getPlayerStats(y).then(d => { statsCache[y] = d; }).catch(() => {})),
-        ...["2023","2024","2025","2026"].map(y => api.getDraft(y).then(d => { draftCache[y] = d || []; }).catch(() => {})),
+        ...SEASONS.map(y => api.getDraft(y).then(d => { draftCache[y] = d || []; }).catch(() => {})),
     ]);
 
     const redraw = () => renderAll(selectedYear, preSel.checked);

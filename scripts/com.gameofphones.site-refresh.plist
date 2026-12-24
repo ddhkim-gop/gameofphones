@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Mac Studio: refresh all four league sites every 10 minutes (refresh_sites.sh).
+  Install:   cp this file to ~/Library/LaunchAgents/ and
+             launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.gameofphones.site-refresh.plist
+  Turn off:  launchctl bootout gui/$(id -u)/com.gameofphones.site-refresh
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.gameofphones.site-refresh</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/ddhk/Skyler/projects/games/fantasy football/gameofphones/scripts/refresh_sites.sh</string>
+  </array>
+  <key>StartInterval</key><integer>600</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/Users/ddhk/Library/Logs/fantasy-football/site-refresh.log</string>
+  <key>StandardErrorPath</key><string>/Users/ddhk/Library/Logs/fantasy-football/site-refresh.log</string>
+  <key>ProcessType</key><string>Background</string>
+</dict>
+</plist>

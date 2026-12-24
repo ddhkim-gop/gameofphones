@@ -34,9 +34,11 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import season
+
 HERE = Path(__file__).parent
 CRED = HERE / ".reddit_cred"
-YEAR = 2026
+YEAR = season.nfl_season()
 UA = "gameofphones-highlights/0.1"
 # yt-dlp channels we trust to attribute by title alone
 OFFICIAL_YT = {

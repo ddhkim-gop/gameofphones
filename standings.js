@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS, SEASONS_DESC, COMPLETED, CURRENT, yearOptions } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 let standings = null;
 let transactions = null;
@@ -13,8 +13,8 @@ let currentView = "all_time";
 let currentPage = location.hash === "#report_card" ? "report_card" : "standings";
 
 const FAAB_BUDGET = 100;
-const YEARS = ["2026", "2025", "2024", "2023"];
-const STAT_YEARS = ["2023", "2024", "2025"]; // completed seasons with full stats
+const YEARS = SEASONS_DESC;
+const STAT_YEARS = COMPLETED; // completed seasons with full stats
 
 function computeFaabRemaining(year) {
     const spent = {};
@@ -529,9 +529,9 @@ function renderReportCard() {
     });
 
     // Active = in current year's standings
-    const active2026 = new Set(((standings || {})["2026"] || []).map(r => r.name));
-    const active   = computed.filter(m =>  active2026.has(m.name)).sort((a, b) => b.composite - a.composite);
-    const inactive = computed.filter(m => !active2026.has(m.name)).sort((a, b) => b.composite - a.composite);
+    const activeNow = new Set(((standings || {})[CURRENT] || []).map(r => r.name));
+    const active   = computed.filter(m =>  activeNow.has(m.name)).sort((a, b) => b.composite - a.composite);
+    const inactive = computed.filter(m => !activeNow.has(m.name)).sort((a, b) => b.composite - a.composite);
     const allSorted = [...active, ...inactive];
 
     // Rank-based grading by roster value: top → A+, bottom → F
@@ -539,7 +539,7 @@ function renderReportCard() {
     allSorted.forEach((m, i) => {
         const pct = allSorted.length > 1 ? i / (allSorted.length - 1) : 0;
         m.grade    = GRADE_SCALE[Math.round(pct * (GRADE_SCALE.length - 1))];
-        m.isActive = active2026.has(m.name);
+        m.isActive = activeNow.has(m.name);
     });
 
     let html = `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;">`;
@@ -949,8 +949,7 @@ async function init() {
         const [
             standingsData, txData, historyData, usersData, divsData,
             nameMap,
-            stats2023, stats2024, stats2025,
-            draft2023, draft2024, draft2025,
+            statsByYear, draftByYear,
         ] = await Promise.all([
             api.getStandings(),
             api.getTransactions(),
@@ -958,12 +957,8 @@ async function init() {
             api.getLeagueUsers(),
             api.getDivisions(),
             api.getPlayerNameMap(),
-            api.getPlayerStats("2023").catch(() => ({})),
-            api.getPlayerStats("2024").catch(() => ({})),
-            api.getPlayerStats("2025").catch(() => ({})),
-            api.getDraft("2023").catch(() => []),
-            api.getDraft("2024").catch(() => []),
-            api.getDraft("2025").catch(() => []),
+            Promise.all(SEASONS.map(y => api.getPlayerStats(y).catch(() => ({})))),
+            Promise.all(SEASONS.map(y => api.getDraft(y).catch(() => []))),
         ]);
 
         standings     = standingsData;
@@ -972,12 +967,7 @@ async function init() {
         leagueUsers   = usersData;
         divisionsData = divsData;
         playerNameMap = nameMap;
-        allPlayerStats["2023"] = stats2023;
-        allPlayerStats["2024"] = stats2024;
-        allPlayerStats["2025"] = stats2025;
-        allDraftData["2023"] = draft2023;
-        allDraftData["2024"] = draft2024;
-        allDraftData["2025"] = draft2025;
+        SEASONS.forEach((y, i) => { allPlayerStats[y] = statsByYear[i]; allDraftData[y] = draftByYear[i]; });
 
         const controls = document.getElementById("s-controls");
 
@@ -996,10 +986,7 @@ async function init() {
             <div id="year-select-bar" class="filter-bar" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
                 <select id="s-select">
                     <option value="all_time">All Years</option>
-                    <option value="2026">2026</option>
-                    <option value="2025">2025</option>
-                    <option value="2024">2024</option>
-                    <option value="2023">2023</option>
+                    ${yearOptions()}
                 </select>
             </div>
         `;

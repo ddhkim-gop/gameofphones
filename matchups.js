@@ -1,9 +1,9 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS_DESC, CURRENT, latestPlayed, newestFirst, isLive } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 renderNav();
 
-const YEARS = ["2026", "2025", "2024", "2023"];
+const YEARS = SEASONS_DESC;
 const PLAYOFF_START = 15;
 
 const POS_COLORS = { QB:"#e74c82", RB:"#3ecf8e", WR:"#4299e1", TE:"#f6ad55", K:"#9f7aea", DEF:"#64748b" };
@@ -23,10 +23,8 @@ async function fetchWeekStats(year, weekStr) {
     const key = `${year}_${weekStr}`;
     if (weekStatsCache[key]) return weekStatsCache[key];
     const w = parseInt(weekStr);
-    const type = w >= PLAYOFF_START ? "post" : "regular";
-    const sleeperWeek = w >= PLAYOFF_START ? w - PLAYOFF_START + 1 : w;
     try {
-        const r = await fetch(`https://api.sleeper.app/v1/stats/nfl/${type}/${year}/${sleeperWeek}`);
+        const r = await fetch(`https://api.sleeper.app/v1/stats/nfl/regular/${year}/${w}`);
         if (!r.ok) return {};
         const data = await r.json();
         weekStatsCache[key] = data || {};
@@ -283,6 +281,7 @@ function renderMatchup(matchup, weekStr, weekStats) {
     const [t1, t2] = matchup.teams;
     const t1win = t1.points > t2.points;
     const t2win = t2.points > t1.points;
+    const live = isLive(selectedYear, weekStr);
 
     const teamCol = (team, isWinner) => {
         const rec = recordStr(weekStr, team.owner);
@@ -294,7 +293,7 @@ function renderMatchup(matchup, weekStr, weekStats) {
                     ${rec ? `<div style="font-size:10px;color:#5a6070;margin-top:1px;">${rec}</div>` : ""}
                 </div>
                 <div class="mu-score" style="color:${isWinner ? '#f0f1f3' : '#5a6070'};">${(team.points||0).toFixed(2)}</div>
-                ${isWinner
+                ${live ? "" : isWinner
                     ? `<span style="font-size:9px;font-weight:800;color:#3ecf8e;background:#0d2b1e;border-radius:4px;padding:2px 5px;flex-shrink:0;">W</span>`
                     : `<span style="font-size:9px;font-weight:800;color:#f87171;background:#2b0d0d;border-radius:4px;padding:2px 5px;flex-shrink:0;">L</span>`}
             </div>
@@ -304,7 +303,7 @@ function renderMatchup(matchup, weekStr, weekStats) {
         </div>`;
     };
 
-    const recap = generateRecap(matchup, weekStr, weekStats);
+    const recap = live ? "" : generateRecap(matchup, weekStr, weekStats);
     const chart = buildChart(t1, t2);
 
     return `<div style="background:#1e2027;border:1px solid #2d3139;border-radius:12px;overflow:hidden;">
@@ -337,7 +336,7 @@ function getWeekLabel(weekStr) {
 }
 
 async function renderWeek(weekStr, weekMatchups) {
-    const label = getWeekLabel(weekStr);
+    const label = getWeekLabel(weekStr) + (isLive(selectedYear, weekStr) ? " · in progress" : "");
     const ddhkIdx = weekMatchups.findIndex(m => m.teams?.some(t => t.owner === "ddhk"));
     const fi = ddhkIdx >= 0 ? ddhkIdx : 0;
     const ordered = fi > 0
@@ -365,23 +364,28 @@ async function renderAll(data) {
         Object.fromEntries(Object.entries(data).map(([w, games]) => [
             w, (games || []).filter(m => (m.teams || []).some(t => t.owner === selectedMuUser))
         ]).filter(([, games]) => games.length > 0));
-    const filteredWeeks = Object.keys(filteredData).sort((a, b) => parseInt(a) - parseInt(b));
+    const filteredWeeks = Object.keys(filteredData).sort(newestFirst);
     if (!filteredWeeks.length) {
         board.innerHTML = `<div style="color:#5a6070;padding:40px 0;text-align:center;">No matchups found for ${selectedMuUser}.</div>`;
+        return;
+    }
+    if (selectedWeek && !filteredData[selectedWeek]) {
+        board.innerHTML = `<div style="color:#5a6070;padding:40px 0;text-align:center;">${selectedMuUser} had no game in ${getWeekLabel(selectedWeek)}.</div>`;
         return;
     }
     const toShow = selectedWeek ? [selectedWeek] : filteredWeeks;
     // Render a loading placeholder immediately, then fill week by week
     board.innerHTML = `<div style="color:#5a6070;padding:20px 0;">Loading game stats…</div>`;
-    const rendered = await Promise.all(toShow.map(w => filteredData[w] ? renderWeek(w, filteredData[w]) : Promise.resolve("")));
+    const rendered = await Promise.all(toShow.map(w => renderWeek(w, filteredData[w])));
     board.innerHTML = rendered.join("");
 }
 
 function buildWeekSelect(data) {
     const el = document.getElementById("mu-week-select");
     if (!el) return;
-    const weeks = Object.keys(data).filter(w => parseInt(w) !== 18).sort((a, b) => parseInt(a) - parseInt(b));
+    const weeks = Object.keys(data).filter(w => parseInt(w) !== 18).sort(newestFirst);
     el.innerHTML = [`<option value="">All Weeks</option>`, ...weeks.map(w => `<option value="${w}">${getWeekLabel(w)}</option>`)].join("");
+    selectedWeek = weeks[0] || null;
     el.value = selectedWeek || "";
 }
 
@@ -391,7 +395,7 @@ async function loadYear(year) {
     try {
         if (!matchupsCache[year]) {
             const [matchupData, rosters] = await Promise.all([
-                api.getMatchups(year),
+                api.getMatchups(year, true),
                 api.getRosters(year).catch(() => []),
             ]);
             // Build player_id → team lookup from end-of-season rosters
@@ -417,9 +421,8 @@ async function loadYear(year) {
         }
         const data = matchupsCache[year] || {};
         if (!recordsCache[year]) {
-            recordsCache[year] = buildRecords(data);
+            recordsCache[year] = buildRecords(Object.fromEntries(Object.entries(data).filter(([w]) => !isLive(year, w))));
         }
-        selectedWeek = null;
         buildWeekSelect(data);
         renderAll(data);
     } catch (err) {
@@ -546,7 +549,6 @@ async function init() {
 
     document.getElementById("mu-year-select").addEventListener("change", e => {
         selectedYear = e.target.value;
-        selectedWeek = null;
         loadYear(selectedYear);
     });
     document.getElementById("mu-week-select").addEventListener("change", e => {
@@ -554,12 +556,13 @@ async function init() {
         renderAll(matchupsCache[selectedYear] || {});  // async, fire and forget
     });
 
+    selectedYear = document.getElementById("mu-year-select").value = await latestPlayed(true);
     await loadYear(selectedYear);
 
     // Build user dropdown from loaded matchup data
     try {
-        const rosters2026mu = await api.getRosters("2026").catch(() => []);
-        const activeSetMu = new Set((rosters2026mu || []).map(r => r.owner).filter(Boolean));
+        const rostersNow = await api.getRosters(CURRENT).catch(() => []);
+        const activeSetMu = new Set((rostersNow || []).map(r => r.owner).filter(Boolean));
         const muUsernames = new Set();
         // Collect all users from all cached matchup data
         Object.values(matchupsCache).forEach(yearData => {

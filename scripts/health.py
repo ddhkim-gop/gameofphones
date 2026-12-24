@@ -62,7 +62,7 @@ def league_json() -> dict:
     week = E.current_week()
     for w in (week, week - 1):
         tds = clipped = 0
-        for gid, _ in (E.game_ids(w, 2026) if w >= 1 else []):
+        for gid, _ in (E.game_ids(w) if w >= 1 else []):
             s = E.game_summary(gid)
             if not s.get("final"):
                 continue
@@ -130,6 +130,17 @@ def poller_checks() -> list[str]:
     return out
 
 
+def refresh_checks() -> list[str]:
+    """refresh_sites.sh writes the time of its last run in which all four sites went through."""
+    try:
+        last = datetime.strptime((LOGS / "site-refresh.status").read_text().strip(), "%Y-%m-%d %H:%M:%S")
+    except (FileNotFoundError, ValueError):
+        return ["site refresh has never finished on this Mac"]
+    if datetime.now() - last > timedelta(hours=2):
+        return [f"site refresh last worked {last:%b %d %H:%M} (see site-refresh.log)"]
+    return []
+
+
 def notify(msg: str) -> None:
     safe = msg.replace('"', "'")[:230]
     subprocess.run(["osascript", "-e",
@@ -163,7 +174,7 @@ def main() -> int:
         for k, (c, n) in j["coverage"].items():
             if n >= 10 and c / n < LOW_COVERAGE:
                 problems.append(f"{lg}: only {c}/{n} {k} TDs have a clip")
-    problems += poller_checks()
+    problems += poller_checks() + refresh_checks()
 
     stamp = datetime.now().strftime("%Y-%m-%d %H:%M")
     head = f"{stamp} [{a.source}] " + ("OK" if not problems else f"{len(problems)} PROBLEM(S)")

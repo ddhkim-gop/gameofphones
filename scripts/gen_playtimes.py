@@ -17,9 +17,11 @@ import re
 import urllib.request
 from pathlib import Path
 
+import season
+
 HERE = Path(__file__).parent
 OUT = HERE / ".playtimes.json"
-YEAR = 2026
+YEAR = season.nfl_season()
 PBP = f"https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_{YEAR}.csv"
 
 

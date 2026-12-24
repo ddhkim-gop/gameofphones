@@ -1,9 +1,9 @@
-import { api } from "./dataService.js?v=202612240018";
-import { renderNav } from "./components/nav.js?v=202612240018";
+import { api, SEASONS_DESC, latestPlayed, newestFirst } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 renderNav();
 
-const YEARS = ["2026", "2025", "2024", "2023"];
+const YEARS = SEASONS_DESC;
 const PLAYOFF_START = 15;
 const PLAYOFF_WEEK_NAMES = {
     [PLAYOFF_START]:   "Playoffs · Round 1",
@@ -159,7 +159,7 @@ function renderWeekSection(weekStr, matchups) {
 function renderAll(data, filterWeek) {
     const board = document.getElementById("recap-board");
     if (!board) return;
-    const weeks = Object.keys(data).sort((a, b) => parseInt(a) - parseInt(b));
+    const weeks = Object.keys(data).sort(newestFirst);
     const filtered = filterWeek === "all" ? weeks : weeks.filter(w => w === filterWeek);
     if (!filtered.length) {
         board.innerHTML = `<div style="color:#5a6070;padding:40px 0;text-align:center;">No data.</div>`;
@@ -178,7 +178,7 @@ async function loadYear(year) {
 }
 
 function buildWeekOptions(data) {
-    const weeks = Object.keys(data).sort((a, b) => parseInt(a) - parseInt(b));
+    const weeks = Object.keys(data).sort(newestFirst);
     return `<option value="all">All Weeks</option>`
         + weeks.map(w => `<option value="${w}">${weekLabel(w)}</option>`).join("");
 }
@@ -216,7 +216,8 @@ async function init() {
             const data = await loadYear(year);
             weekSel.innerHTML = buildWeekOptions(data);
             weekSel.disabled = false;
-            renderAll(data, "all");
+            weekSel.value = Object.keys(data).sort(newestFirst)[0] || "all";
+            renderAll(data, weekSel.value);
         } catch (err) {
             document.getElementById("recap-board").innerHTML =
                 `<div style="color:#f87171;padding:20px 0;">Error loading matchups: ${err.message}</div>`;
@@ -229,7 +230,8 @@ async function init() {
         if (data) renderAll(data, e.target.value);
     });
 
-    onYearChange(selectedYear);
+    yearSel.value = await latestPlayed();
+    onYearChange(yearSel.value);
 }
 
 init();
