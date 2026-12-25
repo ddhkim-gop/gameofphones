@@ -6636,21 +6636,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 190
         },
         {
-          "player_id": "11643",
-          "espn_id": null,
-          "name": "Jaylen Wright",
-          "position": "RB",
-          "team": "MIA",
-          "birth_date": "2003-04-01",
-          "college": "Tennessee",
-          "height": "70",
-          "weight": "205",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 174
-        },
-        {
           "player_id": "1166",
           "espn_id": 14880,
           "name": "Kirk Cousins",
@@ -6814,6 +6799,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 7
+        },
+        {
+          "player_id": "4018",
+          "espn_id": 3116385,
+          "name": "Joe Mixon",
+          "position": "RB",
+          "team": "SEA",
+          "birth_date": "1996-07-24",
+          "college": "Oklahoma",
+          "height": "73",
+          "weight": "224",
+          "years_exp": 9,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 164
         },
         {
           "player_id": "4217",
@@ -11308,6 +11308,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 7:49 AM PT",
+      "transaction_id": "1442216740548259840",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Joe Mixon",
+          "position": "RB",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
