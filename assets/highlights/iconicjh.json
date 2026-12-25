@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50879212/caleb-williams-finds-rome-odunze-td-bears-strike-first",
+      "player": "Rome Odunze",
+      "meta": "WR \u00b7 CHI",
+      "date": "2026-12-25",
+      "author": "ESPN",
+      "text": "Caleb Williams finds Rome Odunze for a TD as Bears strike first",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873141",
+      "game_id": "401873141",
+      "game_time": "Q1 3:27",
+      "play_key": "401873141:401873141798",
+      "played_at": "2026-12-25T18:28:06Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/91c7806f701247f9bfe750e933270309866/91c7806f701247f9bfe750e933270309866.jpg",
+      "published": "2026-12-25T18:41:15Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/91c7806f-7012-47f9-bfe7-50e933270309/91c7806f-7012-47f9-bfe7-50e933270309.mp4"
+    },
+    {
       "url": "https://x.com/Patriots/status/2135228471487975764",
       "player": "Tommy DeVito",
       "meta": "QB \u00b7 NE",

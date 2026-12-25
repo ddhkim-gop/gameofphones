@@ -853,6 +853,7 @@ https://www.espn.com/video/clip/_/id/50870629/inside-geno-smith-generous-gift-of
 https://www.espn.com/video/clip/_/id/50876194/cj-stroud-hits-foster-moreau-impressive-texans-td
 https://www.espn.com/video/clip/_/id/50876332/tank-bigsby-marches-eagles-rushing-td
 https://www.espn.com/video/clip/_/id/50876950/texans-take-late-lead-cj-stroud-clutch-td-marvin-harrison-jr
+https://www.espn.com/video/clip/_/id/50879212/caleb-williams-finds-rome-odunze-td-bears-strike-first
 https://www.youtube.com/shorts/-150A9vaDV0
 https://www.youtube.com/shorts/-Prt969WqGo
 https://www.youtube.com/shorts/-hYZPx0E-Mw
@@ -916,7 +917,6 @@ https://www.youtube.com/shorts/9yKIEEH83wg
 https://www.youtube.com/shorts/A6mQgI6VPdk
 https://www.youtube.com/shorts/AE3tfckfcig
 https://www.youtube.com/shorts/AEShZ-4DnFM
-https://www.youtube.com/shorts/AH2V8GEs1T0
 https://www.youtube.com/shorts/AHJBLVRyAEI
 https://www.youtube.com/shorts/AHuQdwhs7x4
 https://www.youtube.com/shorts/ANOb5knikpA
@@ -1146,7 +1146,6 @@ https://www.youtube.com/shorts/dm6gIcjk2Zg
 https://www.youtube.com/shorts/e6LWculNobs
 https://www.youtube.com/shorts/eKNBuASQPpY
 https://www.youtube.com/shorts/eLRl3g6JkK8
-https://www.youtube.com/shorts/eX8wLOE4Isw
 https://www.youtube.com/shorts/efWpUrFJ14M
 https://www.youtube.com/shorts/elHjI0TnNjQ
 https://www.youtube.com/shorts/eo8dAERJs2o
@@ -1166,10 +1165,12 @@ https://www.youtube.com/shorts/fmwzaAO-JKM
 https://www.youtube.com/shorts/g-a_VJnJeFU
 https://www.youtube.com/shorts/gIdO_jNyg8s
 https://www.youtube.com/shorts/gQuKLs3myIc
+https://www.youtube.com/shorts/g_t4LYE_FmQ
 https://www.youtube.com/shorts/gmNiNpm5m4w
 https://www.youtube.com/shorts/gwKbE4P33TY
 https://www.youtube.com/shorts/hDMNfLxDHVs
 https://www.youtube.com/shorts/hFq1DmgUc7w
+https://www.youtube.com/shorts/hN0_Acg0e0I
 https://www.youtube.com/shorts/hPdWFeXsiDs
 https://www.youtube.com/shorts/hW1joU7ITfo
 https://www.youtube.com/shorts/hXTUbJu4D3U
@@ -1366,10 +1367,14 @@ https://x.com/BuffaloBills/status/2134489376541335962
 https://x.com/BuffaloBills/status/2134491214317576221
 https://x.com/BuffaloBills/status/2134496669504868582
 https://x.com/BuffaloBills/status/2134501303199945193
+https://x.com/BuffaloBills/status/2136576884641276239
 https://x.com/ChiSportsTracks/status/2095307339750404405
 https://x.com/ChicagoBears/status/2134460427287265453
 https://x.com/ChicagoBears/status/2134461511242489999
 https://x.com/ChicagoBears/status/2134498644606750752
+https://x.com/ChicagoBears/status/2136529912810873310
+https://x.com/ChicagoBears/status/2136553154355359905
+https://x.com/ChicagoBears/status/2136559946858696950
 https://x.com/Chiefs/status/2128693438606610793
 https://x.com/Chiefs/status/2128695222096072992
 https://x.com/Chiefs/status/2128696529322139856
@@ -1722,6 +1727,10 @@ https://x.com/NFL/status/2136311274502041933
 https://x.com/NFL/status/2136532328797163824
 https://x.com/NFL/status/2136534573479542868
 https://x.com/NFL/status/2136552979062739245
+https://x.com/NFL/status/2136559809017078087
+https://x.com/NFL/status/2136567188009943436
+https://x.com/NFL/status/2136568465527828653
+https://x.com/NFL/status/2136568778418729209
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1928,6 +1937,7 @@ https://x.com/packers/status/2134749518105104384
 https://x.com/packers/status/2136516501259911357
 https://x.com/packers/status/2136532421927473323
 https://x.com/packers/status/2136540003215855893
+https://x.com/packers/status/2136568778305462604
 https://x.com/rannyxkmj/status/2097884866348216770
 https://x.com/steelers/status/2129761034143506608
 https://x.com/steelers/status/2129768593956937937
