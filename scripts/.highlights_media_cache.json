@@ -28821,6 +28821,15 @@
   "published": "2026-12-25T18:48:31Z",
   "video": "https://video.twimg.com/amplify_video/2136534473973850112/vid/avc1/1920x1080/4ZmVtDNQALkev1cP.mp4"
  },
+ "https://x.com/NFL/status/2136552979062739245": {
+  "game_id": "401873141",
+  "game_time": "Q3 3:58",
+  "play_key": "401873141:4018731412795",
+  "played_at": "2026-12-25T20:00:45Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136552858677846016/img/T72KQGyi2YS3TkDL.jpg",
+  "published": "2026-12-25T20:01:40Z",
+  "video": "https://video.twimg.com/amplify_video/2136552858677846016/vid/avc1/1920x1080/FDdKuFcxNvYq_JHX.mp4"
+ },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2098241229179981824/vid/avc1/1920x1080/Z9YA4l2bMWqkTm7Y.mp4?tag=29"
@@ -32251,6 +32260,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136532306219171840/img/85w2xq8lJ2d74xPi.jpg",
   "published": "2026-12-25T18:39:58Z",
   "video": "https://video.twimg.com/amplify_video/2136532306219171840/vid/avc1/1920x1080/HRShiVDB_jwr_P9i.mp4"
+ },
+ "https://x.com/packers/status/2136540003215855893": {
+  "game_id": "401873141",
+  "game_time": "Q2 5:00",
+  "play_key": "401873141:4018731411751",
+  "played_at": "2026-12-25T19:08:38Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136539824425197568/img/-1x7PEwvGCF_FJH9.jpg",
+  "published": "2026-12-25T19:10:06Z",
+  "video": "https://video.twimg.com/amplify_video/2136539824425197568/vid/avc1/1920x1080/Pa0oeTYY68UgUJcW.mp4"
  },
  "https://x.com/steelers/status/2105854701149311126": {
   "game_id": "401872964",
