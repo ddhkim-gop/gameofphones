@@ -5204,7 +5204,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 132
         },
         {
@@ -5339,7 +5339,7 @@ window.__STATIC_DATA__ = {
           "weight": "195",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 156
         },
         {
@@ -5645,7 +5645,7 @@ window.__STATIC_DATA__ = {
           "weight": "224",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 125
         },
         {
@@ -5855,7 +5855,7 @@ window.__STATIC_DATA__ = {
           "weight": "191",
           "years_exp": 11,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 105
         },
         {
@@ -5930,7 +5930,7 @@ window.__STATIC_DATA__ = {
           "weight": "208",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 85
         },
         {
@@ -6080,7 +6080,7 @@ window.__STATIC_DATA__ = {
           "weight": "165",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 187
         },
         {
@@ -6206,7 +6206,7 @@ window.__STATIC_DATA__ = {
           "weight": "174",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 573
         },
         {
@@ -6240,21 +6240,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 503
         },
         {
-          "player_id": "12491",
-          "espn_id": null,
-          "name": "Corey Kiner",
-          "position": "RB",
-          "team": "NE",
-          "birth_date": "2002-01-21",
-          "college": "Cincinnati",
-          "height": "69",
-          "weight": "209",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 487
-        },
-        {
           "player_id": "12493",
           "espn_id": null,
           "name": "Oronde Gadsden",
@@ -6283,6 +6268,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 678
+        },
+        {
+          "player_id": "12787",
+          "espn_id": null,
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB",
+          "birth_date": "2001-06-09",
+          "college": "LSU",
+          "height": "69",
+          "weight": "210",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 655
         },
         {
           "player_id": "13272",
@@ -7283,7 +7283,7 @@ window.__STATIC_DATA__ = {
           "weight": "223",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 20
         },
         {
@@ -7343,7 +7343,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 42
         },
         {
@@ -7889,7 +7889,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "search_rank": 679
         },
         {
@@ -7934,7 +7934,7 @@ window.__STATIC_DATA__ = {
           "weight": "185",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 484
         },
         {
@@ -8740,8 +8740,8 @@ window.__STATIC_DATA__ = {
           "height": "72",
           "weight": "212",
           "years_exp": 0,
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": "Questionable",
           "search_rank": 15
         },
         {
@@ -9152,7 +9152,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 62
         },
         {
@@ -9488,7 +9488,7 @@ window.__STATIC_DATA__ = {
           "weight": "235",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 19
         },
         {
@@ -9758,7 +9758,7 @@ window.__STATIC_DATA__ = {
           "weight": "240",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 456
         },
         {
@@ -9803,7 +9803,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 15
         },
         {
@@ -9989,7 +9989,7 @@ window.__STATIC_DATA__ = {
           "weight": "208",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 105
         },
         {
@@ -10334,7 +10334,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 64
         },
         {
@@ -10394,7 +10394,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 101
         }
       ]
@@ -11308,6 +11308,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 1:20 AM PT",
+      "transaction_id": "1442118754849800192",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "NoSkilzPak"
+      ],
+      "added": [
+        {
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Corey Kiner",
+          "position": "RB",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
@@ -74045,7 +74073,8 @@ window.__STATIC_DATA__ = {
     "Skyler Bell": "13402",
     "Deebo Samuel Sr.": "5872",
     "Michael Pittman Jr.": "6819",
-    "Brian Robinson Jr.": "8154"
+    "Brian Robinson Jr.": "8154",
+    "Josh Williams": "12787"
   },
   "player_values": {
     "Evan Anderson": {
