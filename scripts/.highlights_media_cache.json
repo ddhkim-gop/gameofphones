@@ -7379,7 +7379,7 @@
   "game_time": "Q1 4:14",
   "play_key": "401873140:401873140593",
   "played_at": "2026-12-25T01:33:45Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/02380d39-cecc-4715-b063-0b7d511f5dcb/02380d39-cecc-4715-b063-0b7d511f5dcb.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/02380d39cecc4715b0630b7d511f5dcb1431/02380d39cecc4715b0630b7d511f5dcb1431.jpg",
   "published": "2026-12-25T01:43:11Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/02380d39-cecc-4715-b063-0b7d511f5dcb/02380d39-cecc-4715-b063-0b7d511f5dcb.mp4"
  },
@@ -7389,9 +7389,19 @@
   "game_time": "Q2 8:36",
   "play_key": "401873140:4018731401270",
   "played_at": "2026-12-25T02:03:03Z",
-  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/f03b334f-8dcb-4311-a696-5bd27b142f53/f03b334f-8dcb-4311-a696-5bd27b142f53.jpg",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/f03b334f8dcb4311a6965bd27b142f531419/f03b334f8dcb4311a6965bd27b142f531419.jpg",
   "published": "2026-12-25T02:11:16Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f03b334f-8dcb-4311-a696-5bd27b142f53/f03b334f-8dcb-4311-a696-5bd27b142f53.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50876950/texans-take-late-lead-cj-stroud-clutch-td-marvin-harrison-jr": {
+  "espn_game": "401873140",
+  "game_id": "401873140",
+  "game_time": "Q4 0:46",
+  "play_key": "401873140:4018731404006",
+  "played_at": "2026-12-25T04:06:01Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ee96fbd5eaeb4c1d88894e921d496a581422/ee96fbd5eaeb4c1d88894e921d496a581422.jpg",
+  "published": "2026-12-25T04:27:07Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/ee96fbd5-eaeb-4c1d-8889-4e921d496a58/ee96fbd5-eaeb-4c1d-8889-4e921d496a58.mp4"
  },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
@@ -8942,6 +8952,11 @@
   "poster": "https://i.ytimg.com/vi/9G7wWz30eF4/hqdefault.jpg",
   "published": "2026-11-01T17:15:04Z",
   "youtube": "9G7wWz30eF4"
+ },
+ "https://www.youtube.com/shorts/9Goup2vFAY0": {
+  "poster": "https://i.ytimg.com/vi/9Goup2vFAY0/hqdefault.jpg",
+  "published": "2026-12-25T18:00:11Z",
+  "youtube": "9Goup2vFAY0"
  },
  "https://www.youtube.com/shorts/9JftUN8Uj_M": {
   "poster": "https://i.ytimg.com/vi/9JftUN8Uj_M/hqdefault.jpg",
@@ -11064,6 +11079,11 @@
   "published": "2026-11-01T15:48:54Z",
   "youtube": "MP0sw4nqu7Y"
  },
+ "https://www.youtube.com/shorts/MRtO-QhLyMo": {
+  "poster": "https://i.ytimg.com/vi/MRtO-QhLyMo/hqdefault.jpg",
+  "published": "2026-12-25T17:00:16Z",
+  "youtube": "MRtO-QhLyMo"
+ },
  "https://www.youtube.com/shorts/MSuXa5n6yUY": {
   "poster": "https://i.ytimg.com/vi/MSuXa5n6yUY/hqdefault.jpg",
   "published": "2026-12-13T22:04:10Z",
@@ -11814,6 +11834,11 @@
   "published": "2026-10-04T14:54:57Z",
   "youtube": "RWWz3K6MydA"
  },
+ "https://www.youtube.com/shorts/RW_sKgPS_aY": {
+  "poster": "https://i.ytimg.com/vi/RW_sKgPS_aY/hqdefault.jpg",
+  "published": "2026-12-25T14:00:17Z",
+  "youtube": "RW_sKgPS_aY"
+ },
  "https://www.youtube.com/shorts/RWt7SK5y4a0": {
   "poster": "https://i.ytimg.com/vi/RWt7SK5y4a0/hqdefault.jpg",
   "published": "2026-10-18T23:40:00Z",
@@ -12511,6 +12536,11 @@
   "poster": "https://i.ytimg.com/vi/V_HM8SC3jrY/hqdefault.jpg",
   "published": "2026-12-20T17:39:05Z",
   "youtube": "V_HM8SC3jrY"
+ },
+ "https://www.youtube.com/shorts/Vfc4wBFVGlA": {
+  "poster": "https://i.ytimg.com/vi/Vfc4wBFVGlA/hqdefault.jpg",
+  "published": "2026-12-25T19:21:40Z",
+  "youtube": "Vfc4wBFVGlA"
  },
  "https://www.youtube.com/shorts/VkfGIOsVcsI": {
   "poster": "https://i.ytimg.com/vi/VkfGIOsVcsI/hqdefault.jpg",
@@ -28777,6 +28807,20 @@
   "published": "2026-12-25T04:01:13Z",
   "video": "https://video.twimg.com/amplify_video/2136311179035435008/vid/avc1/1920x1080/EofYyfYAZrRZKCPA.mp4"
  },
+ "https://x.com/NFL/status/2136532328797163824": {
+  "game_id": "401873141",
+  "game_time": "Q1 0:34",
+  "play_key": "401873141:4018731411024",
+  "played_at": "2026-12-25T18:39:19Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136532220521111553/img/WvF9jj09-uAY9HQU.jpg",
+  "published": "2026-12-25T18:39:36Z",
+  "video": "https://video.twimg.com/amplify_video/2136532220521111553/vid/avc1/1920x1080/zrKjDidCGbyrmlAO.mp4"
+ },
+ "https://x.com/NFL/status/2136534573479542868": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136534473973850112/img/7oc5q7-zcHCgayJK.jpg",
+  "published": "2026-12-25T18:48:31Z",
+  "video": "https://video.twimg.com/amplify_video/2136534473973850112/vid/avc1/1920x1080/4ZmVtDNQALkev1cP.mp4"
+ },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2098241229179981824/vid/avc1/1920x1080/Z9YA4l2bMWqkTm7Y.mp4?tag=29"
@@ -32193,6 +32237,20 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2134749411653701632/img/tVbrhMzWzbyb3TJ8.jpg",
   "published": "2026-12-20T20:35:21Z",
   "video": "https://video.twimg.com/amplify_video/2134749411653701632/vid/avc1/1920x1080/1fuvUaxygEd6-TNm.mp4"
+ },
+ "https://x.com/packers/status/2136516501259911357": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136516264411398144/img/sfbkjS4Z5LhheIUu.jpg",
+  "published": "2026-12-25T17:36:43Z",
+  "video": "https://video.twimg.com/amplify_video/2136516264411398144/vid/avc1/1080x1350/AV-THz8CMGTLfrmr.mp4"
+ },
+ "https://x.com/packers/status/2136532421927473323": {
+  "game_id": "401873141",
+  "game_time": "Q1 0:34",
+  "play_key": "401873141:4018731411024",
+  "played_at": "2026-12-25T18:39:19Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136532306219171840/img/85w2xq8lJ2d74xPi.jpg",
+  "published": "2026-12-25T18:39:58Z",
+  "video": "https://video.twimg.com/amplify_video/2136532306219171840/vid/avc1/1920x1080/HRShiVDB_jwr_P9i.mp4"
  },
  "https://x.com/steelers/status/2105854701149311126": {
   "game_id": "401872964",

@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/packers/status/2136532421927473323",
+      "player": "Christian Watson",
+      "meta": "WR \u00b7 GB",
+      "date": "2026-12-25",
+      "author": "packers",
+      "text": "What a play!!\n\n#ProBowlVote | Jordan Love | Christian Watson\n\n\ud83d\udcfa: Netflix",
+      "verified": true,
+      "faves": 684,
+      "secs": 10,
+      "game_id": "401873141",
+      "game_time": "Q1 0:34",
+      "play_key": "401873141:4018731411024",
+      "played_at": "2026-12-25T18:39:19Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136532306219171840/img/85w2xq8lJ2d74xPi.jpg",
+      "published": "2026-12-25T18:39:58Z",
+      "video": "https://video.twimg.com/amplify_video/2136532306219171840/vid/avc1/1920x1080/HRShiVDB_jwr_P9i.mp4",
+      "author_name": "Green Bay Packers",
+      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50876332/tank-bigsby-marches-eagles-rushing-td",
       "player": "Tank Bigsby",
       "meta": "RB \u00b7 PHI",
@@ -18,7 +39,7 @@
       "game_time": "Q2 8:36",
       "play_key": "401873140:4018731401270",
       "played_at": "2026-12-25T02:03:03Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/f03b334f-8dcb-4311-a696-5bd27b142f53/f03b334f-8dcb-4311-a696-5bd27b142f53.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/f03b334f8dcb4311a6965bd27b142f531419/f03b334f8dcb4311a6965bd27b142f531419.jpg",
       "published": "2026-12-25T02:11:16Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f03b334f-8dcb-4311-a696-5bd27b142f53/f03b334f-8dcb-4311-a696-5bd27b142f53.mp4"
     },
