@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -377,21 +377,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50809249/why-taylor-lewan-adam-schefter-counting-patrick-mahomes",
-      "player": "Patrick Mahomes",
-      "meta": "QB \u00b7 KC",
-      "date": "2026-12-17",
-      "author": "ESPN",
-      "text": "Why Taylor Lewan, Adam Schefter aren't counting out Patrick Mahomes",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873139",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.jpg",
-      "published": "2026-12-17T14:47:10Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1217/ss_20261217_094711451_3794836/ss_20261217_094711451_3794836.mp4"
     }
   ]
 }

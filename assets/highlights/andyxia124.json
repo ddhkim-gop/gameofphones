@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -287,23 +287,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/c3cf0910-d19c-4200-b6e5-7a1206800ef3/c3cf0910-d19c-4200-b6e5-7a1206800ef3.jpg",
       "published": "2026-12-20T21:30:55Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c3cf0910-d19c-4200-b6e5-7a1206800ef3/c3cf0910-d19c-4200-b6e5-7a1206800ef3.mp4"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/TJw4B7PFNp8",
-      "player": "Drake London",
-      "meta": "WR \u00b7 ATL",
-      "date": "2026-12-17",
-      "author": "AtlantaFalcons",
-      "text": "Drake London loves a spin move #nfl #falcons #drakelondon",
-      "verified": false,
-      "faves": 55,
-      "secs": 46,
-      "poster": "https://i.ytimg.com/vi/TJw4B7PFNp8/hqdefault.jpg",
-      "published": "2026-12-17T15:58:13Z",
-      "youtube": "TJw4B7PFNp8",
-      "author_name": "Atlanta Falcons",
-      "avatar": "",
-      "author_verified": true
     }
   ]
 }

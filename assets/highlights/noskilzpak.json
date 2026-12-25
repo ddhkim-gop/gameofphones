@@ -1,6 +1,6 @@
 {
   "team": "NoSkilzPak",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -120,7 +120,7 @@
       "published": "2026-12-20T19:44:44Z",
       "video": "https://video.twimg.com/amplify_video/2134735870838063105/vid/avc1/1920x1080/2_KHNAb6kSzwU4Uv.mp4",
       "author_name": "Houston Texans",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2124921574671228928/5dIrq0Lu_normal.jpg",
       "author_verified": true
     },
     {
