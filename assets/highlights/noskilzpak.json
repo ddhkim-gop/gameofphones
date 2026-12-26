@@ -204,6 +204,23 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4a688fb1-be57-457b-95d0-1319d06cdbc8/4a688fb1-be57-457b-95d0-1319d06cdbc8.mp4"
     },
     {
+      "url": "https://x.com/NFL/status/2136637346271670412",
+      "player": "Sam Darnold",
+      "meta": "QB \u00b7 SEA",
+      "date": "2026-12-26",
+      "author": "NFL",
+      "text": "Darnold and JSN cooking already  \n\nLARvsSEA on FOX/FOX One\nStream on @NFLPlus",
+      "verified": false,
+      "faves": 78,
+      "secs": 10,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136637248422776832/img/T9h7hLqrAnOfvCdX.jpg",
+      "published": "2026-12-26T01:36:54Z",
+      "video": "https://video.twimg.com/amplify_video/2136637248422776832/vid/avc1/1920x1080/g6CavCUU6qo1zi0o.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50848715/what-carson-beck-return-means-arizona",
       "player": "Carson Beck",
       "meta": "QB \u00b7 ARI",
@@ -217,23 +234,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_Cardinals_lose_to_Jets_IA/dm_261221_Cardinals_lose_to_Jets_IA.jpg",
       "published": "2026-12-21T15:26:23Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/dm_261221_Cardinals_lose_to_Jets_IA/dm_261221_Cardinals_lose_to_Jets_IA.mp4"
-    },
-    {
-      "url": "https://x.com/NFL/status/2134438070078570705",
-      "player": "Sam Darnold",
-      "meta": "QB \u00b7 SEA",
-      "date": "2026-12-19",
-      "author": "NFL",
-      "text": "DARNOLD TO JSN FOR SIX\n\nSEAvsPHI on FOX/FOX One\nStream on @NFLPlus",
-      "verified": false,
-      "faves": 2393,
-      "secs": 11,
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134437804751089664/img/D011U70kg0QdIK31.jpg",
-      "published": "2026-12-19T23:57:46Z",
-      "video": "https://video.twimg.com/amplify_video/2134437804751089664/vid/avc1/1920x1080/JcNokJFbiR7gRHWx.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
     }
   ]
 }

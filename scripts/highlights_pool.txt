@@ -854,6 +854,9 @@ https://www.espn.com/video/clip/_/id/50876194/cj-stroud-hits-foster-moreau-impre
 https://www.espn.com/video/clip/_/id/50876332/tank-bigsby-marches-eagles-rushing-td
 https://www.espn.com/video/clip/_/id/50876950/texans-take-late-lead-cj-stroud-clutch-td-marvin-harrison-jr
 https://www.espn.com/video/clip/_/id/50879212/caleb-williams-finds-rome-odunze-td-bears-strike-first
+https://www.espn.com/video/clip/_/id/50880289/josh-allen-lasers-td-pass-dalton-kincaid-buffalo
+https://www.espn.com/video/clip/_/id/50880702/bo-nix-delivers-go-ahead-td-pat-bryant
+https://www.espn.com/video/clip/_/id/50880800/josh-allen-spots-khalil-shakir-game-tying-td
 https://www.youtube.com/shorts/-150A9vaDV0
 https://www.youtube.com/shorts/-Prt969WqGo
 https://www.youtube.com/shorts/-hYZPx0E-Mw
@@ -1208,7 +1211,6 @@ https://www.youtube.com/shorts/mFf8Zi6CixY
 https://www.youtube.com/shorts/mGJvXlujReY
 https://www.youtube.com/shorts/mKX2NIRYjfE
 https://www.youtube.com/shorts/mNfSJiIzre4
-https://www.youtube.com/shorts/mOXqlQ4_K5c
 https://www.youtube.com/shorts/mR1NsPwu2vk
 https://www.youtube.com/shorts/m_y22WRyxok
 https://www.youtube.com/shorts/mzPit1U9boM
@@ -1287,7 +1289,6 @@ https://www.youtube.com/shorts/x0UY-mUxYZ8
 https://www.youtube.com/shorts/x5VC6NjYSR8
 https://www.youtube.com/shorts/xANVDDmjYGo
 https://www.youtube.com/shorts/xEcUf7rNh5c
-https://www.youtube.com/shorts/xT0HKXvLznA
 https://www.youtube.com/shorts/xafut2NyiaY
 https://www.youtube.com/shorts/xizuDLcXZ5Q
 https://www.youtube.com/shorts/xwUccKganlc
@@ -1313,8 +1314,6 @@ https://x.com/49ers/status/2129642650747970000
 https://x.com/49ers/status/2129650973513519123
 https://x.com/49ers/status/2129651906947719484
 https://x.com/49ers/status/2129659641051205794
-https://x.com/49ers/status/2133736849659363596
-https://x.com/49ers/status/2133741771649937552
 https://x.com/AFantasyFormula/status/2090575974840561965
 https://x.com/AdamSchefter/status/2095964161415196956
 https://x.com/AdamSchefter/status/2096016706699186554
@@ -1603,12 +1602,6 @@ https://x.com/NFL/status/2130118082026930223
 https://x.com/NFL/status/2130121844867187185
 https://x.com/NFL/status/2130126233006743594
 https://x.com/NFL/status/2130129673996968226
-https://x.com/NFL/status/2133732680143650859
-https://x.com/NFL/status/2133735630677184651
-https://x.com/NFL/status/2133736270107148463
-https://x.com/NFL/status/2133739184175407473
-https://x.com/NFL/status/2133740658427150519
-https://x.com/NFL/status/2133741351829488071
 https://x.com/NFL/status/2133744705410306361
 https://x.com/NFL/status/2133745130926714991
 https://x.com/NFL/status/2133747649379758340
@@ -1738,6 +1731,9 @@ https://x.com/NFL/status/2136617602478641627
 https://x.com/NFL/status/2136623028947525820
 https://x.com/NFL/status/2136624127179964700
 https://x.com/NFL/status/2136624613199167536
+https://x.com/NFL/status/2136633715191402506
+https://x.com/NFL/status/2136634742837858371
+https://x.com/NFL/status/2136637346271670412
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1919,8 +1915,6 @@ https://x.com/avicarrgloth/status/2096050183070941426
 https://x.com/balls_out_bets/status/2096092955010273406
 https://x.com/bet_105/status/2095896428786684321
 https://x.com/burgermanders/status/2096208530218811728
-https://x.com/chargers/status/2133738970404323766
-https://x.com/chargers/status/2133739679438753845
 https://x.com/chargers/status/2133780450032468445
 https://x.com/cooterdoodle/status/2095888393615904800
 https://x.com/dallascowboys/status/2095949595217932480
