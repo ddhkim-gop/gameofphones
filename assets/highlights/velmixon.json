@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Seahawks/status/2136648976443310382",
+      "player": "AJ Barner",
+      "meta": "TE \u00b7 SEA",
+      "date": "2026-12-26",
+      "author": "Seahawks",
+      "text": "WELCOME TO THE BARN SHOW \ud83d\udde3\ufe0f\n\n#ProBowlVote + @_ajbarner_",
+      "verified": true,
+      "faves": 616,
+      "secs": 0,
+      "game_id": "401873143",
+      "game_time": "Q2 1:57",
+      "play_key": "401873143:4018731431580",
+      "played_at": "2026-12-26T02:22:14Z",
+      "poster": "https://pbs.twimg.com/tweet_video_thumb/Habm0MRbAAAAXke.jpg",
+      "published": "2026-12-26T02:23:07Z",
+      "video": "https://video.twimg.com/tweet_video/Habm0MRbAAAAXke.mp4",
+      "author_name": "Seattle Seahawks",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2136623028947525820",
       "player": "Wil Lutz",
       "meta": "K \u00b7 DEN",

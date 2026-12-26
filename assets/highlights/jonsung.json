@@ -406,23 +406,25 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50833043/kyle-monangai-goes-untouched-bears-td",
+      "url": "https://x.com/ChicagoBears/status/2134460427287265453",
       "player": "Kyle Monangai",
       "meta": "RB \u00b7 CHI",
       "date": "2026-12-20",
-      "author": "ESPN",
-      "text": "Kyle Monangai goes untouched for a Bears TD",
+      "author": "ChicagoBears",
+      "text": "MONANGAIIIIIIIIIII\n\n#ProBowlVote + @kylemonangai",
       "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873126",
+      "faves": 3922,
+      "secs": 13,
       "game_id": "401873126",
       "game_time": "Q1 11:20",
       "play_key": "401873126:401873126215",
       "played_at": "2026-12-20T01:25:33Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/f1f3426b4b5f43c2b99af0ca126dac871247/f1f3426b4b5f43c2b99af0ca126dac871247.jpg",
-      "published": "2026-12-20T01:33:25Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f1f3426b-4b5f-43c2-b99a-f0ca126dac87/f1f3426b-4b5f-43c2-b99a-f0ca126dac87.mp4"
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134460325084659712/img/Rgh0gVtniUF0kbbY.jpg",
+      "published": "2026-12-20T01:26:36Z",
+      "video": "https://video.twimg.com/amplify_video/2134460325084659712/vid/avc1/1920x1080/mtcjtrCZw6Rgsq-K.mp4",
+      "author_name": "Chicago Bears",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://x.com/Eagles/status/2134434096537346465",
@@ -465,6 +467,21 @@
       "author_name": "Philadelphia Eagles",
       "avatar": "",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50879925/kyle-monangai-injures-knee-late-leg-pull-zaire-franklin",
+      "player": "Kyle Monangai",
+      "meta": "RB \u00b7 CHI",
+      "date": "2026-12-25",
+      "author": "ESPN",
+      "text": "Kyle Monangai injures knee after late leg pull from Zaire Franklin",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873141",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/35009e242131480193205babb0fda3f91009/35009e242131480193205babb0fda3f91009.jpg",
+      "published": "2026-12-25T21:45:40Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/35009e24-2131-4801-9320-5babb0fda3f9/35009e24-2131-4801-9320-5babb0fda3f9.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50870629/inside-geno-smith-generous-gift-offensive-linemen",
