@@ -1,8 +1,29 @@
 {
   "team": "velmixon",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/NFL/status/2136623028947525820",
+      "player": "Wil Lutz",
+      "meta": "K \u00b7 DEN",
+      "date": "2026-12-26",
+      "author": "NFL",
+      "text": "Wil Lutz hits the field goal to give the @broncos the lead with 90 seconds left \ud83d\udc40\n\nBUFvsDEN on Netflix",
+      "verified": true,
+      "faves": 192,
+      "secs": 5,
+      "game_id": "401873142",
+      "game_time": "Q4 1:30",
+      "play_key": "401873142:4018731424191",
+      "played_at": "2026-12-26T00:39:16Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136622944335822848/img/aasRb05nvRCSLAph.jpg",
+      "published": "2026-12-26T00:40:01Z",
+      "video": "https://video.twimg.com/amplify_video/2136622944335822848/vid/avc1/1920x1080/osKniHwkGJAh0joE.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50854725/tommy-devito-td-pass-hunter-henry-wins-patriots",
       "player": "Hunter Henry",
@@ -360,25 +381,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/4a688fb1be57457b95d01319d06cdbc81202/4a688fb1be57457b95d01319d06cdbc81202.jpg",
       "published": "2026-12-20T00:14:59Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4a688fb1-be57-457b-95d0-1319d06cdbc8/4a688fb1-be57-457b-95d0-1319d06cdbc8.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50814480/purdy-throws-dart-kittle-extend-49ers-lead",
-      "player": "Jaxson Dart",
-      "meta": "QB \u00b7 NYG",
-      "date": "2026-12-18",
-      "author": "ESPN",
-      "text": "Purdy throws dart to Kittle to extend 49ers' lead",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873124",
-      "game_id": "401873124",
-      "game_time": "Q2 9:57",
-      "play_key": "401873124:4018731241249",
-      "played_at": "2026-12-18T02:02:50Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dab5441d505e49b8a545c78147dc12ac1418/dab5441d505e49b8a545c78147dc12ac1418.jpg",
-      "published": "2026-12-18T02:15:08Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4"
     }
   ]
 }

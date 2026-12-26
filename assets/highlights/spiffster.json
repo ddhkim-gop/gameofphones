@@ -1,8 +1,29 @@
 {
   "team": "spiffster",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/BuffaloBills/status/2136594093996232902",
+      "player": "Dalton Kincaid",
+      "meta": "TE \u00b7 BUF",
+      "date": "2026-12-25",
+      "author": "BuffaloBills",
+      "text": "A dot from @joshallenqb\n\n\ud83d\udcfa: Netflix",
+      "verified": true,
+      "faves": 1575,
+      "secs": 13,
+      "game_id": "401873142",
+      "game_time": "Q2 3:19",
+      "play_key": "401873142:4018731421652",
+      "played_at": "2026-12-25T22:41:53Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136593472576524288/img/4-2gsi-bE7ytt9uA.jpg",
+      "published": "2026-12-25T22:45:02Z",
+      "video": "https://video.twimg.com/amplify_video/2136593472576524288/vid/avc1/1920x1080/joEAykx14t0pB7Zh.mp4",
+      "author_name": "Buffalo Bills",
+      "avatar": "",
+      "author_verified": true
+    },
     {
       "url": "https://x.com/HoustonTexans/status/2136313010914263210",
       "player": "C.J. Stroud",

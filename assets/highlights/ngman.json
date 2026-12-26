@@ -1,8 +1,29 @@
 {
   "team": "ngman",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/Broncos/status/2136613501535912209",
+      "player": "Bo Nix",
+      "meta": "QB \u00b7 DEN",
+      "date": "2026-12-26",
+      "author": "Broncos",
+      "text": "Patty Ice \ud83e\uddca\n\n#ProBowlVote + @PatBryant",
+      "verified": true,
+      "faves": 899,
+      "secs": 11,
+      "game_id": "401873142",
+      "game_time": "Q4 10:40",
+      "play_key": "401873142:4018731423408",
+      "played_at": "2026-12-26T00:01:16Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136613423454863361/img/41FCeVKI5kl804QP.jpg",
+      "published": "2026-12-26T00:02:09Z",
+      "video": "https://video.twimg.com/amplify_video/2136613423454863361/vid/avc1/1920x1080/6IzFfNpQAf0vwijl.mp4",
+      "author_name": "Denver Broncos",
+      "avatar": "",
+      "author_verified": true
+    },
     {
       "url": "https://x.com/packers/status/2136568778305462604",
       "player": "Savion Williams",
@@ -124,7 +145,7 @@
       "published": "2026-12-21T00:22:21Z",
       "video": "https://video.twimg.com/amplify_video/2134806400027234304/vid/avc1/1920x1080/dEYXrdcFTUsCT9Wm.mp4",
       "author_name": "Denver Broncos",
-      "avatar": "https://pbs.twimg.com/profile_images/2112577385640116224/VdpaQL_v_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -149,27 +170,6 @@
       "author_verified": true
     },
     {
-      "url": "https://x.com/Broncos/status/2134790120184349140",
-      "player": "Bo Nix",
-      "meta": "QB \u00b7 DEN",
-      "date": "2026-12-20",
-      "author": "Broncos",
-      "text": "\ud83d\udd1f\u27a1\ufe0f1\ufe0f\u20e37\ufe0f\u20e3 for 6\ufe0f\u20e3\n\n\ud83d\udcfa: CBS",
-      "verified": true,
-      "faves": 926,
-      "secs": 17,
-      "game_id": "401873137",
-      "game_time": "Q3 9:43",
-      "play_key": "401873137:4018731372473",
-      "played_at": "2026-12-20T23:14:59Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134789831154929664/img/4V4rbNxFay5K-81r.jpg",
-      "published": "2026-12-20T23:16:41Z",
-      "video": "https://video.twimg.com/amplify_video/2134789831154929664/vid/avc1/1920x1080/w1reR2BFElzyQGo0.mp4",
-      "author_name": "Denver Broncos",
-      "avatar": "https://pbs.twimg.com/profile_images/2112577385640116224/VdpaQL_v_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50841977/dak-prescott-goes-top-second-td",
       "player": "Dak Prescott",
       "meta": "QB \u00b7 DAL",
@@ -187,27 +187,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/754fc81f-2215-4ffa-a2e1-c49ab1f83a48/754fc81f-2215-4ffa-a2e1-c49ab1f83a48.jpg",
       "published": "2026-12-20T22:50:09Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/754fc81f-2215-4ffa-a2e1-c49ab1f83a48/754fc81f-2215-4ffa-a2e1-c49ab1f83a48.mp4"
-    },
-    {
-      "url": "https://x.com/Broncos/status/2134779493760008593",
-      "player": "Bo Nix",
-      "meta": "QB \u00b7 DEN",
-      "date": "2026-12-20",
-      "author": "Broncos",
-      "text": "That's a TD\u203c\ufe0f\n\n#ProBowlVote + @PatBryant",
-      "verified": true,
-      "faves": 1173,
-      "secs": 18,
-      "game_id": "401873137",
-      "game_time": "Q2 3:46",
-      "play_key": "401873137:4018731371719",
-      "played_at": "2026-12-20T22:31:21Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134778893597081600/img/BlaqsBqWcfoc7HCG.jpg",
-      "published": "2026-12-20T22:34:28Z",
-      "video": "https://video.twimg.com/amplify_video/2134778893597081600/vid/avc1/1920x1080/-kPOAB2lORv8KF5S.mp4",
-      "author_name": "Denver Broncos",
-      "avatar": "https://pbs.twimg.com/profile_images/2112577385640116224/VdpaQL_v_normal.jpg",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50841773/blake-corum-plows-end-zone-rams-td",

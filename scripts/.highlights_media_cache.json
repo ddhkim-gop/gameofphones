@@ -13814,6 +13814,15 @@
   "published": "2026-10-25T20:57:32Z",
   "youtube": "dK9ys7lXftY"
  },
+ "https://www.youtube.com/shorts/dMiOXxseF0k": {
+  "game_id": "401873142",
+  "game_time": "Q4 1:10",
+  "play_key": "401873142:4018731424316",
+  "played_at": "2026-12-26T00:43:31Z",
+  "poster": "https://i.ytimg.com/vi/dMiOXxseF0k/hqdefault.jpg",
+  "published": "2026-12-26T00:57:46Z",
+  "youtube": "dMiOXxseF0k"
+ },
  "https://www.youtube.com/shorts/dNrTXpYOYYI": {
   "game_id": "401873010",
   "game_time": "Q2 0:00",
@@ -13871,6 +13880,15 @@
   "poster": "https://i.ytimg.com/vi/dm6gIcjk2Zg/hqdefault.jpg",
   "published": "2026-11-30T21:15:31Z",
   "youtube": "dm6gIcjk2Zg"
+ },
+ "https://www.youtube.com/shorts/dmfTnfHs5A4": {
+  "game_id": "401873142",
+  "game_time": "Q4 10:40",
+  "play_key": "401873142:4018731423408",
+  "played_at": "2026-12-26T00:01:16Z",
+  "poster": "https://i.ytimg.com/vi/dmfTnfHs5A4/hqdefault.jpg",
+  "published": "2026-12-26T00:11:04Z",
+  "youtube": "dmfTnfHs5A4"
  },
  "https://www.youtube.com/shorts/dp363H8M8Nc": {
   "poster": "https://i.ytimg.com/vi/dp363H8M8Nc/hqdefault.jpg",
@@ -18150,6 +18168,33 @@
   "published": "2026-12-21T00:22:21Z",
   "video": "https://video.twimg.com/amplify_video/2134806400027234304/vid/avc1/1920x1080/dEYXrdcFTUsCT9Wm.mp4"
  },
+ "https://x.com/Broncos/status/2136613501535912209": {
+  "game_id": "401873142",
+  "game_time": "Q4 10:40",
+  "play_key": "401873142:4018731423408",
+  "played_at": "2026-12-26T00:01:16Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136613423454863361/img/41FCeVKI5kl804QP.jpg",
+  "published": "2026-12-26T00:02:09Z",
+  "video": "https://video.twimg.com/amplify_video/2136613423454863361/vid/avc1/1920x1080/6IzFfNpQAf0vwijl.mp4"
+ },
+ "https://x.com/Broncos/status/2136613705576276001": {
+  "game_id": "401873142",
+  "game_time": "Q4 10:40",
+  "play_key": "401873142:4018731423408",
+  "played_at": "2026-12-26T00:01:16Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136613649112530944/img/ljWVHAo8U9sC-7aO.jpg",
+  "published": "2026-12-26T00:02:58Z",
+  "video": "https://video.twimg.com/amplify_video/2136613649112530944/vid/avc1/1920x1080/X26ZmB8T84rzBZQl.mp4"
+ },
+ "https://x.com/Broncos/status/2136613931036627436": {
+  "game_id": "401873142",
+  "game_time": "Q4 10:40",
+  "play_key": "401873142:4018731423408",
+  "played_at": "2026-12-26T00:01:16Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136613222069235712/img/zYeDDT0XSWtOdEQ-.jpg",
+  "published": "2026-12-26T00:03:52Z",
+  "video": "https://video.twimg.com/amplify_video/2136613222069235712/vid/avc1/1920x1080/QI1EiVdsoHjTswuw.mp4"
+ },
  "https://x.com/Browns/status/2114409075064582482": {
   "game_id": "401873013",
   "game_time": "Q1 5:32",
@@ -18792,6 +18837,24 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136576829548896256/img/oljZbXNzIuCAzsqY.jpg",
   "published": "2026-12-25T21:36:39Z",
   "video": "https://video.twimg.com/amplify_video/2136576829548896256/vid/avc1/1080x1440/CxrCjs5mZTATKz3C.mp4"
+ },
+ "https://x.com/BuffaloBills/status/2136594093996232902": {
+  "game_id": "401873142",
+  "game_time": "Q2 3:19",
+  "play_key": "401873142:4018731421652",
+  "played_at": "2026-12-25T22:41:53Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136593472576524288/img/4-2gsi-bE7ytt9uA.jpg",
+  "published": "2026-12-25T22:45:02Z",
+  "video": "https://video.twimg.com/amplify_video/2136593472576524288/vid/avc1/1920x1080/joEAykx14t0pB7Zh.mp4"
+ },
+ "https://x.com/BuffaloBills/status/2136618066439987302": {
+  "game_id": "401873142",
+  "game_time": "Q4 3:35",
+  "play_key": "401873142:4018731423821",
+  "played_at": "2026-12-26T00:16:13Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136617760020897792/img/IeUsqhKmObGXro35.jpg",
+  "published": "2026-12-26T00:20:18Z",
+  "video": "https://video.twimg.com/amplify_video/2136617760020897792/vid/avc1/1920x1080/9bDSYvBOEsJZ5hLr.mp4"
  },
  "https://x.com/ChicagoBears/status/2104729252776058977": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2104729045699108864/img/UEz-7AeTcELD2Dr4.jpg",
@@ -28922,6 +28985,53 @@
   "published": "2026-12-25T21:04:26Z",
   "video": "https://video.twimg.com/amplify_video/2136568655248769024/vid/avc1/1920x1080/JP8Jq5dzH-tFaPY6.mp4"
  },
+ "https://x.com/NFL/status/2136613360393195966": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136613222069235712/img/zYeDDT0XSWtOdEQ-.jpg",
+  "published": "2026-12-26T00:01:36Z",
+  "video": "https://video.twimg.com/amplify_video/2136613222069235712/vid/avc1/1920x1080/QI1EiVdsoHjTswuw.mp4"
+ },
+ "https://x.com/NFL/status/2136616390773678492": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136616260368551936/img/aKXo-HO5qFrfN5_8.jpg",
+  "published": "2026-12-26T00:13:38Z",
+  "video": "https://video.twimg.com/amplify_video/2136616260368551936/vid/avc1/1920x1080/3FZ-gwp96rw7bJld.mp4"
+ },
+ "https://x.com/NFL/status/2136617275071324641": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136617186105913344/img/lWl1YKtzOlsNlvw8.jpg",
+  "published": "2026-12-26T00:17:09Z",
+  "video": "https://video.twimg.com/amplify_video/2136617186105913344/vid/avc1/1920x1080/l4n8x-Y633jfCEKA.mp4"
+ },
+ "https://x.com/NFL/status/2136617602478641627": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136617486401392640/img/8bpRiSNOglHNMwQO.jpg",
+  "published": "2026-12-26T00:18:27Z",
+  "video": "https://video.twimg.com/amplify_video/2136617486401392640/vid/avc1/1920x1080/vmQeqyVnpbtk-bf6.mp4"
+ },
+ "https://x.com/NFL/status/2136623028947525820": {
+  "game_id": "401873142",
+  "game_time": "Q4 1:30",
+  "play_key": "401873142:4018731424191",
+  "played_at": "2026-12-26T00:39:16Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136622944335822848/img/aasRb05nvRCSLAph.jpg",
+  "published": "2026-12-26T00:40:01Z",
+  "video": "https://video.twimg.com/amplify_video/2136622944335822848/vid/avc1/1920x1080/osKniHwkGJAh0joE.mp4"
+ },
+ "https://x.com/NFL/status/2136624127179964700": {
+  "game_id": "401873142",
+  "game_time": "Q4 1:10",
+  "play_key": "401873142:4018731424316",
+  "played_at": "2026-12-26T00:43:31Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136624052462616577/img/1v5reJy7r-VAFlGt.jpg",
+  "published": "2026-12-26T00:44:23Z",
+  "video": "https://video.twimg.com/amplify_video/2136624052462616577/vid/avc1/1920x1080/EPO6LFjB836xo-Mq.mp4"
+ },
+ "https://x.com/NFL/status/2136624613199167536": {
+  "game_id": "401873142",
+  "game_time": "Q4 1:10",
+  "play_key": "401873142:4018731424316",
+  "played_at": "2026-12-26T00:43:31Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136624430025474048/img/PnPG6u3yZrxCaqNw.jpg",
+  "published": "2026-12-26T00:46:19Z",
+  "video": "https://video.twimg.com/amplify_video/2136624430025474048/vid/avc1/1920x1080/LArtBiVnJ40dl3kZ.mp4"
+ },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2098241229179981824/vid/avc1/1920x1080/Z9YA4l2bMWqkTm7Y.mp4?tag=29"
@@ -30051,6 +30161,16 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2134806828014034944/img/-vR5n0kcHZuCYCTi.jpg",
   "published": "2026-12-21T00:24:54Z",
   "video": "https://video.twimg.com/amplify_video/2134806828014034944/vid/avc1/1920x1080/jRlajorQr7ezNeSf.mp4"
+ },
+ "https://x.com/NFLonFOX/status/2136586948815028401": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136586709588701184/img/g6EHIogOMljQQ9pX.jpg",
+  "published": "2026-12-25T22:16:39Z",
+  "video": "https://video.twimg.com/amplify_video/2136586709588701184/vid/avc1/1080x1920/NQLiWkY2tiThsxxe.mp4"
+ },
+ "https://x.com/NFLonFOX/status/2136614100214186015": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136613141706653696/img/UGg2Zm6Q3ji8Y8TW.jpg",
+  "published": "2026-12-26T00:04:32Z",
+  "video": "https://video.twimg.com/amplify_video/2136613141706653696/vid/avc1/1080x1920/CVOXNjCYZ6ZTtZ7w.mp4"
  },
  "https://x.com/Panthers/status/2111884278594191399": {
   "game_id": "401872998",
