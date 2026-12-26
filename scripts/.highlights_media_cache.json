@@ -7449,6 +7449,46 @@
   "published": "2026-12-26T00:27:18Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/a590e042-062b-400e-b803-5a4cf6ac7e2b/a590e042-062b-400e-b803-5a4cf6ac7e2b.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50881015/josh-allen-launches-spectacular-46-yard-game-winning-td-dj-moore": {
+  "espn_game": "401873142",
+  "game_id": "401873142",
+  "game_time": "Q4 1:10",
+  "play_key": "401873142:4018731424316",
+  "played_at": "2026-12-26T00:43:31Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/f0bb260d6b60465eb839a57502399c161200/f0bb260d6b60465eb839a57502399c161200.jpg",
+  "published": "2026-12-26T00:58:13Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/f0bb260d-6b60-465e-b839-a57502399c16/f0bb260d-6b60-465e-b839-a57502399c16.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50881293/blake-corum-goes-top-convert-rams-goal-line": {
+  "espn_game": "401873143",
+  "game_id": "401873143",
+  "game_time": "Q1 8:02",
+  "play_key": "401873143:401873143358",
+  "played_at": "2026-12-26T01:25:38Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/14cdb260ba094fb79f59025469c0390e1408/14cdb260ba094fb79f59025469c0390e1408.jpg",
+  "published": "2026-12-26T01:38:27Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/14cdb260-ba09-4fb7-9f59-025469c0390e/14cdb260-ba09-4fb7-9f59-025469c0390e.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50881601/aj-barner-scores-another-tush-push-td-seattle": {
+  "espn_game": "401873143",
+  "game_id": "401873143",
+  "game_time": "Q2 1:57",
+  "play_key": "401873143:4018731431580",
+  "played_at": "2026-12-26T02:22:14Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/688fa7f4-e48a-4a0a-bdad-4b288113ef22/688fa7f4-e48a-4a0a-bdad-4b288113ef22.jpg",
+  "published": "2026-12-26T02:29:54Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/688fa7f4-e48a-4a0a-bdad-4b288113ef22/688fa7f4-e48a-4a0a-bdad-4b288113ef22.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50881902/jaxon-smith-njigba-29-yard-td-puts-seahawks-ahead": {
+  "espn_game": "401873143",
+  "game_id": "401873143",
+  "game_time": "Q4 13:08",
+  "play_key": "401873143:4018731432927",
+  "played_at": "2026-12-26T03:32:44Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/755d137d-397d-464d-9a55-a2a8fd639ee7/755d137d-397d-464d-9a55-a2a8fd639ee7.jpg",
+  "published": "2026-12-26T03:48:07Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/755d137d-397d-464d-9a55-a2a8fd639ee7/755d137d-397d-464d-9a55-a2a8fd639ee7.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
@@ -13591,6 +13631,11 @@
   "published": "2026-10-08T20:58:55Z",
   "youtube": "bOeGrQHNgqA"
  },
+ "https://www.youtube.com/shorts/bQUJ8-0B-LM": {
+  "poster": "https://i.ytimg.com/vi/bQUJ8-0B-LM/hqdefault.jpg",
+  "published": "2026-12-26T01:36:54Z",
+  "youtube": "bQUJ8-0B-LM"
+ },
  "https://www.youtube.com/shorts/bR2lC_iRYb4": {
   "poster": "https://i.ytimg.com/vi/bR2lC_iRYb4/hqdefault.jpg",
   "published": "2026-09-25T15:14:28Z",
@@ -14550,6 +14595,11 @@
   "poster": "https://i.ytimg.com/vi/hFq1DmgUc7w/hqdefault.jpg",
   "published": "2026-12-06T20:05:18Z",
   "youtube": "hFq1DmgUc7w"
+ },
+ "https://www.youtube.com/shorts/hHOa9AHAOrg": {
+  "poster": "https://i.ytimg.com/vi/hHOa9AHAOrg/hqdefault.jpg",
+  "published": "2026-12-26T03:16:20Z",
+  "youtube": "hHOa9AHAOrg"
  },
  "https://www.youtube.com/shorts/hI9QFd5gaA0": {
   "poster": "https://i.ytimg.com/vi/hI9QFd5gaA0/hqdefault.jpg",
@@ -29119,6 +29169,21 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136651318798548992/img/w3CVdqTEiOllZ5GO.jpg",
   "published": "2026-12-26T02:32:54Z",
   "video": "https://video.twimg.com/amplify_video/2136651318798548992/vid/avc1/1920x1080/vkKmG-v5C3enFNdq.mp4"
+ },
+ "https://x.com/NFL/status/2136672511639339243": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136672451232923648/img/u1nt95MzOugQOZtQ.jpg",
+  "published": "2026-12-26T03:56:38Z",
+  "video": "https://video.twimg.com/amplify_video/2136672451232923648/vid/avc1/1920x1080/mq2Q3qprU0Cip-1i.mp4"
+ },
+ "https://x.com/NFL/status/2136672980818354397": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136672908961628160/img/N_VB85B6l1Bp8tZ8.jpg",
+  "published": "2026-12-26T03:58:30Z",
+  "video": "https://video.twimg.com/amplify_video/2136672908961628160/vid/avc1/1920x1080/j2bp6NTu6GdxcKkK.mp4"
+ },
+ "https://x.com/NFL/status/2136674426553008253": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136674336186748929/img/FIc3oR_l3KPQzp31.jpg",
+  "published": "2026-12-26T04:04:15Z",
+  "video": "https://video.twimg.com/amplify_video/2136674336186748929/vid/avc1/1920x1080/s5YRaVQ_bv0dUgBj.mp4"
  },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
