@@ -7489,6 +7489,12 @@
   "published": "2026-12-26T03:48:07Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/755d137d-397d-464d-9a55-a2a8fd639ee7/755d137d-397d-464d-9a55-a2a8fd639ee7.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50886612/samaje-perine-breakaway-run-leads-bengals-td": {
+  "espn_game": "401873145",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/d0ec7454-ebf9-42aa-b780-a327c8a7e5df/d0ec7454-ebf9-42aa-b780-a327c8a7e5df.jpg",
+  "published": "2026-12-26T21:51:17Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/d0ec7454-ebf9-42aa-b780-a327c8a7e5df/d0ec7454-ebf9-42aa-b780-a327c8a7e5df.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
@@ -18070,6 +18076,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129640821347762176/img/2Q-GW1Iwy1gUdplf.jpg",
   "published": "2026-12-06T18:15:52Z",
   "video": "https://video.twimg.com/amplify_video/2129640821347762176/vid/avc1/1920x1080/Afypb3Tx6BzZ-RSG.mp4"
+ },
+ "https://x.com/Bengals/status/2136939786728362049": {
+  "game_id": "401873145",
+  "game_time": "Q1 11:40",
+  "play_key": "401873145:401873145181",
+  "played_at": "2026-12-26T21:37:07Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136939581467471874/img/dDHT6i0Zs0P_gyhK.jpg",
+  "published": "2026-12-26T21:38:42Z",
+  "video": "https://video.twimg.com/amplify_video/2136939581467471874/vid/avc1/1920x1080/_LUDvrPkAHplhPdZ.mp4"
  },
  "https://x.com/Broncos/status/2110896958433095695": {
   "game_id": "401872995",
@@ -29204,6 +29219,34 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136927285207076864/img/93RJ9G605Z1SptOb.jpg",
   "published": "2026-12-26T20:51:07Z",
   "video": "https://video.twimg.com/amplify_video/2136927285207076864/vid/avc1/1080x1920/IlchmtRGsH9VLI_B.mp4"
+ },
+ "https://x.com/NFL/status/2136939241838104814": {
+  "game_id": "401873145",
+  "game_time": "Q1 14:17",
+  "play_key": "401873145:40187314578",
+  "played_at": "2026-12-26T21:34:20Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136938993979990017/img/N0VfKSNNgtAWfEJJ.jpg",
+  "published": "2026-12-26T21:36:32Z",
+  "video": "https://video.twimg.com/amplify_video/2136938993979990017/vid/avc1/1920x1080/a-ZNlZ4RwpKfAMq3.mp4"
+ },
+ "https://x.com/NFL/status/2136940016094081384": {
+  "game_id": "401873145",
+  "game_time": "Q1 11:40",
+  "play_key": "401873145:401873145181",
+  "played_at": "2026-12-26T21:37:07Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136939604947456000/img/f9s82jfVqRj7fKFk.jpg",
+  "published": "2026-12-26T21:39:36Z",
+  "video": "https://video.twimg.com/amplify_video/2136939604947456000/vid/avc1/1920x1080/1XPflWL2ZAJETA8a.mp4"
+ },
+ "https://x.com/NFL/status/2136940249297359343": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136939685381632000/img/QkK05pF7Z9nuLtrT.jpg",
+  "published": "2026-12-26T21:40:32Z",
+  "video": "https://video.twimg.com/amplify_video/2136939685381632000/vid/avc1/1920x1080/uQ2wUoZTyLJ3ZlPj.mp4"
+ },
+ "https://x.com/NFL/status/2136944492611809473": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136944027056713728/img/y1dilJrnuBg8-2JY.jpg",
+  "published": "2026-12-26T21:57:24Z",
+  "video": "https://video.twimg.com/amplify_video/2136944027056713728/vid/avc1/1920x1080/fccVh8aklqeOoeYk.mp4"
  },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",

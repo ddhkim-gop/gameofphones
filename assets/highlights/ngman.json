@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Bengals/status/2136939786728362049",
+      "player": "Mike Gesicki",
+      "meta": "TE \u00b7 CIN",
+      "date": "2026-12-26",
+      "author": "Bengals",
+      "text": "Mike drop \ud83c\udfa4\n\n\ud83d\udcfa: NFL Network",
+      "verified": true,
+      "faves": 1035,
+      "secs": 10,
+      "game_id": "401873145",
+      "game_time": "Q1 11:40",
+      "play_key": "401873145:401873145181",
+      "played_at": "2026-12-26T21:37:07Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136939581467471874/img/dDHT6i0Zs0P_gyhK.jpg",
+      "published": "2026-12-26T21:38:42Z",
+      "video": "https://video.twimg.com/amplify_video/2136939581467471874/vid/avc1/1920x1080/_LUDvrPkAHplhPdZ.mp4",
+      "author_name": "Cincinnati Bengals",
+      "avatar": "https://pbs.twimg.com/profile_images/2122764937265115136/iZFLmFxi_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50881293/blake-corum-goes-top-convert-rams-goal-line",
       "player": "Blake Corum",
       "meta": "RB \u00b7 LAR",
