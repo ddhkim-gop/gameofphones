@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Panthers/status/2137262216785096731",
+      "player": "Chuba Hubbard",
+      "meta": "RB \u00b7 CAR",
+      "date": "2026-12-27",
+      "author": "Panthers",
+      "text": "That's how you do it \ud83d\ude42\u200d\u2195\ufe0f\n\n#CARvsPIT\n\n\ud83d\udcfa FOX",
+      "verified": true,
+      "faves": 726,
+      "secs": 37,
+      "game_id": "401873144",
+      "game_time": "Q2 8:01",
+      "play_key": "401873144:4018731441425",
+      "played_at": "2026-12-27T18:58:02Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137262027672281091/img/RHj3XR8vXC8JjC8-.jpg",
+      "published": "2026-12-27T18:59:55Z",
+      "video": "https://video.twimg.com/amplify_video/2137262027672281091/vid/avc1/1920x1080/aV4BqEou8j-LsshU.mp4",
+      "author_name": "Carolina Panthers",
+      "avatar": "https://pbs.twimg.com/profile_images/2092340007943999488/x1DqQr26_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50880289/josh-allen-lasers-td-pass-dalton-kincaid-buffalo",
       "player": "Dalton Kincaid",
       "meta": "TE \u00b7 BUF",

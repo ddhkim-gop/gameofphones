@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Buccaneers/status/2137250446938919061",
+      "player": "Emeka Egbuka & Baker Mayfield",
+      "meta": "WR \u00b7 TB",
+      "date": "2026-12-27",
+      "author": "Buccaneers",
+      "text": "2\ufe0f\u20e3 caps off the opening drive with 6\ufe0f\u20e3!",
+      "verified": true,
+      "faves": 95,
+      "secs": 10,
+      "game_id": "401873146",
+      "game_time": "Q1 7:18",
+      "play_key": "401873146:401873146343",
+      "played_at": "2026-12-27T18:12:24Z",
+      "poster": "https://pbs.twimg.com/media/HSrBV7mWYAEzjnw.jpg",
+      "published": "2026-12-27T18:13:09Z",
+      "video": "https://video.twimg.com/amplify_video/2101691549801197568/vid/avc1/1080x1350/UMiKzR3KfnVD9N6C.mp4",
+      "author_name": "Tampa Bay Buccaneers",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2137029029152842102",
       "player": "Rachaad White",
       "meta": "RB \u00b7 WAS",

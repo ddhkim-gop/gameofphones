@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/hR5bAb_7rzw",
+      "player": "Isaiah Williams",
+      "meta": "WR \u00b7 NYJ",
+      "date": "2026-12-27",
+      "author": "nyjets",
+      "text": "Isaiah Williams with the TD \ud83d\ude4c  #jets #nfl #touchdown #football",
+      "verified": true,
+      "faves": 27,
+      "secs": 28,
+      "game_id": "401873151",
+      "game_time": "Q1 7:22",
+      "play_key": "401873151:401873151380",
+      "played_at": "2026-12-27T18:15:15Z",
+      "poster": "https://i.ytimg.com/vi/hR5bAb_7rzw/hqdefault.jpg",
+      "published": "2026-12-27T18:54:05Z",
+      "youtube": "hR5bAb_7rzw",
+      "author_name": "New York Jets",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50887655/samaje-perine-gets-2nd-td-bengals",
       "player": "Samaje Perine",
       "meta": "RB \u00b7 CIN",
@@ -484,19 +505,19 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/db02777f-3448-47a3-a9c9-2215b3b4d0f7/db02777f-3448-47a3-a9c9-2215b3b4d0f7.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50886612/samaje-perine-breakaway-run-leads-bengals-td",
+      "url": "https://www.espn.com/video/clip/_/id/50888023/samaje-perine-2-tds-help-lift-bengals-colts",
       "player": "Samaje Perine",
       "meta": "RB \u00b7 CIN",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "author": "ESPN",
-      "text": "Samaje Perine's breakaway run leads to a Bengals TD",
+      "text": "Samaje Perine's 2 TDs help lift Bengals over Colts",
       "verified": true,
       "faves": 0,
       "secs": 0,
       "espn_game": "401873145",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1226/d0ec7454-ebf9-42aa-b780-a327c8a7e5df/d0ec7454-ebf9-42aa-b780-a327c8a7e5df.jpg",
-      "published": "2026-12-26T21:51:17Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/d0ec7454-ebf9-42aa-b780-a327c8a7e5df/d0ec7454-ebf9-42aa-b780-a327c8a7e5df.mp4"
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/ss_20261226_203737844_38068591240/ss_20261226_203737844_38068591240.jpg",
+      "published": "2026-12-27T01:37:36Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1226/ss_20261226_203737844_3806859/ss_20261226_203737844_3806859.mp4"
     }
   ]
 }

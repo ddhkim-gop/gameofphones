@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/iNj-JZMeKIw",
+      "player": "Juwan Johnson",
+      "meta": "TE \u00b7 NO",
+      "date": "2026-12-27",
+      "author": "NewOrleansSaints",
+      "text": "Spencer Rattler activates the launch codes \ud83d\ude80 #saints #nfl #shorts",
+      "verified": true,
+      "faves": 26,
+      "secs": 21,
+      "game_id": "401873148",
+      "game_time": "Q2 14:11",
+      "play_key": "401873148:4018731481095",
+      "played_at": "2026-12-27T18:48:43Z",
+      "poster": "https://i.ytimg.com/vi/iNj-JZMeKIw/hqdefault.jpg",
+      "published": "2026-12-27T19:05:40Z",
+      "youtube": "iNj-JZMeKIw",
+      "author_name": "New Orleans Saints",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50888794/antonio-williams-hits-gas-go-ahead-commanders-td",
       "player": "Antonio Williams",
       "meta": "WR \u00b7 WAS",
@@ -58,7 +79,7 @@
       "game_time": "Q2 3:31",
       "play_key": "401873147:4018731471548",
       "played_at": "2026-12-27T02:07:17Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/b73b8564-0481-4d4b-b76c-1997c341d4d5/b73b8564-0481-4d4b-b76c-1997c341d4d5.jpg",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/b73b856404814d4bb76c1997c341d4d51410/b73b856404814d4bb76c1997c341d4d51410.jpg",
       "published": "2026-12-27T02:06:17Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/b73b8564-0481-4d4b-b76c-1997c341d4d5/b73b8564-0481-4d4b-b76c-1997c341d4d5.mp4"
     },

@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/AtlantaFalcons/status/2137252541146480926",
+      "player": "Zachariah Branch",
+      "meta": "WR \u00b7 ATL",
+      "date": "2026-12-27",
+      "author": "AtlantaFalcons",
+      "text": "Gotta be quicker than that \ud83d\ude43\n\n@zachariahbranch \n\nCBS | NFL+",
+      "verified": true,
+      "faves": 413,
+      "secs": 6,
+      "game_id": "401873146",
+      "game_time": "Q1 5:40",
+      "play_key": "401873146:401873146486",
+      "played_at": "2026-12-27T18:18:42Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137252523098415104/img/E9e7B6qmM4zPSBvl.jpg",
+      "published": "2026-12-27T18:21:28Z",
+      "video": "https://video.twimg.com/amplify_video/2137252523098415104/vid/avc1/576x720/LG3Y35nZ1crEgsbo.mp4?tag=16",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50879212/caleb-williams-finds-rome-odunze-td-bears-strike-first",
       "player": "Caleb Williams",
       "meta": "QB \u00b7 CHI",
@@ -123,6 +144,23 @@
       "video": "https://video.twimg.com/amplify_video/2134465310501789696/vid/avc1/1920x1080/f_DmdMt3kJZql2xr.mp4",
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://www.youtube.com/shorts/CNnXGrLUihU",
+      "player": "Zachariah Branch",
+      "meta": "WR \u00b7 ATL",
+      "date": "2026-12-27",
+      "author": "AtlantaFalcons",
+      "text": "Zachariah branch\u2019s juke stat is a 99 CBS | NFL+ #nfl #atlantafalcons",
+      "verified": false,
+      "faves": 32,
+      "secs": 12,
+      "poster": "https://i.ytimg.com/vi/CNnXGrLUihU/hqdefault.jpg",
+      "published": "2026-12-27T18:57:17Z",
+      "youtube": "CNnXGrLUihU",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
       "author_verified": true
     },
     {
