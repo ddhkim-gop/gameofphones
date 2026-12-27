@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50894315/drew-allar-gives-pittsburgh-life-td-first-drive",
+      "player": "Drew Allar",
+      "meta": "QB \u00b7 PIT",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Drew Allar gives Pittsburgh life with TD on his first drive",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873144",
+      "game_id": "401873144",
+      "game_time": "Q4 5:03",
+      "play_key": "401873144:4018731444044",
+      "played_at": "2026-12-27T20:49:20Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/40c53dd2-1931-44ea-b63b-ed8c1b677b2c/40c53dd2-1931-44ea-b63b-ed8c1b677b2c.jpg",
+      "published": "2026-12-27T21:17:46Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/40c53dd2-1931-44ea-b63b-ed8c1b677b2c/40c53dd2-1931-44ea-b63b-ed8c1b677b2c.mp4"
+    },
+    {
       "url": "https://x.com/NFL/status/2137267380464349637",
       "player": "Will Howard",
       "meta": "QB \u00b7 PIT",
@@ -11,7 +30,7 @@
       "author": "NFL",
       "text": "Will Howard with a deep shot to Bernard\n\nCARvsPIT on FOX/FOX One\nStream on @NFLPlus",
       "verified": true,
-      "faves": 695,
+      "faves": 801,
       "secs": 10,
       "game_id": "401873144",
       "game_time": "Q2 1:00",
@@ -204,6 +223,21 @@
       "author_name": "Atlanta Falcons",
       "avatar": "",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50894180/will-howard-gets-benched-throwing-4th-int",
+      "player": "Will Howard",
+      "meta": "QB \u00b7 PIT",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Will Howard gets benched after throwing his 4th INT. Will Howard gets benched after throwing his 4th INT ",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873144",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ac43d619-7318-4848-bd59-fd54a1dbb75f/ac43d619-7318-4848-bd59-fd54a1dbb75f.jpg",
+      "published": "2026-12-27T21:06:28Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ac43d619-7318-4848-bd59-fd54a1dbb75f/ac43d619-7318-4848-bd59-fd54a1dbb75f.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50851230/can-howard-carry-steelers-panthers",

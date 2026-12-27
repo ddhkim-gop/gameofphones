@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50894143/shedeur-sanders-hits-denzel-boston-5-yard-td-pass",
+      "player": "Shedeur Sanders",
+      "meta": "QB \u00b7 CLE",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Live on CBS: Shedeur Sanders hits Denzel Boston for a 5-yard TD pass",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873149",
+      "game_id": "401873149",
+      "game_time": "Q4 2:12",
+      "play_key": "401873149:4018731493861",
+      "played_at": "2026-12-27T20:46:22Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.jpg",
+      "published": "2026-12-27T21:03:11Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50887665/anthony-richardson-sr-finds-tyler-warren-back-end-zone",
       "player": "Anthony Richardson Sr.",
       "meta": "QB \u00b7 IND",

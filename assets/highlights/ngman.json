@@ -4,6 +4,44 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50894143/shedeur-sanders-hits-denzel-boston-5-yard-td-pass",
+      "player": "Denzel Boston",
+      "meta": "WR \u00b7 CLE",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Live on CBS: Shedeur Sanders hits Denzel Boston for a 5-yard TD pass",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873149",
+      "game_id": "401873149",
+      "game_time": "Q4 2:12",
+      "play_key": "401873149:4018731493861",
+      "played_at": "2026-12-27T20:46:22Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.jpg",
+      "published": "2026-12-27T21:03:11Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50893685/cade-klubnik-finds-omar-cooper-jr-11-yard-td",
+      "player": "Omar Cooper Jr.",
+      "meta": "WR \u00b7 NYJ",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Live on CBS: Cade Klubnik finds Omar Cooper Jr. for an 11-yard TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873151",
+      "game_id": "401873151",
+      "game_time": "Q3 3:42",
+      "play_key": "401873151:4018731512962",
+      "played_at": "2026-12-27T20:12:04Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.jpg",
+      "published": "2026-12-27T20:29:20Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.mp4"
+    },
+    {
       "url": "https://x.com/Browns/status/2137255649683575141",
       "player": "Denzel Boston",
       "meta": "WR \u00b7 CLE",
@@ -21,7 +59,7 @@
       "published": "2026-12-27T18:33:49Z",
       "video": "https://video.twimg.com/amplify_video/2137255577344479232/vid/avc1/1920x1080/2h50Gflg3h3pMO65.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -366,6 +404,23 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/db02777f-3448-47a3-a9c9-2215b3b4d0f7/db02777f-3448-47a3-a9c9-2215b3b4d0f7.mp4"
     },
     {
+      "url": "https://x.com/NFL/status/2137286654901796961",
+      "player": "Cam Ward",
+      "meta": "QB \u00b7 TEN",
+      "date": "2026-12-27",
+      "author": "NFL",
+      "text": "Pregame reps with Cam Ward \ud83d\udc4f\n\nTENvsLV on FOX/FOX One\nStream on @NFLPlus",
+      "verified": false,
+      "faves": 245,
+      "secs": 11,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137286024460201984/img/S2thIBOr_IH_EfbO.jpg",
+      "published": "2026-12-27T20:37:02Z",
+      "video": "https://video.twimg.com/amplify_video/2137286024460201984/vid/avc1/1080x1920/nmO_ua8Io9a0pJgp.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50843289/george-pickens-rises-filthy-snag-two-defenders",
       "player": "Dak Prescott",
       "meta": "QB \u00b7 DAL",
@@ -379,23 +434,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.jpg",
       "published": "2026-12-21T00:29:04Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/402e6a61-5c87-43cb-9946-225c91b4af78/402e6a61-5c87-43cb-9946-225c91b4af78.mp4"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/GG-2cJYLJDo",
-      "player": "Cam Ward",
-      "meta": "QB \u00b7 TEN",
-      "date": "2026-12-20",
-      "author": "Titans",
-      "text": "Cam Ward's best plays from 2 TD game vs Colts | Week 15",
-      "verified": false,
-      "faves": 7,
-      "secs": 180,
-      "poster": "https://i.ytimg.com/vi/GG-2cJYLJDo/hqdefault.jpg",
-      "published": "2026-12-20T21:42:19Z",
-      "youtube": "GG-2cJYLJDo",
-      "author_name": "Tennessee Titans",
-      "avatar": "",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50840917/jakobi-lane-incredible-catch-move-chains",

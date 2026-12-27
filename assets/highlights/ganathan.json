@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2137289259002564866",
+      "player": "DK Metcalf",
+      "meta": "WR \u00b7 PIT",
+      "date": "2026-12-27",
+      "author": "NFL",
+      "text": "Drew Allar\u2019s first pass is completed to DK Metcalf\n\nCARvsPIT on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 419,
+      "secs": 9,
+      "game_id": "401873144",
+      "game_time": "Q4 5:03",
+      "play_key": "401873144:4018731444044",
+      "played_at": "2026-12-27T20:49:20Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137289094296457217/img/akFEF0YkX_Bg5g0r.jpg",
+      "published": "2026-12-27T20:47:22Z",
+      "video": "https://video.twimg.com/amplify_video/2137289094296457217/vid/avc1/1920x1080/3KDl-nNOROSzDjyx.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2137266335558390092",
       "player": "Harold Fannin Jr.",
       "meta": "TE \u00b7 CLE",
@@ -11,7 +32,7 @@
       "author": "NFL",
       "text": "This stiff arm from Harold Fannin Jr. \ud83d\ude33\n\nCLEvsBAL on CBS/Paramount+\nStream on @NFLPlus",
       "verified": true,
-      "faves": 776,
+      "faves": 932,
       "secs": 12,
       "game_id": "401873149",
       "game_time": "Q2 3:00",
@@ -225,7 +246,7 @@
       "published": "2026-12-20T20:24:52Z",
       "video": "https://video.twimg.com/amplify_video/2134746727366221824/vid/avc1/1920x1080/nCOO5K_Nc5-gpUF5.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -265,7 +286,7 @@
       "published": "2026-12-20T18:06:36Z",
       "video": "https://video.twimg.com/amplify_video/2134711965645783040/vid/avc1/1920x1080/omT_fIVmnNG6q6_W.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -297,7 +318,7 @@
       "published": "2026-12-21T19:30:01Z",
       "youtube": "kNz5yZe04ME",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     }
   ]
