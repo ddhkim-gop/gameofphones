@@ -7535,6 +7535,46 @@
   "published": "2026-12-26T23:31:21Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/c89b41c5-6ac3-4276-9c90-6dea8b268110/c89b41c5-6ac3-4276-9c90-6dea8b268110.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50887504/anthony-richardson-sr-shaken-fumbling": {
+  "espn_game": "401873145",
+  "game_id": "401873145",
+  "game_time": "Q4 12:52",
+  "play_key": "401873145:4018731453538",
+  "played_at": "2026-12-27T00:01:12Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/7187e262-34cf-4624-a042-65e945fbebbc/7187e262-34cf-4624-a042-65e945fbebbc.jpg",
+  "published": "2026-12-27T00:02:21Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/7187e262-34cf-4624-a042-65e945fbebbc/7187e262-34cf-4624-a042-65e945fbebbc.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50887544/joe-burrow-hits-tee-higgins-stride-another-bengals-td": {
+  "espn_game": "401873145",
+  "game_id": "401873145",
+  "game_time": "Q3 1:35",
+  "play_key": "401873145:4018731453223",
+  "played_at": "2026-12-26T23:49:46Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/559194a8-4638-488c-84dc-bed379f06e05/559194a8-4638-488c-84dc-bed379f06e05.jpg",
+  "published": "2026-12-27T00:08:15Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/559194a8-4638-488c-84dc-bed379f06e05/559194a8-4638-488c-84dc-bed379f06e05.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50887655/samaje-perine-gets-2nd-td-bengals": {
+  "espn_game": "401873145",
+  "game_id": "401873145",
+  "game_time": "Q4 7:51",
+  "play_key": "401873145:4018731453907",
+  "played_at": "2026-12-27T00:18:03Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/c7a3f675-a149-4735-8a7f-7f325bac3995/c7a3f675-a149-4735-8a7f-7f325bac3995.jpg",
+  "published": "2026-12-27T00:33:50Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/c7a3f675-a149-4735-8a7f-7f325bac3995/c7a3f675-a149-4735-8a7f-7f325bac3995.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50887665/anthony-richardson-sr-finds-tyler-warren-back-end-zone": {
+  "espn_game": "401873145",
+  "game_id": "401873145",
+  "game_time": "Q4 3:37",
+  "play_key": "401873145:4018731454172",
+  "played_at": "2026-12-27T00:26:46Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/35587e89-49a2-424d-b231-a42a8fb8054c/35587e89-49a2-424d-b231-a42a8fb8054c.jpg",
+  "published": "2026-12-27T00:35:02Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/35587e89-49a2-424d-b231-a42a8fb8054c/35587e89-49a2-424d-b231-a42a8fb8054c.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
@@ -29439,6 +29479,15 @@
   "published": "2026-12-27T00:19:29Z",
   "video": "https://video.twimg.com/amplify_video/2136980093520211968/vid/avc1/1920x1080/kDDI52kuYZwWCLf1.mp4"
  },
+ "https://x.com/NFL/status/2136982398105723130": {
+  "game_id": "401873145",
+  "game_time": "Q4 3:37",
+  "play_key": "401873145:4018731454172",
+  "played_at": "2026-12-27T00:26:46Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136982250311016448/img/2-alhZuMYiu2LpHO.jpg",
+  "published": "2026-12-27T00:28:01Z",
+  "video": "https://video.twimg.com/amplify_video/2136982250311016448/vid/avc1/1920x1080/m7ypqG82M6X-JgNO.mp4"
+ },
  "https://x.com/NFLTDsVideos/status/2098243863588540602": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2098241229179981824/img/2KDyL8xVMdAuIHf1.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2098241229179981824/vid/avc1/1920x1080/Z9YA4l2bMWqkTm7Y.mp4?tag=29"
@@ -30592,6 +30641,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136964771312472064/img/jQvxL8DwO1h1FsaZ.jpg",
   "published": "2026-12-26T23:24:43Z",
   "video": "https://video.twimg.com/amplify_video/2136964771312472064/vid/avc1/1920x1080/0oDomr67hS9XtPdZ.mp4"
+ },
+ "https://x.com/NFLonFOX/status/2136974228658528472": {
+  "game_id": "401873145",
+  "game_time": "Q3 1:35",
+  "play_key": "401873145:4018731453223",
+  "played_at": "2026-12-26T23:49:46Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136973002399207424/img/cZP6SNvSVO5CKXS-.jpg",
+  "published": "2026-12-26T23:55:33Z",
+  "video": "https://video.twimg.com/amplify_video/2136973002399207424/vid/avc1/1920x1080/3tJoVcnRcdkKFgAg.mp4"
  },
  "https://x.com/Panthers/status/2111884278594191399": {
   "game_id": "401872998",
