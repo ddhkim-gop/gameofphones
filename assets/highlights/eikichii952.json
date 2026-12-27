@@ -1,8 +1,29 @@
 {
   "team": "eikichii952",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/Colts/status/2136982316186575094",
+      "player": "Tyler Warren",
+      "meta": "TE \u00b7 IND",
+      "date": "2026-12-27",
+      "author": "Colts",
+      "text": "Touchdown Tyler \n\n\ud83d\udcfa NFLN",
+      "verified": true,
+      "faves": 185,
+      "secs": 6,
+      "game_id": "401873145",
+      "game_time": "Q4 3:37",
+      "play_key": "401873145:4018731454172",
+      "played_at": "2026-12-27T00:26:46Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136982192249036800/img/GGBXrknOzk74_m7J.jpg",
+      "published": "2026-12-27T00:27:42Z",
+      "video": "https://video.twimg.com/amplify_video/2136982192249036800/vid/avc1/1920x1080/h6plg230gLaLcn9l.mp4",
+      "author_name": "Indianapolis Colts",
+      "avatar": "https://pbs.twimg.com/profile_images/2135392258631278592/LBltGh0m_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50876950/texans-take-late-lead-cj-stroud-clutch-td-marvin-harrison-jr",
       "player": "Marvin Harrison Jr.",
@@ -158,7 +179,7 @@
       "published": "2026-12-20T20:52:45Z",
       "video": "https://video.twimg.com/amplify_video/2134753809024823296/vid/avc1/1920x1080/-nM7RqcD0e_d0pH3.mp4",
       "author_name": "Indianapolis Colts",
-      "avatar": "https://pbs.twimg.com/profile_images/2119807214407897088/QsbT0-qM_normal.jpg",
+      "avatar": "https://pbs.twimg.com/profile_images/2135392258631278592/LBltGh0m_normal.jpg",
       "author_verified": true
     },
     {

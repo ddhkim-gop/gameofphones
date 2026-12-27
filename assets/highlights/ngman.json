@@ -1,6 +1,6 @@
 {
   "team": "ngman",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -11,7 +11,7 @@
       "author": "Bengals",
       "text": "Mike drop \ud83c\udfa4\n\n\ud83d\udcfa: NFL Network",
       "verified": true,
-      "faves": 1035,
+      "faves": 1118,
       "secs": 10,
       "game_id": "401873145",
       "game_time": "Q1 11:40",
