@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Vikings/status/2137005400348332470",
+      "player": "Will Reichard",
+      "meta": "K \u00b7 MIN",
+      "date": "2026-12-27",
+      "author": "Vikings",
+      "text": "Best in the world.\n\n@WillReichard",
+      "verified": true,
+      "faves": 449,
+      "secs": 9,
+      "game_id": "401873147",
+      "game_time": "Q2 8:10",
+      "play_key": "401873147:4018731471285",
+      "played_at": "2026-12-27T01:57:41Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137004431023681537/img/Oxy6ig0mYb7dbGMN.jpg",
+      "published": "2026-12-27T01:59:25Z",
+      "video": "https://video.twimg.com/amplify_video/2137004431023681537/vid/avc1/1920x1080/c9pi-88nkdf7Mq-b.mp4",
+      "author_name": "Minnesota Vikings",
+      "avatar": "https://pbs.twimg.com/profile_images/2135511697766969344/M_5VjxT5_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50887544/joe-burrow-hits-tee-higgins-stride-another-bengals-td",
       "player": "Tee Higgins",
       "meta": "WR \u00b7 CIN",

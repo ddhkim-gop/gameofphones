@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50888192/justin-jefferson-reaches-1000-yards-seventh-straight-season",
+      "player": "Kyler Murray",
+      "meta": "QB \u00b7 MIN",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Justin Jefferson reaches 1,000 yards for seventh straight season",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873147",
+      "game_id": "401873147",
+      "game_time": "Q2 3:31",
+      "play_key": "401873147:4018731471548",
+      "played_at": "2026-12-27T02:07:17Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/b73b8564-0481-4d4b-b76c-1997c341d4d5/b73b8564-0481-4d4b-b76c-1997c341d4d5.jpg",
+      "published": "2026-12-27T02:06:17Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/b73b8564-0481-4d4b-b76c-1997c341d4d5/b73b8564-0481-4d4b-b76c-1997c341d4d5.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50881015/josh-allen-launches-spectacular-46-yard-game-winning-td-dj-moore",
       "player": "DJ Moore",
       "meta": "WR \u00b7 BUF",
