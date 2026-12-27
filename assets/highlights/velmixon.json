@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Saints/status/2137279718806188160",
+      "player": "Chris Olave",
+      "meta": "WR \u00b7 NO",
+      "date": "2026-12-27",
+      "author": "Saints",
+      "text": "Rattler \ud83e\udd1d Olave\n\nTD SAINTS \ud83d\udd25\n\n\ud83d\udcfa: FOX",
+      "verified": true,
+      "faves": 283,
+      "secs": 24,
+      "game_id": "401873148",
+      "game_time": "Q3 5:31",
+      "play_key": "401873148:4018731482856",
+      "played_at": "2026-12-27T20:07:38Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137279532230942720/img/GjxmAcvh2VOKWXp9.jpg",
+      "published": "2026-12-27T20:09:28Z",
+      "video": "https://video.twimg.com/amplify_video/2137279532230942720/vid/avc1/1920x1080/psYNMyYEYwxTcR_P.mp4",
+      "author_name": "New Orleans Saints",
+      "avatar": "https://pbs.twimg.com/profile_images/2056742674477035520/4azt0iTz_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.youtube.com/shorts/hR5bAb_7rzw",
       "player": "Isaiah Williams",
       "meta": "WR \u00b7 NYJ",

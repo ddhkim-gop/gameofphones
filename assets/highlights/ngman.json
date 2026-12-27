@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Browns/status/2137255649683575141",
+      "player": "Denzel Boston",
+      "meta": "WR \u00b7 CLE",
+      "date": "2026-12-27",
+      "author": "Browns",
+      "text": "a beauty to Boston!!\n\n#CLEvsBAL on CBS",
+      "verified": true,
+      "faves": 321,
+      "secs": 13,
+      "game_id": "401873149",
+      "game_time": "Q1 4:37",
+      "play_key": "401873149:401873149754",
+      "played_at": "2026-12-27T18:33:00Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137255577344479232/img/sso_2QXynIuZpv3N.jpg",
+      "published": "2026-12-27T18:33:49Z",
+      "video": "https://video.twimg.com/amplify_video/2137255577344479232/vid/avc1/1920x1080/2h50Gflg3h3pMO65.mp4",
+      "author_name": "Cleveland Browns",
+      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/Bengals/status/2136939786728362049",
       "player": "Mike Gesicki",
       "meta": "TE \u00b7 CIN",

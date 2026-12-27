@@ -1122,7 +1122,6 @@ https://www.youtube.com/shorts/WSp9BARZCFk
 https://www.youtube.com/shorts/WdqtZAhzXWY
 https://www.youtube.com/shorts/WmfZKORdZMY
 https://www.youtube.com/shorts/X-y21V7StTk
-https://www.youtube.com/shorts/XOx1Eg9bI1g
 https://www.youtube.com/shorts/XWVOsG8ShW0
 https://www.youtube.com/shorts/X_-9CK-u-nQ
 https://www.youtube.com/shorts/X_dbYtfbEmw
@@ -1407,6 +1406,8 @@ https://x.com/Browns/status/2129642504861405246
 https://x.com/Browns/status/2134712085497909301
 https://x.com/Browns/status/2134724303950086275
 https://x.com/Browns/status/2134746878096928996
+https://x.com/Browns/status/2137252263777182148
+https://x.com/Browns/status/2137255649683575141
 https://x.com/Buccaneers/status/2108358426719916467
 https://x.com/Buccaneers/status/2108376131108041026
 https://x.com/Buccaneers/status/2108376259143098606
@@ -1516,6 +1517,8 @@ https://x.com/Lions/status/2134847552839188614
 https://x.com/LosTalksPats/status/2095882928266031584
 https://x.com/MiamiDolphins/status/2129722870708543755
 https://x.com/MiamiDolphins/status/2129723257326547404
+https://x.com/MiamiDolphins/status/2137259116523348112
+https://x.com/MiamiDolphins/status/2137259725863456867
 https://x.com/NFL/status/2097878710779306133
 https://x.com/NFL/status/2098147658086912007
 https://x.com/NFL/status/2098150037343629473
@@ -1826,6 +1829,20 @@ https://x.com/NFL/status/2137222947169304795
 https://x.com/NFL/status/2137249780476899660
 https://x.com/NFL/status/2137250565168247130
 https://x.com/NFL/status/2137250733473005745
+https://x.com/NFL/status/2137256191084667146
+https://x.com/NFL/status/2137259651268038689
+https://x.com/NFL/status/2137259938854629677
+https://x.com/NFL/status/2137262091467895070
+https://x.com/NFL/status/2137262794693054863
+https://x.com/NFL/status/2137263436224712826
+https://x.com/NFL/status/2137263778429616498
+https://x.com/NFL/status/2137265704001003597
+https://x.com/NFL/status/2137266068951638171
+https://x.com/NFL/status/2137266335558390092
+https://x.com/NFL/status/2137267380464349637
+https://x.com/NFL/status/2137268866921509362
+https://x.com/NFL/status/2137275150412530030
+https://x.com/NFL/status/2137277062595658162
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1979,6 +1996,10 @@ https://x.com/Saints/status/2129653559922758029
 https://x.com/Saints/status/2129664748090171457
 https://x.com/Saints/status/2129673841005781132
 https://x.com/Saints/status/2129674190080950685
+https://x.com/Saints/status/2137260043259064706
+https://x.com/Saints/status/2137269123583287735
+https://x.com/Saints/status/2137278413119320353
+https://x.com/Saints/status/2137279718806188160
 https://x.com/SauceStatline/status/2099202201365164367
 https://x.com/Schultz_Report/status/2090918231456301160
 https://x.com/Seahawks/status/2110914226860818936
