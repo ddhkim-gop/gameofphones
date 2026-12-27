@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Titans/status/2137306289743257909",
+      "player": "Elic Ayomanor",
+      "meta": "WR \u00b7 TEN",
+      "date": "2026-12-27",
+      "author": "Titans",
+      "text": "Cam with a strike to Elic \n\n\ud83d\udcfa: @NFLonFOX",
+      "verified": true,
+      "faves": 118,
+      "secs": 30,
+      "game_id": "401873152",
+      "game_time": "Q2 10:43",
+      "play_key": "401873152:4018731521202",
+      "played_at": "2026-12-27T21:53:39Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137306111753486337/img/KSee0lHShiFQa695.jpg",
+      "published": "2026-12-27T21:55:03Z",
+      "video": "https://video.twimg.com/amplify_video/2137306111753486337/vid/avc1/1920x1080/RminFI5YER5Vh1T4.mp4",
+      "author_name": "Tennessee Titans",
+      "avatar": "https://pbs.twimg.com/profile_images/2123076662069792768/JIoLPoQh_normal.png",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50894242/bryce-young-finds-jalen-coker-4th-td-extend-carolina-lead",
       "player": "Bryce Young",
       "meta": "QB \u00b7 CAR",
