@@ -906,6 +906,12 @@ https://www.espn.com/video/clip/_/id/50894315/drew-allar-gives-pittsburgh-life-t
 https://www.espn.com/video/clip/_/id/50894736/mendoza-all-smiles-jeanty-scores-opening-td-raiders
 https://www.espn.com/video/clip/_/id/50895484/patrick-mahomes-slings-pass-rashee-rice-chiefs-td
 https://www.espn.com/video/clip/_/id/50896025/tony-pollard-1-yard-td-brings-titans-six
+https://www.espn.com/video/clip/_/id/50896936/bhayshul-tuten-takes-edge-jags-td
+https://www.espn.com/video/clip/_/id/50897017/lawrence-meyers-connect-short-jags-td
+https://www.espn.com/video/clip/_/id/50897283/prescott-finds-pickens-fourth-cowboys-td
+https://www.espn.com/video/clip/_/id/50897433/george-pickens-hauls-highlight-reel-snag-second-td
+https://www.espn.com/video/clip/_/id/50897610/prescott-hits-brevyn-spann-ford-go-ahead-cowboys-td
+https://www.espn.com/video/clip/_/id/50897832/ameer-abdullah-cuts-restores-jags-lead-td
 https://www.youtube.com/shorts/-150A9vaDV0
 https://www.youtube.com/shorts/-NNJ9ekSN6w
 https://www.youtube.com/shorts/-Prt969WqGo
@@ -1038,7 +1044,6 @@ https://www.youtube.com/shorts/IjqOCunndco
 https://www.youtube.com/shorts/Iloz9kROugI
 https://www.youtube.com/shorts/ImTpHkrGdGg
 https://www.youtube.com/shorts/Iuqeeg2fIKw
-https://www.youtube.com/shorts/J-MyQbjyrz8
 https://www.youtube.com/shorts/J0WrcS5A_Rc
 https://www.youtube.com/shorts/J35lpjRH-bM
 https://www.youtube.com/shorts/JZ-f9Yig-F4
@@ -1473,12 +1478,10 @@ https://x.com/BuffaloBills/status/2129650663927730530
 https://x.com/BuffaloBills/status/2129692498473660756
 https://x.com/BuffaloBills/status/2129720564310794660
 https://x.com/BuffaloBills/status/2129726791170297889
-https://x.com/BuffaloBills/status/2134501303199945193
 https://x.com/BuffaloBills/status/2136576884641276239
 https://x.com/BuffaloBills/status/2136594093996232902
 https://x.com/BuffaloBills/status/2136618066439987302
 https://x.com/ChiSportsTracks/status/2095307339750404405
-https://x.com/ChicagoBears/status/2134498644606750752
 https://x.com/ChicagoBears/status/2136529912810873310
 https://x.com/ChicagoBears/status/2136553154355359905
 https://x.com/ChicagoBears/status/2136559946858696950
@@ -1716,12 +1719,6 @@ https://x.com/NFL/status/2130118082026930223
 https://x.com/NFL/status/2130121844867187185
 https://x.com/NFL/status/2130126233006743594
 https://x.com/NFL/status/2130129673996968226
-https://x.com/NFL/status/2134498461106274355
-https://x.com/NFL/status/2134500331874865358
-https://x.com/NFL/status/2134501063541784673
-https://x.com/NFL/status/2134511141963567586
-https://x.com/NFL/status/2134512081269600314
-https://x.com/NFL/status/2134516753279676880
 https://x.com/NFL/status/2134713256292053299
 https://x.com/NFL/status/2134713970984702004
 https://x.com/NFL/status/2134715211483652239
@@ -1886,6 +1883,13 @@ https://x.com/NFL/status/2137332731063464352
 https://x.com/NFL/status/2137334298047136195
 https://x.com/NFL/status/2137336811936772301
 https://x.com/NFL/status/2137346584883187863
+https://x.com/NFL/status/2137361551678230830
+https://x.com/NFL/status/2137366077621645343
+https://x.com/NFL/status/2137372995735974269
+https://x.com/NFL/status/2137375356822999383
+https://x.com/NFL/status/2137381105317880090
+https://x.com/NFL/status/2137389189423669460
+https://x.com/NFL/status/2137390676539326942
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1980,6 +1984,7 @@ https://x.com/NFLonFOX/status/2136974228658528472
 https://x.com/NFLonFOX/status/2137282428905677128
 https://x.com/NFLonFOX/status/2137298769863664023
 https://x.com/NFLonFOX/status/2137299315404181910
+https://x.com/NFLonFOX/status/2137342709350518804
 https://x.com/Nate_Tice/status/2095691914121265331
 https://x.com/NotJustFootball/status/2095953794605645913
 https://x.com/OwenGregorian/status/2096200858102813005
@@ -2089,6 +2094,8 @@ https://x.com/cooterdoodle/status/2095888393615904800
 https://x.com/dallascowboys/status/2095949595217932480
 https://x.com/dallascowboys/status/2108352810047975912
 https://x.com/dallascowboys/status/2108391839120187559
+https://x.com/dallascowboys/status/2137381261945524621
+https://x.com/dallascowboys/status/2137389178694291689
 https://x.com/dawhitehousepod/status/2096011194247069748
 https://x.com/fantasyfocus/status/2095998338160108030
 https://x.com/gbellseattle/status/2095753484431933695

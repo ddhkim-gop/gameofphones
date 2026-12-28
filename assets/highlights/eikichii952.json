@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50897610/prescott-hits-brevyn-spann-ford-go-ahead-cowboys-td",
+      "player": "Brevyn Spann-Ford",
+      "meta": "TE \u00b7 DAL",
+      "date": "2026-12-28",
+      "author": "ESPN",
+      "text": "Prescott hits Brevyn Spann-Ford for go-ahead Cowboys TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873154",
+      "game_id": "401873154",
+      "game_time": "Q3 11:01",
+      "play_key": "401873154:4018731542723",
+      "played_at": "2026-12-28T03:22:26Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/d6083a7ed04740fa82d8c8e7027917a61358/d6083a7ed04740fa82d8c8e7027917a61358.jpg",
+      "published": "2026-12-28T03:32:38Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/d6083a7e-d047-40fa-82d8-c8e7027917a6/d6083a7e-d047-40fa-82d8-c8e7027917a6.mp4"
+    },
+    {
       "url": "https://x.com/NFL/status/2137287765956132915",
       "player": "Kaytron Allen",
       "meta": "RB \u00b7 MIA",
