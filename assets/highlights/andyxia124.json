@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Jaguars/status/2137365783982342577",
+      "player": "Trevor Lawrence",
+      "meta": "QB \u00b7 JAX",
+      "date": "2026-12-28",
+      "author": "Jaguars",
+      "text": "3 for 6!!!!\n\n#JAXvsDAL",
+      "verified": true,
+      "faves": 364,
+      "secs": 8,
+      "game_id": "401873154",
+      "game_time": "Q1 4:45",
+      "play_key": "401873154:401873154712",
+      "played_at": "2026-12-28T01:50:56Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2099159192833523714/img/XJb-zQbJfwrbEjjq.jpg",
+      "published": "2026-12-28T01:51:27Z",
+      "video": "https://video.twimg.com/amplify_video/2099159192833523714/vid/avc1/1080x1080/wvs9xIewUfRfQha4.mp4",
+      "author_name": "Jacksonville Jaguars",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50894143/shedeur-sanders-hits-denzel-boston-5-yard-td-pass",
       "player": "Shedeur Sanders",
       "meta": "QB \u00b7 CLE",

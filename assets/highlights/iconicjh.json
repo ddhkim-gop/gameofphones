@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Jaguars/status/2137361786441552229",
+      "player": "Bhayshul Tuten",
+      "meta": "RB \u00b7 JAX",
+      "date": "2026-12-28",
+      "author": "Jaguars",
+      "text": "One way or another! \ud83d\ude82\n\n#JAXvsDAL on NBC",
+      "verified": true,
+      "faves": 426,
+      "secs": 7,
+      "game_id": "401873154",
+      "game_time": "Q1 12:04",
+      "play_key": "401873154:401873154306",
+      "played_at": "2026-12-28T01:33:27Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137361408262361088/img/Hmjgi_DRnGEvUNFW.jpg",
+      "published": "2026-12-28T01:35:34Z",
+      "video": "https://video.twimg.com/amplify_video/2137361408262361088/vid/avc1/1920x1080/VsG0CvLAkwC0DWj_.mp4",
+      "author_name": "Jacksonville Jaguars",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50894736/mendoza-all-smiles-jeanty-scores-opening-td-raiders",
       "player": "Ashton Jeanty",
       "meta": "RB \u00b7 LV",
