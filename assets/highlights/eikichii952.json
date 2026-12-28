@@ -219,6 +219,36 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/6b8cd63ea1f44a90b8d2f1c8c775412c1271/6b8cd63ea1f44a90b8d2f1c8c775412c1271.jpg",
       "published": "2026-12-21T02:01:11Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50894013/kaytron-allen-runs-lane-put-miami-ahead",
+      "player": "Kaytron Allen",
+      "meta": "RB \u00b7 MIA",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Kaytron Allen runs through a lane to put Miami ahead",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873150",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/4d05632a209848ca917bb36102802454987/4d05632a209848ca917bb36102802454987.jpg",
+      "published": "2026-12-27T20:54:06Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/4d05632a-2098-48ca-917b-b36102802454/4d05632a-2098-48ca-917b-b36102802454.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50894239/bucs-wrap-win-picking-daniel-jones",
+      "player": "Daniel Jones",
+      "meta": "QB \u00b7 ATL",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Bucs wrap up win by picking off Daniel Jones",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873146",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/e9660d847b0a402f8e02868c057afa3e976/e9660d847b0a402f8e02868c057afa3e976.jpg",
+      "published": "2026-12-27T21:11:27Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e9660d84-7b0a-402f-8e02-868c057afa3e/e9660d84-7b0a-402f-8e02-868c057afa3e.mp4"
     }
   ]
 }
