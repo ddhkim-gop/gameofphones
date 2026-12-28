@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50894736/mendoza-all-smiles-jeanty-scores-opening-td-raiders",
+      "player": "Erick All Jr.",
+      "meta": "TE \u00b7 CIN",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Mendoza all smiles after Jeanty scores opening TD for Raiders",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873152",
+      "game_id": "401873152",
+      "game_time": "Q2 11:36",
+      "play_key": "401873152:4018731521089",
+      "played_at": "2026-12-27T21:48:03Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/c599956d-fe45-4d94-af52-245075f905e9/c599956d-fe45-4d94-af52-245075f905e9.jpg",
+      "published": "2026-12-27T22:02:43Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/c599956d-fe45-4d94-af52-245075f905e9/c599956d-fe45-4d94-af52-245075f905e9.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50893685/cade-klubnik-finds-omar-cooper-jr-11-yard-td",
       "player": "Cade Klubnik",
       "meta": "QB \u00b7 NYJ",
