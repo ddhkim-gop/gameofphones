@@ -6191,7 +6191,7 @@ window.__STATIC_DATA__ = {
           "weight": "165",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 122
         },
         {
@@ -8323,7 +8323,7 @@ window.__STATIC_DATA__ = {
           "espn_id": null,
           "name": "Justin Joly",
           "position": "TE",
-          "team": "MIA",
+          "team": null,
           "birth_date": "2004-07-09",
           "college": "NC State",
           "height": "75",
@@ -13665,7 +13665,7 @@ window.__STATIC_DATA__ = {
           {
             "name": "Justin Joly",
             "position": "TE",
-            "team": "MIA"
+            "team": null
           },
           {
             "name": "Jauan Jennings",
@@ -20843,7 +20843,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Justin Joly",
           "position": "TE",
-          "team": "MIA"
+          "team": null
         }
       ],
       "dropped": [
