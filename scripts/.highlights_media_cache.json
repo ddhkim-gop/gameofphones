@@ -7979,6 +7979,42 @@
   "published": "2026-12-29T01:36:20Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_203621070_3808849/ss_20261228_203621070_3808849.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50905703/jameson-williams-big-catch-sets-jahmyr-gibbs-td": {
+  "espn_game": "401873155",
+  "game_id": "401873155",
+  "game_time": "Q2 11:19",
+  "play_key": "401873155:4018731551181",
+  "played_at": "2026-12-29T02:01:40Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_210745484_38089231275/ss_20261228_210745484_38089231275.jpg",
+  "published": "2026-12-29T02:07:44Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_210745484_3808923/ss_20261228_210745484_3808923.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50905854/jahmyr-gibbs-blows-giants-defense-second-td": {
+  "espn_game": "401873155",
+  "game_id": "401873155",
+  "game_time": "Q2 1:10",
+  "play_key": "401873155:4018731551807",
+  "played_at": "2026-12-29T02:30:36Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_213446933_38089661307/ss_20261228_213446933_38089661307.jpg",
+  "published": "2026-12-29T02:34:46Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_213446933_3808966/ss_20261228_213446933_3808966.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50905893/jj-mccarthy-finds-jalin-hyatt-outstanding-catch": {
+  "espn_game": "401873155",
+  "game_id": "401873155",
+  "game_time": "Q2 0:20",
+  "play_key": "401873155:4018731551985",
+  "played_at": "2026-12-29T02:36:33Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_214403655_3808979/ss_20261228_214403655_3808979.jpg",
+  "published": "2026-12-29T02:44:02Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_214403655_3808979/ss_20261228_214403655_3808979.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50905913/jj-mccarthy-takes-huge-hit-trying-take-goal-line": {
+  "espn_game": "401873155",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_214651100_38089921320/ss_20261228_214651100_38089921320.jpg",
+  "published": "2026-12-29T02:46:50Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_214651100_3808992/ss_20261228_214651100_3808992.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
