@@ -25,6 +25,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -43,7 +44,7 @@ def league_json() -> dict:
     """This league's feed and coverage checks (run inside the league's repo)."""
     sys.path.insert(0, str(HERE))
     import espn_fetch as E
-    from build_highlights import rosters
+    from build_highlights import rosters, window_start
     feeds = {p.stem: json.loads(p.read_text()).get("tweets") or []
              for p in (REPO / "assets" / "highlights").glob("*.json")}
     problems, keys = [], set()
@@ -64,8 +65,8 @@ def league_json() -> dict:
         tds = clipped = 0
         for gid, _ in (E.game_ids(w) if w >= 1 else []):
             s = E.game_summary(gid)
-            if not s.get("final"):
-                continue
+            if not s.get("final") or s.get("date", "")[:10] < window_start():
+                continue                    # the feeds drop games this old on purpose
             sides = set(s.get("teams") or [])
             for pl in s.get("plays") or []:
                 t = pl["text"]
@@ -148,6 +149,19 @@ def notify(msg: str) -> None:
                    capture_output=True, timeout=20)
 
 
+def league_check(lg: str) -> dict:
+    """league_json() in the league's own repo; one retry, since it reads the network."""
+    for last in (False, True):
+        r = subprocess.run([sys.executable, str(ROOT / lg / "scripts" / "health.py"),
+                            "--league-json"], cwd=str(ROOT / lg), capture_output=True,
+                           text=True, timeout=600)
+        if r.returncode == 0:
+            return json.loads(r.stdout.strip().splitlines()[-1])
+        if not last:
+            time.sleep(20)
+    raise RuntimeError((r.stderr.strip().splitlines() or ["no output"])[-1][:150])
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--league-json", action="store_true")
@@ -161,12 +175,9 @@ def main() -> int:
     for lg in LEAGUES:
         problems += run_checks(lg)
         try:
-            r = subprocess.run([sys.executable, str(ROOT / lg / "scripts" / "health.py"),
-                                "--league-json"], cwd=str(ROOT / lg), capture_output=True,
-                               text=True, timeout=600)
-            j = json.loads(r.stdout.strip().splitlines()[-1])
+            j = league_check(lg)
         except Exception as e:
-            problems.append(f"{lg}: health check failed ({type(e).__name__})")
+            problems.append(f"{lg}: health check failed ({e})")
             continue
         problems += [f"{lg}: {p}" for p in j["problems"]]
         cov = ", ".join(f"{k} {c}/{n}" for k, (c, n) in j["coverage"].items())

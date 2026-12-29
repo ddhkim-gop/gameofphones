@@ -34,7 +34,6 @@ done
 if ! git symbolic-ref -q HEAD >/dev/null; then
   echo "  ABORT: detached HEAD, not on a branch" >> "$LOG"; exit 1
 fi
-echo "--- $(date '+%Y-%m-%d %H:%M:%S') daily scan ---" >> "$LOG"
 
 # One run at a time across all four leagues and the game-day refresher
 # (gameday.py holds the lock itself and sets FF_LOCK_HELD for its runners).
@@ -50,6 +49,9 @@ if [ -z "${FF_LOCK_HELD:-}" ]; then
   done
   trap 'rmdir "$LOCK" 2>/dev/null' EXIT
 fi
+# After the lock: health.py reads from the last header, so a run still waiting
+# for its turn must not look like one that did nothing.
+echo "--- $(date '+%Y-%m-%d %H:%M:%S') daily scan ---" >> "$LOG"
 
 # 1) detection (existing behaviour)
 python3 scripts/daily_scan.py >> "$LOG" 2>&1

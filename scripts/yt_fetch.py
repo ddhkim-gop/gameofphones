@@ -30,6 +30,7 @@ from x_poll import TEAMS                                   # noqa: E402
 
 STORE_DIR = Path.home() / "Library" / "Caches" / "fantasy-football" / "yt"
 POSTS = STORE_DIR / "posts.json"
+SEEN = STORE_DIR / "seen.json"      # ids already read and since aged out of POSTS
 KEEP_DAYS = 10
 PER_CHANNEL = 30          # newest Shorts to look at per channel (only new ones cost a read)
 # YouTube handle, where it differs from the team's X handle.
@@ -46,11 +47,25 @@ def _load() -> dict:
         return {}
 
 
-def _save(posts: dict) -> None:
+def _load_seen() -> set[str]:
+    try:
+        return set(json.loads(SEEN.read_text()))
+    except Exception:
+        return set()
+
+
+def prune(posts: dict, seen: set[str], cutoff: str) -> dict:
+    """Posts from `cutoff` on. The rest are remembered in `seen`: quiet channels
+    still list them, and re-reading ~150 every hour ran game days out of time."""
+    seen |= {k for k, v in posts.items() if v["created"] < cutoff}
+    return {k: v for k, v in posts.items() if v["created"] >= cutoff}
+
+
+def _save(posts: dict | list, path: Path = POSTS) -> None:
     STORE_DIR.mkdir(parents=True, exist_ok=True)
-    tmp = POSTS.with_suffix(".tmp")
+    tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(posts))
-    tmp.replace(POSTS)
+    tmp.replace(path)
 
 
 def ytdlp(args: list[str], timeout: int = 180) -> list[str]:
@@ -63,12 +78,12 @@ def ytdlp(args: list[str], timeout: int = 180) -> list[str]:
         return []
 
 
-def channel(account: str, team: str, posts: dict) -> int:
+def channel(account: str, team: str, posts: dict, seen: set[str]) -> int:
     handle = YT_HANDLE.get(account, account)
     tab = f"https://www.youtube.com/@{handle}/shorts"
     ids = [l.split("|", 1)[0] for l in ytdlp(["--flat-playlist", "--playlist-end",
                                                 str(PER_CHANNEL), "--print", "%(id)s|", tab])]
-    new = [i for i in ids if i and i not in posts]
+    new = [i for i in ids if i and i not in posts and i not in seen]
     if not new:
         return 0
     # One process for all new videos; "|"-separated so titles can hold anything
@@ -106,17 +121,18 @@ def main() -> int:
             datetime.now(timezone.utc).timestamp() - stamp.stat().st_mtime < 3600:
         print("yt_fetch: ran under an hour ago; skipped")
         return 0
-    posts = _load()
+    posts, seen = _load(), _load_seen()
     todo = {a.channel: TEAMS[a.channel]} if a.channel else TEAMS
     total = 0
     for account, team in todo.items():
-        n = channel(account, team, posts)
+        n = channel(account, team, posts, seen)
         total += n
         if n:
             _save(posts)                    # a killed run keeps what it read
             print(f"  @{YT_HANDLE.get(account, account)}: {n} new", flush=True)
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    posts = {k: v for k, v in posts.items() if v["created"] >= cutoff}
+    posts = prune(posts, seen, cutoff)
+    _save(sorted(seen), SEEN)
     _save(posts)
     stamp.touch()
     print(f"yt_fetch: {total} new Shorts; store {len(posts)}")
