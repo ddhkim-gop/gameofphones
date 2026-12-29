@@ -1,8 +1,29 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/Lions/status/2137731224714047794",
+      "player": "Jahmyr Gibbs",
+      "meta": "RB \u00b7 DET",
+      "date": "2026-12-29",
+      "author": "Lions",
+      "text": "He can catch TDs too \ud83d\udc51",
+      "verified": true,
+      "faves": 754,
+      "secs": 48,
+      "game_id": "401873155",
+      "game_time": "Q2 11:19",
+      "play_key": "401873155:4018731551181",
+      "played_at": "2026-12-29T02:01:40Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137731065519181824/img/P5lKvMnYgVsz8A0f.jpg",
+      "published": "2026-12-29T02:03:35Z",
+      "video": "https://video.twimg.com/amplify_video/2137731065519181824/vid/avc1/1920x1080/8cuONZdQPQWMXATl.mp4",
+      "author_name": "Detroit Lions",
+      "avatar": "https://pbs.twimg.com/profile_images/2135230692241924096/lma38-wy_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50897832/ameer-abdullah-cuts-restores-jags-lead-td",
       "player": "Trevor Lawrence",
@@ -156,46 +177,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/7a1912c46edd40dc978b752459e593b51317/7a1912c46edd40dc978b752459e593b51317.jpg",
       "published": "2026-12-22T02:43:44Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/7a1912c4-6edd-40dc-978b-752459e593b5/7a1912c4-6edd-40dc-978b-752459e593b5.mp4"
-    },
-    {
-      "url": "https://x.com/Lions/status/2134847552839188614",
-      "player": "Jahmyr Gibbs",
-      "meta": "RB \u00b7 DET",
-      "date": "2026-12-21",
-      "author": "Lions",
-      "text": "THERE GOES GIBBS",
-      "verified": true,
-      "faves": 1125,
-      "secs": 46,
-      "game_id": "401873138",
-      "game_time": "Q3 10:54",
-      "play_key": "401873138:4018731382349",
-      "played_at": "2026-12-21T03:02:41Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134847312434278400/img/3sHAE6kv9_Yc8eIk.jpg",
-      "published": "2026-12-21T03:04:54Z",
-      "video": "https://video.twimg.com/amplify_video/2134847312434278400/vid/avc1/1920x1080/AkFG-UgSl2bi9Q2l.mp4",
-      "author_name": "Detroit Lions",
-      "avatar": "https://pbs.twimg.com/profile_images/2124918223527170048/75olEatQ_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50844323/jahmyr-gibbs-finds-seam-end-zone-detroit",
-      "player": "Jahmyr Gibbs",
-      "meta": "RB \u00b7 DET",
-      "date": "2026-12-21",
-      "author": "ESPN",
-      "text": "Jahmyr Gibbs finds a seam into the end zone for Detroit. Jahmyr Gibbs finds a seam into the end zone for Detroit ",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873138",
-      "game_id": "401873138",
-      "game_time": "Q2 13:36",
-      "play_key": "401873138:401873138892",
-      "played_at": "2026-12-21T01:54:30Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/54e7941429de490d9073eb08ae64315f1278/54e7941429de490d9073eb08ae64315f1278.jpg",
-      "published": "2026-12-21T02:06:00Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/54e79414-29de-490d-9073-eb08ae64315f/54e79414-29de-490d-9073-eb08ae64315f.mp4"
     }
   ]
 }

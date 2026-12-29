@@ -1,6 +1,6 @@
 {
   "team": "Paul_Yoon",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -105,27 +105,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/91c7806f-7012-47f9-bfe7-50e933270309/91c7806f-7012-47f9-bfe7-50e933270309.mp4"
     },
     {
-      "url": "https://x.com/Broncos/status/2134806644811055276",
-      "player": "Troy Franklin",
-      "meta": "WR \u00b7 DEN",
-      "date": "2026-12-21",
-      "author": "Broncos",
-      "text": "The Oregon connection \ud83d\udcaa\n\n\ud83d\udcfa: CBS",
-      "verified": true,
-      "faves": 1323,
-      "secs": 7,
-      "game_id": "401873137",
-      "game_time": "Q4 0:40",
-      "play_key": "401873137:4018731374163",
-      "played_at": "2026-12-21T00:20:58Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134806400027234304/img/YUZoaL7hGu1WDa7q.jpg",
-      "published": "2026-12-21T00:22:21Z",
-      "video": "https://video.twimg.com/amplify_video/2134806400027234304/vid/avc1/1920x1080/dEYXrdcFTUsCT9Wm.mp4",
-      "author_name": "Denver Broncos",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
       "url": "https://x.com/NFLonFOX/status/2137282428905677128",
       "player": "Will Howard",
       "meta": "QB \u00b7 PIT",
@@ -173,21 +152,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ac43d619-7318-4848-bd59-fd54a1dbb75f/ac43d619-7318-4848-bd59-fd54a1dbb75f.jpg",
       "published": "2026-12-27T21:06:28Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ac43d619-7318-4848-bd59-fd54a1dbb75f/ac43d619-7318-4848-bd59-fd54a1dbb75f.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50851230/can-howard-carry-steelers-panthers",
-      "player": "Will Howard",
-      "meta": "QB \u00b7 PIT",
-      "date": "2026-12-21",
-      "author": "ESPN",
-      "text": "Can Will Howard carry the Steelers past the Panthers?. Can Will Howard carry the Steelers past the Panthers? ",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873144",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_161847591_38021561002/ss_20261221_161847591_38021561002.jpg",
-      "published": "2026-12-21T21:18:46Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_161847591_3802156/ss_20261221_161847591_3802156.mp4"
     }
   ]
 }

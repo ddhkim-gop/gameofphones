@@ -1,6 +1,6 @@
 {
   "team": "ganathan",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -200,23 +200,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_rams_ia/dm_261223_rams_ia.jpg",
       "published": "2026-12-24T00:42:33Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1223/dm_261223_rams_ia/dm_261223_rams_ia.mp4"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/kNz5yZe04ME",
-      "player": "Harold Fannin Jr.",
-      "meta": "TE \u00b7 CLE",
-      "date": "2026-12-21",
-      "author": "Browns",
-      "text": "an absolute DAWG\ud83d\ude24 #ProBowlVote x Harold Fannin Jr watch more highlights on clevelandbrowns.com",
-      "verified": false,
-      "faves": 370,
-      "secs": 124,
-      "poster": "https://i.ytimg.com/vi/kNz5yZe04ME/hqdefault.jpg",
-      "published": "2026-12-21T19:30:01Z",
-      "youtube": "kNz5yZe04ME",
-      "author_name": "Cleveland Browns",
-      "avatar": "",
-      "author_verified": true
     }
   ]
 }
