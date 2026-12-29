@@ -5564,7 +5564,7 @@ window.__STATIC_DATA__ = {
           "weight": "202",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 7
         },
         {
@@ -6050,7 +6050,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 151
         },
         {
@@ -7051,8 +7051,8 @@ window.__STATIC_DATA__ = {
           "height": "73",
           "weight": "225",
           "years_exp": 4,
-          "status": "Active",
-          "injury_status": null,
+          "status": "Inactive",
+          "injury_status": "Out",
           "search_rank": 122
         }
       ]
@@ -8150,7 +8150,7 @@ window.__STATIC_DATA__ = {
           "weight": "214",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 184
         },
         {
@@ -9758,7 +9758,7 @@ window.__STATIC_DATA__ = {
           "weight": "240",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 456
         },
         {
@@ -10700,7 +10700,7 @@ window.__STATIC_DATA__ = {
           "weight": "266",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 136
         },
         {
@@ -12293,7 +12293,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": null
+          "team": "WAS"
         }
       ],
       "faab": 0,
@@ -12730,7 +12730,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": null
+          "team": "WAS"
         }
       ],
       "dropped": [
@@ -12871,7 +12871,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": null
+          "team": "WAS"
         }
       ],
       "faab": 0,
@@ -13670,7 +13670,7 @@ window.__STATIC_DATA__ = {
           {
             "name": "Jauan Jennings",
             "position": "WR",
-            "team": null
+            "team": "WAS"
           },
           {
             "name": "2027 Round 3",
