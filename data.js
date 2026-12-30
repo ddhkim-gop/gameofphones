@@ -5534,7 +5534,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 177
         },
         {
@@ -9370,7 +9370,7 @@ window.__STATIC_DATA__ = {
           "espn_id": null,
           "name": "Jerome Ford",
           "position": "RB",
-          "team": "ARI",
+          "team": null,
           "birth_date": "1999-09-12",
           "college": "Cincinnati",
           "height": "70",
@@ -9758,7 +9758,7 @@ window.__STATIC_DATA__ = {
           "weight": "240",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 456
         },
         {
@@ -10790,7 +10790,7 @@ window.__STATIC_DATA__ = {
           "weight": "227",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 58
         },
         {
