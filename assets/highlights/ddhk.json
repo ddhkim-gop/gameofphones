@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -274,25 +274,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/3f36778871994e48aa700acb4000484a1161/3f36778871994e48aa700acb4000484a1161.jpg",
       "published": "2026-12-26T00:11:26Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/3f367788-7199-4e48-aa70-0acb4000484a/3f367788-7199-4e48-aa70-0acb4000484a.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50853947/pat-mahomes-connects-travis-kelce-move-chains",
-      "player": "Patrick Mahomes",
-      "meta": "QB \u00b7 KC",
-      "date": "2026-12-22",
-      "author": "ESPN",
-      "text": "Pat Mahomes connects with Travis Kelce to move the chains",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873139",
-      "game_id": "401873139",
-      "game_time": "Q1 14:23",
-      "play_key": "401873139:401873139114",
-      "played_at": "2026-12-22T01:18:08Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/7a1912c46edd40dc978b752459e593b51317/7a1912c46edd40dc978b752459e593b51317.jpg",
-      "published": "2026-12-22T02:43:44Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/7a1912c4-6edd-40dc-978b-752459e593b5/7a1912c4-6edd-40dc-978b-752459e593b5.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50870056/davante-adams-ruled-showdown-seahawks",

@@ -1,6 +1,6 @@
 {
   "team": "IconicJH",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -162,44 +162,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/91c7806f-7012-47f9-bfe7-50e933270309/91c7806f-7012-47f9-bfe7-50e933270309.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50854725/tommy-devito-td-pass-hunter-henry-wins-patriots",
-      "player": "Jarquez Hunter & Drake Maye & Tommy DeVito",
-      "meta": "QB \u00b7 NE",
-      "date": "2026-12-22",
-      "author": "ESPN",
-      "text": "Tommy DeVito's TD pass to Hunter Henry wins it for Patriots",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873139",
-      "game_id": "401873139",
-      "game_time": "Q4 0:08",
-      "play_key": "401873139:4018731394374",
-      "played_at": "2026-12-22T04:17:50Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232135362_38028781414/ss_20261221_232135362_38028781414.jpg",
-      "published": "2026-12-22T04:21:34Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50853467/tommy-devito-finds-wide-open-eli-raridon-opening-patriots-td",
-      "player": "Drake Maye & Tommy DeVito",
-      "meta": "QB \u00b7 NE",
-      "date": "2026-12-22",
-      "author": "ESPN",
-      "text": "Tommy DeVito finds a wide open Eli Raridon for opening Patriots TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873139",
-      "game_id": "401873139",
-      "game_time": "Q1 9:49",
-      "play_key": "401873139:401873139329",
-      "played_at": "2026-12-22T01:23:53Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/eac9f205b40b41aa8c55663a7a65942a1262/eac9f205b40b41aa8c55663a7a65942a1262.jpg",
-      "published": "2026-12-22T01:36:26Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/eac9f205-b40b-41aa-8c55-663a7a65942a/eac9f205-b40b-41aa-8c55-663a7a65942a.mp4"
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50905483/jake-bates-misses-48-yard-fg-lions",
       "player": "Jake Bates",
       "meta": "K \u00b7 DET",
@@ -213,38 +175,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_203621070_3808849/ss_20261228_203621070_3808849.jpg",
       "published": "2026-12-29T01:36:20Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_203621070_3808849/ss_20261228_203621070_3808849.mp4"
-    },
-    {
-      "url": "https://x.com/NFL/status/2135229014851870736",
-      "player": "Tommy DeVito",
-      "meta": "QB \u00b7 NE",
-      "date": "2026-12-22",
-      "author": "NFL",
-      "text": "Great throw by Tommy DeVito \ud83d\udcaa\n\nNEvsKC on ESPN/ABC\nStream on @NFLPlus",
-      "verified": false,
-      "faves": 1075,
-      "secs": 8,
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135228860858023936/img/4Foi3KkhBYdGO5Rm.jpg",
-      "published": "2026-12-22T04:20:42Z",
-      "video": "https://video.twimg.com/amplify_video/2135228860858023936/vid/avc1/1920x1080/O357cv511P8Ngdrh.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50854866/devito-pats-storm-back-stun-chiefs-stay-afc-playoff-race",
-      "player": "Tommy DeVito",
-      "meta": "QB \u00b7 NE",
-      "date": "2026-12-22",
-      "author": "ESPN",
-      "text": "DeVito, Pats storm back to stun Chiefs and stay in AFC playoff race",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873139",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/38a8afa41dba493e91418ba141dc416c1417/38a8afa41dba493e91418ba141dc416c1417.jpg",
-      "published": "2026-12-22T04:33:38Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/38a8afa4-1dba-493e-9141-8ba141dc416c/38a8afa4-1dba-493e-9141-8ba141dc416c.mp4"
     }
   ]
 }
