@@ -5208,21 +5208,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 132
         },
         {
-          "player_id": "11834",
-          "espn_id": null,
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO",
-          "birth_date": "1997-12-12",
-          "college": "Utah",
-          "height": "77",
-          "weight": "210",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 209
-        },
-        {
           "player_id": "12492",
           "espn_id": null,
           "name": "Pat Bryant",
@@ -5416,6 +5401,21 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 46
+        },
+        {
+          "player_id": "2306",
+          "espn_id": 2969939,
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG",
+          "birth_date": "1994-01-06",
+          "college": "Florida State",
+          "height": "76",
+          "weight": "231",
+          "years_exp": 11,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 468
         },
         {
           "player_id": "3163",
@@ -11308,6 +11308,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:34 AM PT",
+      "transaction_id": "1443919213193367552",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
