@@ -5645,7 +5645,7 @@ window.__STATIC_DATA__ = {
           "weight": "224",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 125
         },
         {
@@ -5855,7 +5855,7 @@ window.__STATIC_DATA__ = {
           "weight": "191",
           "years_exp": 11,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 105
         },
         {
@@ -6191,7 +6191,7 @@ window.__STATIC_DATA__ = {
           "weight": "165",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 122
         },
         {
@@ -6535,8 +6535,8 @@ window.__STATIC_DATA__ = {
           "height": "76",
           "weight": "256",
           "years_exp": 3,
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 418
         },
         {
@@ -7052,7 +7052,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 4,
           "status": "Inactive",
-          "injury_status": "Out",
+          "injury_status": "IR",
           "search_rank": 122
         }
       ]
@@ -7604,7 +7604,7 @@ window.__STATIC_DATA__ = {
           "weight": "219",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 224
         },
         {
@@ -8323,7 +8323,7 @@ window.__STATIC_DATA__ = {
           "espn_id": null,
           "name": "Justin Joly",
           "position": "TE",
-          "team": "MIA",
+          "team": "TEN",
           "birth_date": "2004-07-09",
           "college": "NC State",
           "height": "75",
@@ -13665,7 +13665,7 @@ window.__STATIC_DATA__ = {
           {
             "name": "Justin Joly",
             "position": "TE",
-            "team": "MIA"
+            "team": "TEN"
           },
           {
             "name": "Jauan Jennings",
@@ -20843,7 +20843,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Justin Joly",
           "position": "TE",
-          "team": "MIA"
+          "team": "TEN"
         }
       ],
       "dropped": [
@@ -22643,7 +22643,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Beaux Collins",
           "position": "WR",
-          "team": null
+          "team": "PHI"
         }
       ],
       "faab": 0,
