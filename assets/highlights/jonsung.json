@@ -1,6 +1,6 @@
 {
   "team": "jonsung",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -362,6 +362,21 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50922378/should-jets-start-cade-klubnik-geno-smith-healthy",
+      "player": "Geno Smith",
+      "meta": "QB \u00b7 NYJ",
+      "date": "2026-12-30",
+      "author": "ESPN",
+      "text": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873163",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_153718871_3811022/ss_20261230_153718871_3811022.jpg",
+      "published": "2026-12-30T20:37:18Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1230/ss_20261230_153718871_3811022/ss_20261230_153718871_3811022.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2137256191084667146",

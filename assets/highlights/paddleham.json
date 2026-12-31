@@ -1,6 +1,6 @@
 {
   "team": "paddleham",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -23,23 +23,25 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/c599956d-fe45-4d94-af52-245075f905e9/c599956d-fe45-4d94-af52-245075f905e9.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50893685/cade-klubnik-finds-omar-cooper-jr-11-yard-td",
+      "url": "https://x.com/NFL/status/2137280771996172325",
       "player": "Cade Klubnik",
       "meta": "QB \u00b7 NYJ",
       "date": "2026-12-27",
-      "author": "ESPN",
-      "text": "Cade Klubnik finds Omar Cooper Jr. for an 11-yard TD",
+      "author": "NFL",
+      "text": "Klubnik hits Cooper Jr. for a rookie to rookie Jets TD to extend the lead to 31-0!\n\nNEvsNYJ on CBS/Paramount+\nStream on @NFLPlus",
       "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873151",
+      "faves": 902,
+      "secs": 13,
       "game_id": "401873151",
       "game_time": "Q3 3:42",
       "play_key": "401873151:4018731512962",
       "played_at": "2026-12-27T20:12:04Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.jpg",
-      "published": "2026-12-27T20:29:20Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.mp4"
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137280546199973888/img/97YDYASO4KsJKJvS.jpg",
+      "published": "2026-12-27T20:13:39Z",
+      "video": "https://video.twimg.com/amplify_video/2137280546199973888/vid/avc1/1920x1080/fQrwUTmpqi62-S8H.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
     },
     {
       "url": "https://x.com/NFL/status/2137277062595658162",
@@ -80,6 +82,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011.jpg",
       "published": "2026-12-27T19:12:51Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50922378/should-jets-start-cade-klubnik-geno-smith-healthy",
+      "player": "Cade Klubnik",
+      "meta": "QB \u00b7 NYJ",
+      "date": "2026-12-30",
+      "author": "ESPN",
+      "text": "Should Jets start Cade Klubnik if Geno Smith is healthy?",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873163",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_153718871_3811022/ss_20261230_153718871_3811022.jpg",
+      "published": "2026-12-30T20:37:18Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1230/ss_20261230_153718871_3811022/ss_20261230_153718871_3811022.mp4"
     }
   ]
 }
