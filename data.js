@@ -9492,21 +9492,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 19
         },
         {
-          "player_id": "11608",
-          "espn_id": null,
-          "name": "Isaiah Williams",
-          "position": "WR",
-          "team": "NYJ",
-          "birth_date": "2001-01-29",
-          "college": "Illinois",
-          "height": "70",
-          "weight": "185",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 650
-        },
-        {
           "player_id": "11635",
           "espn_id": null,
           "name": "Ladd McConkey",
@@ -9550,6 +9535,21 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 244
+        },
+        {
+          "player_id": "11643",
+          "espn_id": null,
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA",
+          "birth_date": "2003-04-01",
+          "college": "Tennessee",
+          "height": "70",
+          "weight": "205",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 174
         },
         {
           "player_id": "12481",
@@ -9612,21 +9612,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 510
         },
         {
-          "player_id": "12969",
-          "espn_id": null,
-          "name": "Lan Larison",
-          "position": "RB",
-          "team": "NE",
-          "birth_date": "2001-10-11",
-          "college": "UC Davis",
-          "height": "71",
-          "weight": "209",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 506
-        },
-        {
           "player_id": "13269",
           "espn_id": null,
           "name": "Fernando Mendoza",
@@ -9642,19 +9627,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 108
         },
         {
-          "player_id": "13277",
+          "player_id": "13273",
           "espn_id": null,
-          "name": "CJ Donaldson",
-          "position": "RB",
-          "team": "NO",
-          "birth_date": "2004-07-09",
-          "college": "Ohio State",
-          "height": "73",
-          "weight": "230",
+          "name": "Josh Cuevas",
+          "position": "TE",
+          "team": "BAL",
+          "birth_date": "2003-09-15",
+          "college": "Alabama",
+          "height": "75",
+          "weight": "246",
           "years_exp": 0,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 466
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 672
         },
         {
           "player_id": "13294",
@@ -9865,6 +9850,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 230
+        },
+        {
+          "player_id": "8207",
+          "espn_id": null,
+          "name": "Tyler Goodson",
+          "position": "RB",
+          "team": "DAL",
+          "birth_date": "2000-11-10",
+          "college": "Iowa",
+          "height": "69",
+          "weight": "197",
+          "years_exp": 4,
+          "status": "Active",
+          "injury_status": "Questionable",
+          "search_rank": 480
         },
         {
           "player_id": "9228",
@@ -11308,6 +11308,90 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 31, 2026 • 12:00 PM PT",
+      "transaction_id": "1444454111331229696",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "velmixon"
+      ],
+      "added": [
+        {
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Isaiah Williams",
+          "position": "WR",
+          "team": "NYJ"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 31, 2026 • 11:59 AM PT",
+      "transaction_id": "1444454018771324928",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "velmixon"
+      ],
+      "added": [
+        {
+          "name": "Tyler Goodson",
+          "position": "RB",
+          "team": "DAL"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "CJ Donaldson",
+          "position": "RB",
+          "team": "NO"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 31, 2026 • 11:56 AM PT",
+      "transaction_id": "1444453242099499008",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "velmixon"
+      ],
+      "added": [
+        {
+          "name": "Josh Cuevas",
+          "position": "TE",
+          "team": "BAL"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Lan Larison",
+          "position": "RB",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
@@ -74180,7 +74264,8 @@ window.__STATIC_DATA__ = {
     "Deebo Samuel Sr.": "5872",
     "Michael Pittman Jr.": "6819",
     "Brian Robinson Jr.": "8154",
-    "Josh Williams": "12787"
+    "Josh Williams": "12787",
+    "Josh Cuevas": "13273"
   },
   "player_values": {
     "Evan Anderson": {
