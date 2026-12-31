@@ -5534,7 +5534,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 177
         },
         {
@@ -5645,7 +5645,7 @@ window.__STATIC_DATA__ = {
           "weight": "224",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 125
         },
         {
@@ -6050,7 +6050,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 151
         },
         {
@@ -6131,7 +6131,7 @@ window.__STATIC_DATA__ = {
           "weight": "226",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 161
         },
         {
@@ -6632,7 +6632,7 @@ window.__STATIC_DATA__ = {
           "weight": "227",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 190
         },
         {
@@ -6662,7 +6662,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 385
         },
         {
@@ -6947,7 +6947,7 @@ window.__STATIC_DATA__ = {
           "weight": "170",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 33
         },
         {
@@ -7088,7 +7088,7 @@ window.__STATIC_DATA__ = {
           "weight": "216",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 527
         },
         {
@@ -7358,7 +7358,7 @@ window.__STATIC_DATA__ = {
           "weight": "250",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 67
         },
         {
@@ -7433,7 +7433,7 @@ window.__STATIC_DATA__ = {
           "weight": "202",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 1
         },
         {
@@ -7559,7 +7559,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 656
         },
         {
@@ -7874,7 +7874,7 @@ window.__STATIC_DATA__ = {
           "weight": "246",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 22
         },
         {
@@ -7964,7 +7964,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 1
         },
         {
@@ -8665,8 +8665,8 @@ window.__STATIC_DATA__ = {
           "height": "77",
           "weight": "219",
           "years_exp": 1,
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": "Out",
           "search_rank": 88
         },
         {
@@ -9317,7 +9317,7 @@ window.__STATIC_DATA__ = {
           "weight": "254",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 684
         },
         {
@@ -9370,7 +9370,7 @@ window.__STATIC_DATA__ = {
           "espn_id": null,
           "name": "Jerome Ford",
           "position": "RB",
-          "team": null,
+          "team": "ARI",
           "birth_date": "1999-09-12",
           "college": "Cincinnati",
           "height": "70",
@@ -9758,7 +9758,7 @@ window.__STATIC_DATA__ = {
           "weight": "240",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 456
         },
         {
@@ -10790,7 +10790,7 @@ window.__STATIC_DATA__ = {
           "weight": "227",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 58
         },
         {
