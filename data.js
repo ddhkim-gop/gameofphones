@@ -6210,6 +6210,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 573
         },
         {
+          "player_id": "11834",
+          "espn_id": null,
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO",
+          "birth_date": "1997-12-12",
+          "college": "Utah",
+          "height": "77",
+          "weight": "210",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 209
+        },
+        {
           "player_id": "12467",
           "espn_id": null,
           "name": "Jordan James",
@@ -6223,21 +6238,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 222
-        },
-        {
-          "player_id": "12471",
-          "espn_id": null,
-          "name": "DJ Giddens",
-          "position": "RB",
-          "team": "IND",
-          "birth_date": "2003-08-26",
-          "college": "Kansas State",
-          "height": "72",
-          "weight": "212",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 503
         },
         {
           "player_id": "12493",
@@ -11308,6 +11308,56 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 10:12 PM PT",
+      "transaction_id": "1444245856109760512",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "NoSkilzPak"
+      ],
+      "added": [
+        {
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 9:25 AM PT",
+      "transaction_id": "1444052747425939456",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "NoSkilzPak"
+      ],
+      "added": [
+        {
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "DJ Giddens",
+          "position": "RB",
+          "team": "IND"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "Your waiver claim was processed successfully!"
+    },
     {
       "season": "2026",
       "week": 17,
