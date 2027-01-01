@@ -1,8 +1,29 @@
 {
   "team": "velmixon",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/NFL/status/2138810660993774060",
+      "player": "Ja'Marr Chase & Joe Burrow",
+      "meta": "QB \u00b7 CIN",
+      "date": "2027-01-01",
+      "author": "NFL",
+      "text": "Burrow to Chase for the touchdown \u203c\ufe0f\n\nBALvsCIN on Prime Video\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 614,
+      "secs": 9,
+      "game_id": "401873156",
+      "game_time": "Q1 6:33",
+      "play_key": "401873156:401873156420",
+      "played_at": "2027-01-01T01:29:44Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2138810055449546752/img/mT4E2bzs4tVKKQMm.jpg",
+      "published": "2027-01-01T01:32:53Z",
+      "video": "https://video.twimg.com/amplify_video/2138810055449546752/vid/avc1/1920x1080/Kj0RsGGWhCMPTsxw.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50906327/jj-mccarthy-finds-isaiah-likely-wide-open-giants-td",
       "player": "Jaxson Dart",
@@ -164,25 +185,6 @@
       "author_name": "New Orleans Saints",
       "avatar": "https://pbs.twimg.com/profile_images/2056742674477035520/4azt0iTz_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50892706/geno-smith-finds-isaiah-williams-back-end-zone",
-      "player": "Isaiah Williams",
-      "meta": "WR \u00b7 NYJ",
-      "date": "2026-12-27",
-      "author": "ESPN",
-      "text": "Geno Smith finds Isaiah Williams in back of the end zone",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873151",
-      "game_id": "401873151",
-      "game_time": "Q1 7:22",
-      "play_key": "401873151:401873151380",
-      "played_at": "2026-12-27T18:15:15Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/8cb38af5-600d-47f1-a6d9-e02e2748b2c9/8cb38af5-600d-47f1-a6d9-e02e2748b2c9.jpg",
-      "published": "2026-12-27T18:44:24Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/8cb38af5-600d-47f1-a6d9-e02e2748b2c9/8cb38af5-600d-47f1-a6d9-e02e2748b2c9.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50892570/baker-mayfield-fires-dart-emeka-egbuka-bucs-first-td",
