@@ -5504,7 +5504,7 @@ window.__STATIC_DATA__ = {
           "weight": "198",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Questionable",
           "search_rank": 10
         },
         {
@@ -7358,7 +7358,7 @@ window.__STATIC_DATA__ = {
           "weight": "250",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 67
         },
         {
@@ -7403,7 +7403,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 19
         },
         {
@@ -7739,7 +7739,7 @@ window.__STATIC_DATA__ = {
           "weight": "192",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 61
         },
         {
@@ -12693,7 +12693,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": null
+          "team": "MIN"
         }
       ],
       "faab": 0,
@@ -16034,7 +16034,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": null
+          "team": "MIN"
         }
       ],
       "dropped": [
@@ -16063,7 +16063,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": null
+          "team": "MIN"
         }
       ],
       "faab": 0,
@@ -17180,7 +17180,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": null
+          "team": "MIN"
         }
       ],
       "dropped": [
@@ -17230,7 +17230,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": null
+          "team": "MIN"
         }
       ],
       "dropped": [],
@@ -17424,7 +17424,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": null
+          "team": "MIN"
         }
       ],
       "dropped": [],
