@@ -6861,19 +6861,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 72
         },
         {
-          "player_id": "5119",
-          "espn_id": 3124679,
-          "name": "Jason Sanders",
+          "player_id": "6650",
+          "espn_id": 3150744,
+          "name": "Chase McLaughlin",
           "position": "K",
-          "team": "NYJ",
-          "birth_date": "1995-11-16",
-          "college": "New Mexico",
-          "height": "71",
-          "weight": "186",
-          "years_exp": 8,
+          "team": "TB",
+          "birth_date": "1996-04-09",
+          "college": "Illinois",
+          "height": "72",
+          "weight": "190",
+          "years_exp": 7,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 582
+          "search_rank": 199
         },
         {
           "player_id": "6794",
@@ -11308,6 +11308,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 31, 2026 • 7:54 PM PT",
+      "transaction_id": "1444573440810942464",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Chase McLaughlin",
+          "position": "K",
+          "team": "TB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
