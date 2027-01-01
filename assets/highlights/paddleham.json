@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Bengals/status/2138810147480748354",
+      "player": "Erick All Jr.",
+      "meta": "TE \u00b7 CIN",
+      "date": "2027-01-01",
+      "author": "Bengals",
+      "text": "Joe knew. Ja'Marr knew. We all knew.\n\n\ud83d\udcfa: Prime Video",
+      "verified": true,
+      "faves": 1704,
+      "secs": 11,
+      "game_id": "401873156",
+      "game_time": "Q1 6:33",
+      "play_key": "401873156:401873156420",
+      "played_at": "2027-01-01T01:29:44Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2138809981788987392/img/VeaS2x4nUWPMPHtC.jpg",
+      "published": "2027-01-01T01:30:50Z",
+      "video": "https://video.twimg.com/amplify_video/2138809981788987392/vid/avc1/1920x1080/ASjDMaYlrFfYU9f_.mp4",
+      "author_name": "Cincinnati Bengals",
+      "avatar": "https://pbs.twimg.com/profile_images/2137554562881916929/42PS7wZu_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50894736/mendoza-all-smiles-jeanty-scores-opening-td-raiders",
       "player": "Erick All Jr.",
       "meta": "TE \u00b7 CIN",

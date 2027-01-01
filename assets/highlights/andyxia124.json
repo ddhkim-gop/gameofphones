@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Bengals/status/2138822497642381322",
+      "player": "Evan McPherson",
+      "meta": "K \u00b7 CIN",
+      "date": "2027-01-01",
+      "author": "Bengals",
+      "text": "Evan KickPherson.\n\n\ud83d\udcfa: Prime Video",
+      "verified": true,
+      "faves": 238,
+      "secs": 10,
+      "game_id": "401873156",
+      "game_time": "Q2 4:43",
+      "play_key": "401873156:4018731561549",
+      "played_at": "2027-01-01T02:18:27Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2138822395641131008/img/EZdTiWetohX4B-Ct.jpg",
+      "published": "2027-01-01T02:19:55Z",
+      "video": "https://video.twimg.com/amplify_video/2138822395641131008/vid/avc1/1920x1080/MkhDMrHAwtyoKlcT.mp4",
+      "author_name": "Cincinnati Bengals",
+      "avatar": "https://pbs.twimg.com/profile_images/2137554562881916929/42PS7wZu_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50905854/jahmyr-gibbs-blows-giants-defense-second-td",
       "player": "Jahmyr Gibbs",
       "meta": "RB \u00b7 DET",
