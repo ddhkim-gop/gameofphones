@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Ravens/status/2138823795817193974",
+      "player": "Jacoby Brissett",
+      "meta": "QB \u00b7 BAL",
+      "date": "2027-01-01",
+      "author": "Ravens",
+      "text": "Jacoby Brissett improvises and finds Zay Flowers for a BIG GAIN!! \n\nTune in on @NFLonPrime!!",
+      "verified": true,
+      "faves": 325,
+      "secs": 40,
+      "game_id": "401873156",
+      "game_time": "Q2 3:23",
+      "play_key": "401873156:4018731561656",
+      "played_at": "2027-01-01T02:23:33Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2138823680646115328/img/Ryv8NzJS3Ugur7lD.jpg",
+      "published": "2027-01-01T02:25:05Z",
+      "video": "https://video.twimg.com/amplify_video/2138823680646115328/vid/avc1/1920x1080/qOuQfpSWVXgLNWL_.mp4",
+      "author_name": "Baltimore Ravens",
+      "avatar": "https://pbs.twimg.com/profile_images/1994466436266225664/05ma1sy0_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2137366077621645343",
       "player": "Jakobi Meyers",
       "meta": "WR \u00b7 JAX",
