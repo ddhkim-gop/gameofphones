@@ -5249,7 +5249,7 @@ window.__STATIC_DATA__ = {
           "weight": "216",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 497
         },
         {
@@ -5459,7 +5459,7 @@ window.__STATIC_DATA__ = {
           "weight": "213",
           "years_exp": 8,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 49
         },
         {
@@ -5504,7 +5504,7 @@ window.__STATIC_DATA__ = {
           "weight": "198",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "search_rank": 10
         },
         {
@@ -6476,7 +6476,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 171
         },
         {
@@ -6782,7 +6782,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 60
         },
         {
@@ -6947,7 +6947,7 @@ window.__STATIC_DATA__ = {
           "weight": "170",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 33
         },
         {
@@ -7358,7 +7358,7 @@ window.__STATIC_DATA__ = {
           "weight": "250",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 67
         },
         {
@@ -7403,7 +7403,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 19
         },
         {
@@ -7603,8 +7603,8 @@ window.__STATIC_DATA__ = {
           "height": "75",
           "weight": "219",
           "years_exp": 2,
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 224
         },
         {
@@ -7739,7 +7739,7 @@ window.__STATIC_DATA__ = {
           "weight": "192",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 61
         },
         {
@@ -7829,7 +7829,7 @@ window.__STATIC_DATA__ = {
           "weight": "258",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 230
         },
         {
@@ -7874,7 +7874,7 @@ window.__STATIC_DATA__ = {
           "weight": "246",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 22
         },
         {
@@ -8165,7 +8165,7 @@ window.__STATIC_DATA__ = {
           "weight": "205",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 677
         },
         {
@@ -8681,7 +8681,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 195
         },
         {
@@ -8831,7 +8831,7 @@ window.__STATIC_DATA__ = {
           "weight": "238",
           "years_exp": 11,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 355
         },
         {
@@ -9317,7 +9317,7 @@ window.__STATIC_DATA__ = {
           "weight": "254",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 684
         },
         {
@@ -9863,7 +9863,7 @@ window.__STATIC_DATA__ = {
           "weight": "197",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 480
         },
         {
@@ -10139,7 +10139,7 @@ window.__STATIC_DATA__ = {
           "weight": "228",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 124
         },
         {
@@ -10169,7 +10169,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 153
         },
         {
@@ -10394,7 +10394,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 101
         }
       ]
@@ -10580,7 +10580,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "search_rank": 4
         },
         {
@@ -10640,7 +10640,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 130
         },
         {
@@ -10700,7 +10700,7 @@ window.__STATIC_DATA__ = {
           "weight": "266",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 136
         },
         {
@@ -12693,7 +12693,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": "MIN"
+          "team": "NYG"
         }
       ],
       "faab": 0,
@@ -16034,7 +16034,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": "MIN"
+          "team": "NYG"
         }
       ],
       "dropped": [
@@ -16063,7 +16063,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": "MIN"
+          "team": "NYG"
         }
       ],
       "faab": 0,
@@ -17180,7 +17180,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": "MIN"
+          "team": "NYG"
         }
       ],
       "dropped": [
@@ -17230,7 +17230,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": "MIN"
+          "team": "NYG"
         }
       ],
       "dropped": [],
@@ -17424,7 +17424,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Carson Wentz",
           "position": "QB",
-          "team": "MIN"
+          "team": "NYG"
         }
       ],
       "dropped": [],
