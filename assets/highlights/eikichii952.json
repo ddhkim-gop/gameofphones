@@ -1,6 +1,6 @@
 {
   "team": "eikichii952",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -141,46 +141,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/35587e89-49a2-424d-b231-a42a8fb8054c/35587e89-49a2-424d-b231-a42a8fb8054c.jpg",
       "published": "2026-12-27T00:35:02Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/35587e89-49a2-424d-b231-a42a8fb8054c/35587e89-49a2-424d-b231-a42a8fb8054c.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50876950/texans-take-late-lead-cj-stroud-clutch-td-marvin-harrison-jr",
-      "player": "Marvin Harrison Jr.",
-      "meta": "WR \u00b7 HOU",
-      "date": "2026-12-25",
-      "author": "ESPN",
-      "text": "Texans take late lead on C.J. Stroud's clutch TD to Marvin Harrison Jr.",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873140",
-      "game_id": "401873140",
-      "game_time": "Q4 0:46",
-      "play_key": "401873140:4018731404006",
-      "played_at": "2026-12-25T04:06:01Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ee96fbd5eaeb4c1d88894e921d496a581422/ee96fbd5eaeb4c1d88894e921d496a581422.jpg",
-      "published": "2026-12-25T04:27:07Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/ee96fbd5-eaeb-4c1d-8889-4e921d496a58/ee96fbd5-eaeb-4c1d-8889-4e921d496a58.mp4"
-    },
-    {
-      "url": "https://x.com/NFL/status/2136311274502041933",
-      "player": "Marvin Harrison Jr.",
-      "meta": "WR \u00b7 HOU",
-      "date": "2026-12-25",
-      "author": "NFL",
-      "text": "Marvin Harrison Jr. reached back to secure this one \n\nHOUvsPHI on Prime Video\u2028Stream on @NFLPlus",
-      "verified": true,
-      "faves": 95,
-      "secs": 8,
-      "game_id": "401873140",
-      "game_time": "Q4 3:28",
-      "play_key": "401873140:4018731403824",
-      "played_at": "2026-12-25T03:59:56Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136311179035435008/img/YOt4e6GPxI5IY7Z9.jpg",
-      "published": "2026-12-25T04:01:13Z",
-      "video": "https://video.twimg.com/amplify_video/2136311179035435008/vid/avc1/1920x1080/EofYyfYAZrRZKCPA.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50894013/kaytron-allen-runs-lane-put-miami-ahead",

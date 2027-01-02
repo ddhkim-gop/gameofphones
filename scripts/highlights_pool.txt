@@ -926,6 +926,7 @@ https://www.espn.com/video/clip/_/id/50934720/derrick-henry-runs-untouched-secon
 https://www.espn.com/video/clip/_/id/50934776/jamarr-chase-ties-his-second-td-bengals
 https://www.espn.com/video/clip/_/id/50935035/gage-larvadain-scores-wild-td-ravens
 https://www.espn.com/video/clip/_/id/50935291/jamarr-chase-joe-burrow-team-third-td-tie-game
+https://www.espn.com/video/clip/_/id/50935487/joe-burrow-finds-andrei-iosivas-go-ahead-td-ot
 https://www.youtube.com/shorts/-150A9vaDV0
 https://www.youtube.com/shorts/-NNJ9ekSN6w
 https://www.youtube.com/shorts/-Prt969WqGo
@@ -946,6 +947,7 @@ https://www.youtube.com/shorts/1x2lX-E5S_4
 https://www.youtube.com/shorts/2QvtJzOosng
 https://www.youtube.com/shorts/2XMBDo61dm4
 https://www.youtube.com/shorts/2bg0NwRbZgA
+https://www.youtube.com/shorts/2fCulx7sIT0
 https://www.youtube.com/shorts/2lm4B4dR7iI
 https://www.youtube.com/shorts/2yWk5Or6g8A
 https://www.youtube.com/shorts/3KQT59cjQ4c
@@ -981,7 +983,6 @@ https://www.youtube.com/shorts/98FNigNXulw
 https://www.youtube.com/shorts/9BwBVEgZ1aw
 https://www.youtube.com/shorts/9Goup2vFAY0
 https://www.youtube.com/shorts/9JftUN8Uj_M
-https://www.youtube.com/shorts/9U1iCC1pEuA
 https://www.youtube.com/shorts/9ZvyZuNBFLE
 https://www.youtube.com/shorts/9yKIEEH83wg
 https://www.youtube.com/shorts/A6mQgI6VPdk
@@ -1002,7 +1003,9 @@ https://www.youtube.com/shorts/CNnXGrLUihU
 https://www.youtube.com/shorts/CsIinH2cD-c
 https://www.youtube.com/shorts/D3WGIJl5YBI
 https://www.youtube.com/shorts/D6qbVXTgVVI
+https://www.youtube.com/shorts/DB5PpnpEyiY
 https://www.youtube.com/shorts/DGvGy0XrF3g
+https://www.youtube.com/shorts/Da2uOX6_zvk
 https://www.youtube.com/shorts/DwfdtO20CJU
 https://www.youtube.com/shorts/E754CNPWFns
 https://www.youtube.com/shorts/EH0MtCZpPps
@@ -1129,13 +1132,11 @@ https://www.youtube.com/shorts/W8gQQSo0yps
 https://www.youtube.com/shorts/WL7vIN09Cps
 https://www.youtube.com/shorts/WSp9BARZCFk
 https://www.youtube.com/shorts/WdqtZAhzXWY
-https://www.youtube.com/shorts/WmfZKORdZMY
 https://www.youtube.com/shorts/XWVOsG8ShW0
 https://www.youtube.com/shorts/X_dbYtfbEmw
 https://www.youtube.com/shorts/XoUbZRAEe0M
 https://www.youtube.com/shorts/XzSqqWE3OfM
 https://www.youtube.com/shorts/Y2baVen3cwE
-https://www.youtube.com/shorts/Y678R_uLOIc
 https://www.youtube.com/shorts/Y7sFLyQXYxE
 https://www.youtube.com/shorts/YBVMwe4rg2Q
 https://www.youtube.com/shorts/YFoGXPPesmw
@@ -1187,7 +1188,6 @@ https://www.youtube.com/shorts/ckz1XjbvBYk
 https://www.youtube.com/shorts/cn50RiEL1gI
 https://www.youtube.com/shorts/czmmx9T0LGg
 https://www.youtube.com/shorts/d0pzWhk6Tzk
-https://www.youtube.com/shorts/d0rOUCKJLa0
 https://www.youtube.com/shorts/d4v5DF_Ht-c
 https://www.youtube.com/shorts/d5pJV4RQp9I
 https://www.youtube.com/shorts/dBYouCsOO4A
@@ -1206,7 +1206,6 @@ https://www.youtube.com/shorts/eaSI70nXJnE
 https://www.youtube.com/shorts/elHjI0TnNjQ
 https://www.youtube.com/shorts/eo8dAERJs2o
 https://www.youtube.com/shorts/epr_C5Ax27w
-https://www.youtube.com/shorts/fHW7kZYY40Y
 https://www.youtube.com/shorts/fWV7VOTJXyQ
 https://www.youtube.com/shorts/fWgfJ3FUUQI
 https://www.youtube.com/shorts/fa7IT_BZbTg
@@ -1305,6 +1304,7 @@ https://www.youtube.com/shorts/rkQfdHZcuss
 https://www.youtube.com/shorts/rvL1Zl0RXFs
 https://www.youtube.com/shorts/s08MMbI2mgA
 https://www.youtube.com/shorts/sBOIMiqr9Hg
+https://www.youtube.com/shorts/sLLOi8rJRWE
 https://www.youtube.com/shorts/sckePHzBhIw
 https://www.youtube.com/shorts/sg6k2QHYsOU
 https://www.youtube.com/shorts/sgbzrTPbsLA
@@ -1323,7 +1323,6 @@ https://www.youtube.com/shorts/uCh9thLlmt8
 https://www.youtube.com/shorts/uHWx3I7AIW8
 https://www.youtube.com/shorts/ufdb0K8mf-o
 https://www.youtube.com/shorts/uh04PL8s7CM
-https://www.youtube.com/shorts/ujMnIF3CkOw
 https://www.youtube.com/shorts/vNDiTWT2FCI
 https://www.youtube.com/shorts/vOIouQQri9Y
 https://www.youtube.com/shorts/vPcdUpOJKV8
@@ -1449,7 +1448,6 @@ https://x.com/Eagles/status/2129698653472465293
 https://x.com/Eagles/status/2129701847472689203
 https://x.com/Eagles/status/2129714459744899485
 https://x.com/Eagles/status/2129719972738056617
-https://x.com/Eagles/status/2136281859646464422
 https://x.com/FFPhinest/status/2095346301269357032
 https://x.com/FantasyInjuryT/status/2099242235669708959
 https://x.com/FantasyPros/status/2095905904549867837
@@ -1478,8 +1476,6 @@ https://x.com/FantasyPros/status/2096267190143963312
 https://x.com/Giants/status/2129630969481363583
 https://x.com/Giants/status/2137755233899942146
 https://x.com/HoustonTexans/status/2129775135833866470
-https://x.com/HoustonTexans/status/2136274677458768286
-https://x.com/HoustonTexans/status/2136313010914263210
 https://x.com/JDurham_FBall/status/2098220723357597783
 https://x.com/JFowlerESPN/status/2096039707217953172
 https://x.com/JFowlerESPN/status/2096041783343894722
@@ -1657,12 +1653,6 @@ https://x.com/NFL/status/2130118082026930223
 https://x.com/NFL/status/2130121844867187185
 https://x.com/NFL/status/2130126233006743594
 https://x.com/NFL/status/2130129673996968226
-https://x.com/NFL/status/2136238352781451308
-https://x.com/NFL/status/2136250424428757025
-https://x.com/NFL/status/2136263636851265797
-https://x.com/NFL/status/2136281754323546294
-https://x.com/NFL/status/2136297274347290895
-https://x.com/NFL/status/2136311274502041933
 https://x.com/NFL/status/2136532328797163824
 https://x.com/NFL/status/2136534573479542868
 https://x.com/NFL/status/2136552979062739245

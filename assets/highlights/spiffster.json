@@ -1,6 +1,6 @@
 {
   "team": "spiffster",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -158,65 +158,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/6746db53-2fb6-4b22-aea0-d2dfe640889f/6746db53-2fb6-4b22-aea0-d2dfe640889f.jpg",
       "published": "2026-12-27T20:10:35Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/6746db53-2fb6-4b22-aea0-d2dfe640889f/6746db53-2fb6-4b22-aea0-d2dfe640889f.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50880289/josh-allen-lasers-td-pass-dalton-kincaid-buffalo",
-      "player": "Dalton Kincaid",
-      "meta": "TE \u00b7 BUF",
-      "date": "2026-12-25",
-      "author": "ESPN",
-      "text": "Josh Allen lasers a TD pass to Dalton Kincaid for Buffalo",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873142",
-      "game_id": "401873142",
-      "game_time": "Q2 3:19",
-      "play_key": "401873142:4018731421652",
-      "played_at": "2026-12-25T22:41:53Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/b4290e2af8f743deb52269cc3975b33f1097/b4290e2af8f743deb52269cc3975b33f1097.jpg",
-      "published": "2026-12-25T22:50:15Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/b4290e2a-f8f7-43de-b522-69cc3975b33f/b4290e2a-f8f7-43de-b522-69cc3975b33f.mp4"
-    },
-    {
-      "url": "https://x.com/HoustonTexans/status/2136313010914263210",
-      "player": "C.J. Stroud",
-      "meta": "QB \u00b7 HOU",
-      "date": "2026-12-25",
-      "author": "HoustonTexans",
-      "text": "Marv gettin' the job DONE! \n\n\ud83d\udcfa: @nflonprime",
-      "verified": true,
-      "faves": 572,
-      "secs": 16,
-      "game_id": "401873140",
-      "game_time": "Q4 0:46",
-      "play_key": "401873140:4018731404006",
-      "played_at": "2026-12-25T04:06:01Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136312623104761856/img/Nu14rpc2pKa-jnQS.jpg",
-      "published": "2026-12-25T04:08:07Z",
-      "video": "https://video.twimg.com/amplify_video/2136312623104761856/vid/avc1/1920x1080/UTDo5qGUMeMPjeBJ.mp4",
-      "author_name": "Houston Texans",
-      "avatar": "",
-      "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50876194/cj-stroud-hits-foster-moreau-impressive-texans-td",
-      "player": "C.J. Stroud",
-      "meta": "QB \u00b7 HOU",
-      "date": "2026-12-25",
-      "author": "ESPN",
-      "text": "C.J. Stroud hits Foster Moreau for impressive Texans TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873140",
-      "game_id": "401873140",
-      "game_time": "Q1 4:14",
-      "play_key": "401873140:401873140593",
-      "played_at": "2026-12-25T01:33:45Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/02380d39cecc4715b0630b7d511f5dcb1431/02380d39cecc4715b0630b7d511f5dcb1431.jpg",
-      "published": "2026-12-25T01:43:11Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/02380d39-cecc-4715-b063-0b7d511f5dcb/02380d39-cecc-4715-b063-0b7d511f5dcb.mp4"
     }
   ]
 }

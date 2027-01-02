@@ -1,6 +1,6 @@
 {
   "team": "jonsung",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -362,69 +362,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/a590e042-062b-400e-b803-5a4cf6ac7e2b/a590e042-062b-400e-b803-5a4cf6ac7e2b.mp4"
     },
     {
-      "url": "https://x.com/packers/status/2136568778305462604",
-      "player": "Jordan Love",
-      "meta": "QB \u00b7 GB",
-      "date": "2026-12-25",
-      "author": "packers",
-      "text": "LET'S GO!!!\n\n#ProBowlVote | Savion Williams\n\n\ud83d\udcfa: Netflix",
-      "verified": true,
-      "faves": 485,
-      "secs": 13,
-      "game_id": "401873141",
-      "game_time": "Q4 1:16",
-      "play_key": "401873141:4018731414242",
-      "played_at": "2026-12-25T21:03:26Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136568661498339328/img/DdZzUc7muQM0-Tud.jpg",
-      "published": "2026-12-25T21:04:26Z",
-      "video": "https://video.twimg.com/amplify_video/2136568661498339328/vid/avc1/1920x1080/jCyALjuRUFdSS5s9.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/packers/status/2136540003215855893",
-      "player": "Jordan Love",
-      "meta": "QB \u00b7 GB",
-      "date": "2026-12-25",
-      "author": "packers",
-      "text": "MATTHEW GOLDEN.\n\n#ProBowlVote | Jordan Love\n\n\ud83d\udcfa: Netflix",
-      "verified": true,
-      "faves": 1837,
-      "secs": 11,
-      "game_id": "401873141",
-      "game_time": "Q2 5:00",
-      "play_key": "401873141:4018731411751",
-      "played_at": "2026-12-25T19:08:38Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136539824425197568/img/-1x7PEwvGCF_FJH9.jpg",
-      "published": "2026-12-25T19:10:06Z",
-      "video": "https://video.twimg.com/amplify_video/2136539824425197568/vid/avc1/1920x1080/Pa0oeTYY68UgUJcW.mp4",
-      "author_name": "Green Bay Packers",
-      "avatar": "https://pbs.twimg.com/profile_images/2132537994246508544/NjWElK-U_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/NFL/status/2136532328797163824",
-      "player": "Jordan Love",
-      "meta": "QB \u00b7 GB",
-      "date": "2026-12-25",
-      "author": "NFL",
-      "text": "How did Jordan Love manage to get this pass off?!?!\n\nGBvsCHI on Netflix",
-      "verified": true,
-      "faves": 1050,
-      "secs": 8,
-      "game_id": "401873141",
-      "game_time": "Q1 0:34",
-      "play_key": "401873141:4018731411024",
-      "played_at": "2026-12-25T18:39:19Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136532220521111553/img/WvF9jj09-uAY9HQU.jpg",
-      "published": "2026-12-25T18:39:36Z",
-      "video": "https://video.twimg.com/amplify_video/2136532220521111553/vid/avc1/1920x1080/zrKjDidCGbyrmlAO.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-      "author_verified": true
-    },
-    {
       "url": "https://www.espn.com/video/clip/_/id/50922378/should-jets-start-cade-klubnik-geno-smith-healthy",
       "player": "Geno Smith",
       "meta": "QB \u00b7 NYJ",
@@ -455,21 +392,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50879925/kyle-monangai-injures-knee-late-leg-grab-zaire-franklin",
-      "player": "Kyle Monangai",
-      "meta": "RB \u00b7 CHI",
-      "date": "2026-12-25",
-      "author": "ESPN",
-      "text": "Kyle Monangai injures knee after late leg grab from Zaire Franklin",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873141",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/35009e242131480193205babb0fda3f91009/35009e242131480193205babb0fda3f91009.jpg",
-      "published": "2026-12-25T21:45:40Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/35009e24-2131-4801-9320-5babb0fda3f9/35009e24-2131-4801-9320-5babb0fda3f9.mp4"
     }
   ]
 }

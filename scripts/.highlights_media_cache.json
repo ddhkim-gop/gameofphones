@@ -8081,6 +8081,16 @@
   "published": "2027-01-01T04:16:41Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/46e588e1-0788-48ab-8b2a-57845c2957b3/46e588e1-0788-48ab-8b2a-57845c2957b3.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50935487/joe-burrow-finds-andrei-iosivas-go-ahead-td-ot": {
+  "espn_game": "401873156",
+  "game_id": "401873156",
+  "game_time": "Q5 7:07",
+  "play_key": "401873156:4018731564502",
+  "played_at": "2027-01-01T04:31:32Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/3ac6b02397db43ce82562df75dd82a971438/3ac6b02397db43ce82562df75dd82a971438.jpg",
+  "published": "2027-01-01T04:47:00Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/3ac6b023-97db-43ce-8256-2df75dd82a97/3ac6b023-97db-43ce-8256-2df75dd82a97.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
@@ -8642,6 +8652,11 @@
   "poster": "https://i.ytimg.com/vi/2eKuhjS3KIs/hqdefault.jpg",
   "published": "2026-12-20T21:49:15Z",
   "youtube": "2eKuhjS3KIs"
+ },
+ "https://www.youtube.com/shorts/2fCulx7sIT0": {
+  "poster": "https://i.ytimg.com/vi/2fCulx7sIT0/hqdefault.jpg",
+  "published": "2027-01-01T20:01:32Z",
+  "youtube": "2fCulx7sIT0"
  },
  "https://www.youtube.com/shorts/2gL7nMFJheU": {
   "poster": "https://i.ytimg.com/vi/2gL7nMFJheU/hqdefault.jpg",
@@ -10391,6 +10406,11 @@
   "published": "2026-12-05T17:00:07Z",
   "youtube": "D7JbGnTMilQ"
  },
+ "https://www.youtube.com/shorts/DB5PpnpEyiY": {
+  "poster": "https://i.ytimg.com/vi/DB5PpnpEyiY/hqdefault.jpg",
+  "published": "2027-01-01T18:00:36Z",
+  "youtube": "DB5PpnpEyiY"
+ },
  "https://www.youtube.com/shorts/DBfadt7tzNY": {
   "poster": "https://i.ytimg.com/vi/DBfadt7tzNY/hqdefault.jpg",
   "published": "2026-10-07T23:44:32Z",
@@ -10444,6 +10464,11 @@
   "poster": "https://i.ytimg.com/vi/DYygYije85A/hqdefault.jpg",
   "published": "2026-11-26T20:23:41Z",
   "youtube": "DYygYije85A"
+ },
+ "https://www.youtube.com/shorts/Da2uOX6_zvk": {
+  "poster": "https://i.ytimg.com/vi/Da2uOX6_zvk/hqdefault.jpg",
+  "published": "2027-01-01T20:00:21Z",
+  "youtube": "Da2uOX6_zvk"
  },
  "https://www.youtube.com/shorts/DebK26u_ur8": {
   "poster": "https://i.ytimg.com/vi/DebK26u_ur8/hqdefault.jpg",
@@ -17411,6 +17436,11 @@
   "poster": "https://i.ytimg.com/vi/sFaVxKy9yqI/hqdefault.jpg",
   "published": "2026-11-20T20:35:30Z",
   "youtube": "sFaVxKy9yqI"
+ },
+ "https://www.youtube.com/shorts/sLLOi8rJRWE": {
+  "poster": "https://i.ytimg.com/vi/sLLOi8rJRWE/hqdefault.jpg",
+  "published": "2027-01-01T22:00:31Z",
+  "youtube": "sLLOi8rJRWE"
  },
  "https://www.youtube.com/shorts/sVab8XDQERo": {
   "poster": "https://i.ytimg.com/vi/sVab8XDQERo/hqdefault.jpg",
